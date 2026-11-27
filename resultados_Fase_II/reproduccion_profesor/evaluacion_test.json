@@ -1,0 +1,91 @@
+{
+  "selection_sha256": "cb5fb43f7406723ffd8bf371dd494e3001f8a224763ffd9c814dfbc11142a63a",
+  "documents_sha256": "c6de4b5a6d3732a41722397505c2d1da408cb3e698e78904297be1fd68459976",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "results": {
+    "KMeans": {
+      "experiment_id": "C005",
+      "model_sha256": "307b63c267cb07b813c2533f278a967cca56dff568cf0171e7e3864ebf445700",
+      "dev_metric": 0.2563041698736964,
+      "n_test": 45,
+      "zero_vectors": 0,
+      "feature_count": 10378,
+      "test_metric": 0.08327838142847468,
+      "metric": "silhouette_cosine",
+      "assignment": "native_predict",
+      "test_sizes": [
+        6,
+        34,
+        5,
+        0
+      ],
+      "external_book_ari": 0.23611686151112984,
+      "external_book_nmi": 0.3937702230150037,
+      "external_author_nmi": 0.3937702230150037
+    },
+    "Agglomerative": {
+      "experiment_id": "C042",
+      "model_sha256": "1bf3c490ad1ef551dd88b8ed6e02a10970ce1b4c60b0b0081de5a7f2eb2641cb",
+      "dev_metric": 0.41547740971575786,
+      "n_test": 45,
+      "zero_vectors": 0,
+      "feature_count": 50,
+      "approximation_sha256": "7950631be47198a7e586e81955ae7833e2a8c1075bd6a520273b4ddd68f93c3e",
+      "test_metric": 0.19124907505792818,
+      "metric": "silhouette_euclidean",
+      "assignment": "approx_nearest_train_centroid_euclidean",
+      "test_sizes": [
+        28,
+        12,
+        5,
+        0
+      ],
+      "external_book_ari": 0.14321350087816798,
+      "external_book_nmi": 0.4141727534793593,
+      "external_author_nmi": 0.4141727534793593
+    },
+    "LDA": {
+      "experiment_id": "T013",
+      "model_sha256": "a664b5886ba267095feff7442ab4a8f88b6ef18b0c3280ab6b26ff99ff91a73f",
+      "dev_metric": 4047.478637111618,
+      "n_test": 45,
+      "zero_vectors": 0,
+      "feature_count": 4805,
+      "metric": "perplexity",
+      "test_metric": 3856.4250247124687,
+      "zero_weight_rows": 0,
+      "test_sizes": [
+        18,
+        27
+      ],
+      "external_book_ari": 0.28274806935742386,
+      "external_book_nmi": 0.28696707201628807,
+      "external_author_nmi": 0.28696707201628807
+    },
+    "NMF": {
+      "experiment_id": "T002",
+      "model_sha256": "0268b9f1fe458b7a5adbc3717d033aa0ef5d7eac9c2c0c91da80d0f8f3b22dbe",
+      "dev_metric": 5.410616211622133,
+      "n_test": 45,
+      "zero_vectors": 0,
+      "feature_count": 5000,
+      "metric": "frobenius_reconstruction_error",
+      "test_metric": 6.176876869009965,
+      "zero_weight_rows": 0,
+      "test_sizes": [
+        22,
+        5,
+        0,
+        18
+      ],
+      "external_book_ari": 0.49184594188151176,
+      "external_book_nmi": 0.5911595782208029,
+      "external_author_nmi": 0.5911595782208029
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "version": "particiones_v1",
+  "seed": 0,
+  "procedimiento": "Permutaciones de book_id ordenados con random.Random(0); 5 libros dev, 5 test, resto train. Hasta 20000 candidatos; minimizar desviación cuadrática de 70/15/15 por fragmentos, primer empate conservado; detener al lograr objetivo exacto.",
+  "candidatos_hasta_seleccion": 669,
+  "criterio": "Únicamente tamaños y book_id; sin usar contenido, relevancia ni desempeño.",
+  "entrada_modelos": "text",
+  "target": null,
+  "sha256_corpus": "e94fe3603fb9ba41d9ded0e89bb57977637c710fc8eaec57a476cfad52b6ab28",
+  "sha256_documents": "c6de4b5a6d3732a41722397505c2d1da408cb3e698e78904297be1fd68459976",
+  "sha256_script": "a44a3160f89b4c345a32bf2d2a18a94644ccfdda04a78263ee8e9a3d75a17b3c",
+  "particiones": {
+    "train": {
+      "fragmentos": 210,
+      "porcentaje": 70.0,
+      "libros": 23,
+      "book_ids": [
+        "al_faro-woolf_virginia",
+        "crimen_y_castigo-dostoyevski_fiodor",
+        "cumbres_borrascosas-bronte_emily",
+        "david_copperfield-charles_dickens",
+        "de_la_tierra_a_la_luna-verne_julio",
+        "dracula-stoker_bram",
+        "el_horla-guy_de_maupassant",
+        "el_lobo_estepario-hesse_herman",
+        "el_principito-antoine_de_saint-exupery",
+        "el_sabueso_de_los_baskerville-conan_doyle_arthur",
+        "el_sombrero_de_tres_picos-de_alarcon_pedro_antonio",
+        "el_tulipan_negro-alejandro_dumas_padre",
+        "frankenstein-mary_shelley",
+        "la_corza_blanca-gustavo_adolfo_becquer",
+        "la_isla_del_tesoro-robert_louis_stevenson",
+        "la_metamorfosis-kafka_franz",
+        "las_aventuras_de_un_cadaver-robert_louis_stevenson",
+        "los_tres_mosqueteros-alejandro_dumas_padre",
+        "madame_bovary-gustave_flaubert",
+        "misericordia-benito_perez_galdos",
+        "pepita_jimenez-juan_valera",
+        "por_el_camino_de_swann-marcel_proust",
+        "sonata_de_primavera-ramon_maria_del_valle-inclan"
+      ]
+    },
+    "dev": {
+      "fragmentos": 45,
+      "porcentaje": 15.0,
+      "libros": 5,
+      "book_ids": [
+        "bola_de_sebo-guy_de_maupassant",
+        "candido_o_el_optimismo-voltaire",
+        "el_extrano_caso_del_dr_jekyll_y_mr_hyde-robert_louis_stevenson",
+        "los_pazos_de_ulloa-pardo_bazan_emilia",
+        "mujercitas-alcott_louisa_may"
+      ]
+    },
+    "test": {
+      "fragmentos": 45,
+      "porcentaje": 15.0,
+      "libros": 5,
+      "book_ids": [
+        "el_caballero_carmelo-abraham_valdelomar",
+        "el_conde_de_montecristo-alejandro_dumas_padre",
+        "el_proceso-kafka_franz",
+        "retrato_del_artista_adolescente-james_joyce",
+        "sonata_de_estio-ramon_maria_del_valle-inclan"
+      ]
+    }
+  },
+  "validaciones": {
+    "ids_unicos": true,
+    "campos_requeridos_completos": true,
+    "textos_no_vacios": true,
+    "fragmentos_disjuntos": true,
+    "libros_disjuntos": true,
+    "todos_los_campos_originales_preservados": true,
+    "corpus_base_sin_cambios": true
+  },
+  "limitaciones": [
+    "No se agrupa por autor; un autor puede estar en varias particiones.",
+    "No se estratifica por temas ni se usan etiquetas.",
+    "Las incidencias heredadas siguen vigentes."
+  ],
+  "uso": "Ajustar transformaciones/modelos solo con train; seleccionar con dev; reservar test para evaluación final. No reutilizar matrices de fase I."
+}

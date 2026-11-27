@@ -1,0 +1,99 @@
+{
+  "version": "temas_v1",
+  "trials": 32,
+  "seed": 42,
+  "sha256_script": "15478249d95623325862cc878df695badaed84727a70ffcbcfc1551ef836b187",
+  "sha256_documents": "c6de4b5a6d3732a41722397505c2d1da408cb3e698e78904297be1fd68459976",
+  "source_docente": "C:\\Users\\ria31\\Downloads\\Unsupervised topic modeling script\\Unsupervised topic modeling script\\lda_pipeline.py",
+  "sha256_docente": "3f198de724b9c8f8231414d8203ae2dd0abbba6f434068ab86ab98de0e446c83",
+  "test_evaluated": false,
+  "dev_examples": [
+    "F0009",
+    "F0013",
+    "F0110",
+    "F0199",
+    "F0242"
+  ],
+  "perplexity_comparison_groups": {
+    "N0_b0b10f0cdea5": [
+      "T001",
+      "T002"
+    ],
+    "N1_ce3c47070898": [
+      "T003",
+      "T004"
+    ],
+    "N2_8ffa626175a7": [
+      "T005",
+      "T006",
+      "T013",
+      "T014",
+      "T015",
+      "T016",
+      "T017",
+      "T018",
+      "T019",
+      "T020",
+      "T021",
+      "T022",
+      "T023",
+      "T024",
+      "T025",
+      "T026",
+      "T027",
+      "T028",
+      "T029",
+      "T030",
+      "T032"
+    ],
+    "N2_e1e6e4c9ad96": [
+      "T007",
+      "T008"
+    ],
+    "N2_002adb1a14ec": [
+      "T009",
+      "T010"
+    ],
+    "N2_6a1e860c9e6c": [
+      "T011",
+      "T012"
+    ]
+  },
+  "coherence_definition": "UMass promedio de 45 pares de top10 por tema: log((coocurrencias documentales train+1)/frecuencia documental train de palabra previa). No se comparan valores como prueba de semántica entre vocabularios diferentes.",
+  "redundancy": "Jaccard entre conjuntos de 10 palabras por tema, media y máximo de todos los pares.",
+  "NMF_weights": "topic_weight conserva factores no negativos. row_normalized_weight divide cada fila por su suma; visualización relativa, no probabilidad calibrada.",
+  "selection": "Sin selección final; interpretar candidatos antes de paso 7. No comparar perplejidad con error Frobenius; comparar errores solo con misma representación, corpus y escala.",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "validations": {
+    "no_test_rows": true,
+    "ten_words_per_topic": true,
+    "three_unique_representatives": true,
+    "model_reload_checked": true,
+    "base_and_step4_intact": true,
+    "nonnegative_finite_factors": true,
+    "LDA_row_sums_one": true
+  },
+  "failed_trials": [
+    {
+      "experiment_id": "T031",
+      "reason": "Regularización colapsa todas las componentes a cero; transform no es válido."
+    }
+  ],
+  "successful_trials": 31,
+  "exploratory_extension": "T032 reduce regularización después de observar colapso de T031 en train; solo usa evidencia train/dev.",
+  "independent_verification": {
+    "factor_exports_exact": true,
+    "all_IDs_and_splits_correct": true,
+    "three_representatives_ranked_by_raw_weight": true,
+    "representative_texts_original": true,
+    "LDA_perplexity_recomputed": true,
+    "NMF_IDF_and_reconstruction_independently_checked": true,
+    "no_test_assignments": true,
+    "clustering_artifacts_unchanged": true
+  }
+}

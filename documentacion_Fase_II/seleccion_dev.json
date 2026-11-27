@@ -1,0 +1,121 @@
+{
+  "split": "dev",
+  "n_dev": 45,
+  "experiments_reviewed": {
+    "clustering": 48,
+    "temas": 32
+  },
+  "selected": {
+    "KMeans": {
+      "experiment_id": "C005",
+      "model_path": "modelos/clustering/C005.joblib",
+      "seed": 42,
+      "parameters": {
+        "stage": "normalizacion_representacion",
+        "norm": "N0",
+        "rep": "tfidf",
+        "grams": [
+          1,
+          1
+        ],
+        "threshold": "filtrado",
+        "svd": 0,
+        "algo": "KMeans",
+        "k": 4,
+        "init": "k-means++",
+        "n_init": 5,
+        "max_iter": 300,
+        "linkage": "average",
+        "metric": "cosine",
+        "id": "C005"
+      },
+      "dev_metric": 0.2563041698736964,
+      "metric": "cosine",
+      "dev_assignment": "native_predict"
+    },
+    "Agglomerative": {
+      "experiment_id": "C042",
+      "model_path": "modelos/clustering/C042.joblib",
+      "seed": 42,
+      "parameters": {
+        "stage": "revision_equilibrio_dev",
+        "norm": "N0",
+        "rep": "tfidf",
+        "grams": [
+          1,
+          1
+        ],
+        "threshold": "filtrado",
+        "svd": 50,
+        "algo": "Agglomerative",
+        "k": 4,
+        "init": "k-means++",
+        "n_init": 5,
+        "max_iter": 300,
+        "linkage": "ward",
+        "metric": "euclidean",
+        "id": "C042"
+      },
+      "dev_metric": 0.41547740971575786,
+      "metric": "euclidean",
+      "dev_assignment": "approx_nearest_train_centroid_euclidean",
+      "approximation_path": "modelos/clustering/C042_approx.joblib"
+    },
+    "LDA": {
+      "experiment_id": "T013",
+      "model_path": "modelos/temas/T013.joblib",
+      "seed": 42,
+      "parameters": {
+        "stage": "numero_temas",
+        "algo": "LDA",
+        "norm": "N2",
+        "threshold": "docente",
+        "k": 2,
+        "max_iter": 30,
+        "learning_method": "batch",
+        "doc_prior": null,
+        "word_prior": null,
+        "init": "nndsvda",
+        "alpha_W": 0.0,
+        "alpha_H": 0.0,
+        "l1_ratio": 0.0,
+        "grams": [
+          1,
+          1
+        ],
+        "id": "T013"
+      },
+      "dev_metric": 4047.478637111618,
+      "metric": "perplexity",
+      "dev_assignment": "transform"
+    },
+    "NMF": {
+      "experiment_id": "T002",
+      "model_path": "modelos/temas/T002.joblib",
+      "seed": 42,
+      "parameters": {
+        "stage": "normalizacion",
+        "algo": "NMF",
+        "norm": "N0",
+        "threshold": "docente",
+        "k": 4,
+        "max_iter": 200,
+        "learning_method": "batch",
+        "doc_prior": null,
+        "word_prior": null,
+        "init": "nndsvda",
+        "alpha_W": 0.0,
+        "alpha_H": 0.0,
+        "l1_ratio": 0.0,
+        "grams": [
+          1,
+          1
+        ],
+        "id": "T002"
+      },
+      "dev_metric": 5.410616211622133,
+      "metric": "frobenius_reconstruction_error",
+      "dev_assignment": "transform"
+    }
+  }
+}

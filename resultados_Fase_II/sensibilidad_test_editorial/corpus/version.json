@@ -1,0 +1,23 @@
+{
+  "version": "fase_II_base_1.0_test_editorial_1",
+  "parent_documents_sha256": "c6de4b5a6d3732a41722397505c2d1da408cb3e698e78904297be1fd68459976",
+  "documents_sha256": "b38cf1df483129547a01c3869e080295bc040e3a21dc6893b5736232eebfe762",
+  "changed_ids": [
+    "F0288",
+    "F0290",
+    "F0291",
+    "F0292",
+    "F0293"
+  ],
+  "replacements": 21,
+  "purpose": "analisis_de_sensibilidad",
+  "refit": false,
+  "selection_sha256": "cb5fb43f7406723ffd8bf371dd494e3001f8a224763ffd9c814dfbc11142a63a",
+  "files": {
+    "cambios.tsv": "873057861754220b67df99ca54ab999921c1dd1177cdba38837edc742dcaa920",
+    "documents.tsv": "b38cf1df483129547a01c3869e080295bc040e3a21dc6893b5736232eebfe762",
+    "literature_raw_corpus.tsv": "107d9aa225c35a312512e93db56216197792316b5ccc7faa4d53f87dfaf84b64",
+    "tokens_N0_corregidos.tsv": "bc7b991f8caaf7c4a25e0b743cdd1a14dd891424465a12c67d642f9430ae4d50",
+    "tokens_N2_corregidos.tsv": "775ac5c796e3d789a75162611c1fe186fc699e01a2a2559af71eb5c17b67eac9"
+  }
+}

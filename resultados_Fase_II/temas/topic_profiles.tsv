@@ -1,0 +1,133 @@
+experiment_id	algorithm	topic_id	dominant_train_documents	dominant_dev_documents	top10_book	top10_book_fraction	top10_author	top10_author_fraction	umass_train	zero_component
+T001	LDA	0	111	29	los_tres_mosqueteros-alejandro_dumas_padre	0.4	Alejandro Dumas	0.5	-0.22105080661886975	0
+T001	LDA	1	34	0	al_faro-woolf_virginia	0.6	Virginia Woolf	0.6	-0.4735004781865131	0
+T001	LDA	2	25	5	la_isla_del_tesoro-robert_louis_stevenson	0.4	Robert Louis Stevenson	0.6	-0.2670411055983813	0
+T001	LDA	3	40	11	el_principito-antoine_de_saint-exupery	0.4	Antoine de Saint-Exupéry	0.4	-0.3379405035033856	0
+T002	NMF	0	107	13	david_copperfield-charles_dickens	0.7	Charles Dickens	0.7	-0.38560411722428123	0
+T002	NMF	1	59	14	madame_bovary-gustave_flaubert	0.3	Gustave Flaubert	0.3	-0.9943469247255677	0
+T002	NMF	2	16	17	la_isla_del_tesoro-robert_louis_stevenson	0.6	Robert Louis Stevenson	0.6	-1.0350228205083336	0
+T002	NMF	3	28	1	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.9670769502229503	0
+T003	LDA	0	57	11	dracula-stoker_bram	0.4	Bram Stoker	0.4	-0.8897316669545028	0
+T003	LDA	1	67	14	crimen_y_castigo-dostoyevski_fiodor	0.3	Fiódor Dostoyevski	0.3	-0.7672770236753302	0
+T003	LDA	2	18	8	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.6	Arthur Conan Doyle	0.6	-1.0815654075078562	0
+T003	LDA	3	68	12	david_copperfield-charles_dickens	0.3	Charles Dickens	0.3	-1.2826021489487576	0
+T004	NMF	0	166	28	la_metamorfosis-kafka_franz	0.3	Franz Kafka	0.3	-0.4983754722239461	0
+T004	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.6	Arthur Conan Doyle	0.6	-0.9842703691324642	0
+T004	NMF	2	18	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.6902777739161432	0
+T004	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.8567159236393336	0
+T005	LDA	0	14	0	sonata_de_primavera-ramon_maria_del_valle-inclan	0.6	Ramon María del Valle Inclán	0.6	-0.6891182287949664	0
+T005	LDA	1	99	26	la_isla_del_tesoro-robert_louis_stevenson	0.3	Robert Louis Stevenson	0.4	-0.3374010760330999	0
+T005	LDA	2	79	19	la_metamorfosis-kafka_franz	0.3	Franz Kafka	0.3	-0.33696820664333094	0
+T005	LDA	3	18	0	el_tulipan_negro-alejandro_dumas_padre	0.5	Alejandro Dumas	0.5	-1.342442943131615	0
+T006	NMF	0	164	28	david_copperfield-charles_dickens	0.3	Charles Dickens	0.3	-0.4181930155131509	0
+T006	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8709326815873655	0
+T006	NMF	2	20	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.7455725884907504	0
+T006	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.6990245600791535	0
+T007	LDA	0	66	7	crimen_y_castigo-dostoyevski_fiodor	0.4	Fiódor Dostoyevski	0.4	-0.2871952794564147	0
+T007	LDA	1	16	0	sonata_de_primavera-ramon_maria_del_valle-inclan	0.6	Ramon María del Valle Inclán	0.6	-0.8793935902897648	0
+T007	LDA	2	30	0	el_tulipan_negro-alejandro_dumas_padre	0.5	Alejandro Dumas	0.5	-0.2907165585573403	0
+T007	LDA	3	98	38	david_copperfield-charles_dickens	0.3	Charles Dickens	0.3	-0.14909680321742966	0
+T008	NMF	0	164	28	david_copperfield-charles_dickens	0.4	Charles Dickens	0.4	-0.723735830070923	0
+T008	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8284984037010446	0
+T008	NMF	2	20	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.912958259583765	0
+T008	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.5185626947173437	0
+T009	LDA	0	75	20	al_faro-woolf_virginia	0.2	Virginia Woolf	0.2	-0.039142188647191045	0
+T009	LDA	1	8	0	de_la_tierra_a_la_luna-verne_julio	0.8	Julio Verne	0.8	-0.7187245509835535	0
+T009	LDA	2	45	1	los_tres_mosqueteros-alejandro_dumas_padre	0.4	Alejandro Dumas	0.4	-0.08217805490256976	0
+T009	LDA	3	82	24	la_metamorfosis-kafka_franz	0.2	Franz Kafka	0.2	-0.030031005070109768	0
+T010	NMF	0	166	28	david_copperfield-charles_dickens	0.6	Charles Dickens	0.6	-0.0295138810050754	0
+T010	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-1.3377424682286723	0
+T010	NMF	2	18	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.8462100270797532	0
+T010	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.43392648580097604	0
+T011	LDA	0	77	27	la_metamorfosis-kafka_franz	0.3	Franz Kafka	0.3	-0.3609466780207765	0
+T011	LDA	1	14	0	de_la_tierra_a_la_luna-verne_julio	0.7	Julio Verne	0.7	-1.6075505171870286	0
+T011	LDA	2	83	17	crimen_y_castigo-dostoyevski_fiodor	0.3	Fiódor Dostoyevski	0.3	-0.34736617478335274	0
+T011	LDA	3	36	1	por_el_camino_de_swann-marcel_proust	0.5	Marcel Proust	0.5	-0.7828256543833965	0
+T012	NMF	0	166	28	madame_bovary-gustave_flaubert	0.3	Gustave Flaubert	0.3	-0.5107147794134006	0
+T012	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8101397581645352	0
+T012	NMF	2	18	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.818762959990079	0
+T012	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.7634530799964696	0
+T013	LDA	0	67	9	sonata_de_primavera-ramon_maria_del_valle-inclan	0.3	Ramon María del Valle Inclán	0.3	-0.3630189991865864	0
+T013	LDA	1	143	36	las_aventuras_de_un_cadaver-robert_louis_stevenson	0.2	Robert Louis Stevenson	0.3	-0.29640896117208543	0
+T014	NMF	0	194	28	al_faro-woolf_virginia	0.2	Virginia Woolf	0.2	-0.7430450101924457	0
+T014	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8709326815873655	0
+T015	LDA	0	11	0	sonata_de_primavera-ramon_maria_del_valle-inclan	0.6	Ramon María del Valle Inclán	0.6	-0.4493680471858497	0
+T015	LDA	1	97	40	frankenstein-mary_shelley	0.2	Mary Shelley	0.2	-0.33411907171398686	0
+T015	LDA	2	32	1	frankenstein-mary_shelley	0.2	Mary Shelley	0.2	-0.48648431591897634	0
+T015	LDA	3	11	0	el_tulipan_negro-alejandro_dumas_padre	0.7	Alejandro Dumas	0.7	-0.8305448512123064	0
+T015	LDA	4	47	4	al_faro-woolf_virginia	0.2	Virginia Woolf	0.2	-0.8586915459005381	0
+T015	LDA	5	12	0	cumbres_borrascosas-bronte_emily	0.2	Emily Brontë	0.2	-0.9385557804377893	0
+T016	NMF	0	148	28	david_copperfield-charles_dickens	0.3	Charles Dickens	0.3	-0.328241916587471	0
+T016	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8709326815873655	0
+T016	NMF	2	19	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.7455725884907504	0
+T016	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.5376380085334024	0
+T016	NMF	4	10	0	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	0.7	Pedro Antonio de Alarcón	0.7	-0.33893668732757326	0
+T016	NMF	5	7	0	la_metamorfosis-kafka_franz	0.7	Franz Kafka	0.7	-0.9524353867320904	0
+T017	LDA	0	6	0	el_lobo_estepario-hesse_herman	0.3	Hermann Hesse	0.3	-1.0149953232619138	0
+T017	LDA	1	80	21	los_tres_mosqueteros-alejandro_dumas_padre	0.4	Alejandro Dumas	0.4	-0.7824676728216354	0
+T017	LDA	2	11	0	crimen_y_castigo-dostoyevski_fiodor	0.4	Fiódor Dostoyevski	0.4	-0.32390460846911195	0
+T017	LDA	3	5	0	de_la_tierra_a_la_luna-verne_julio	0.6	Julio Verne	0.6	-1.4171264818175162	0
+T017	LDA	4	18	0	al_faro-woolf_virginia	0.5	Virginia Woolf	0.5	-0.6491322877687663	0
+T017	LDA	5	7	0	el_tulipan_negro-alejandro_dumas_padre	0.4	Alejandro Dumas	0.4	-1.281360670702345	0
+T017	LDA	6	14	0	sonata_de_primavera-ramon_maria_del_valle-inclan	0.4	Ramon María del Valle Inclán	0.4	-0.38834813382873556	0
+T017	LDA	7	69	24	la_metamorfosis-kafka_franz	0.3	Franz Kafka	0.3	-0.9438846277615957	0
+T018	NMF	0	117	28	al_faro-woolf_virginia	0.3	Virginia Woolf	0.3	-0.2627353372099541	0
+T018	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8709326815873655	0
+T018	NMF	2	17	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.7611575922256802	0
+T018	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.5376380085334024	0
+T018	NMF	4	10	0	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	0.7	Pedro Antonio de Alarcón	0.7	-0.3602151163560094	0
+T018	NMF	5	7	0	la_metamorfosis-kafka_franz	0.7	Franz Kafka	0.7	-0.9524353867320904	0
+T018	NMF	6	12	0	el_tulipan_negro-alejandro_dumas_padre	0.7	Alejandro Dumas	0.7	-0.5785348179801041	0
+T018	NMF	7	21	0	david_copperfield-charles_dickens	1.0	Charles Dickens	1.0	-0.9896632267665625	0
+T019	LDA	0	15	0	sonata_de_primavera-ramon_maria_del_valle-inclan	0.5	Ramon María del Valle Inclán	0.5	-0.6390123116625728	0
+T019	LDA	1	102	32	la_isla_del_tesoro-robert_louis_stevenson	0.2	Robert Louis Stevenson	0.3	-0.3550901662974273	0
+T019	LDA	2	75	13	la_metamorfosis-kafka_franz	0.3	Franz Kafka	0.3	-0.32116021639815784	0
+T019	LDA	3	18	0	el_tulipan_negro-alejandro_dumas_padre	0.6	Alejandro Dumas	0.6	-1.5150228967919193	0
+T020	LDA	0	14	0	sonata_de_primavera-ramon_maria_del_valle-inclan	0.6	Ramon María del Valle Inclán	0.6	-0.6312746441814124	0
+T020	LDA	1	96	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.4	Arthur Conan Doyle	0.4	-0.31843634686890604	0
+T020	LDA	2	82	28	la_metamorfosis-kafka_franz	0.3	Franz Kafka	0.3	-0.3270681260994763	0
+T020	LDA	3	18	0	de_la_tierra_a_la_luna-verne_julio	0.4	Julio Verne	0.4	-1.3425133781263103	0
+T021	NMF	0	164	28	david_copperfield-charles_dickens	0.3	Charles Dickens	0.3	-0.4181930155131509	0
+T021	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8709326815873655	0
+T021	NMF	2	20	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.7455725884907504	0
+T021	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.6990245600791535	0
+T022	NMF	0	164	28	david_copperfield-charles_dickens	0.3	Charles Dickens	0.3	-0.4181930155131509	0
+T022	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8709326815873655	0
+T022	NMF	2	20	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.7455725884907504	0
+T022	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.6990245600791535	0
+T023	LDA	0	1	0	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	0.3	Pedro Antonio de Alarcón	0.3	-1.5778491568360749	0
+T023	LDA	1	197	45	el_lobo_estepario-hesse_herman	0.2	Hermann Hesse	0.2	-0.2708951642578043	0
+T023	LDA	2	2	0	al_faro-woolf_virginia	0.4	Virginia Woolf	0.4	-1.594831496404475	0
+T023	LDA	3	10	0	el_tulipan_negro-alejandro_dumas_padre	0.6	Alejandro Dumas	0.6	-1.2011256193017583	0
+T024	LDA	0	15	0	sonata_de_primavera-ramon_maria_del_valle-inclan	0.6	Ramon María del Valle Inclán	0.6	-0.7066088732481697	0
+T024	LDA	1	98	26	la_isla_del_tesoro-robert_louis_stevenson	0.3	Robert Louis Stevenson	0.4	-0.3374010760330999	0
+T024	LDA	2	79	19	la_metamorfosis-kafka_franz	0.3	Franz Kafka	0.3	-0.33696820664333094	0
+T024	LDA	3	18	0	el_tulipan_negro-alejandro_dumas_padre	0.6	Alejandro Dumas	0.6	-1.318448098795622	0
+T025	LDA	0	15	0	sonata_de_primavera-ramon_maria_del_valle-inclan	0.4	Ramon María del Valle Inclán	0.4	-0.5210181438955763	0
+T025	LDA	1	108	36	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.3	Robert Louis Stevenson	0.3	-0.2824317031645537	0
+T025	LDA	2	71	9	la_metamorfosis-kafka_franz	0.4	Franz Kafka	0.4	-0.30288958841017705	0
+T025	LDA	3	16	0	el_tulipan_negro-alejandro_dumas_padre	0.7	Alejandro Dumas	0.7	-1.5245311118507157	0
+T026	LDA	0	15	0	sonata_de_primavera-ramon_maria_del_valle-inclan	0.4	Ramon María del Valle Inclán	0.4	-0.4566338727680044	0
+T026	LDA	1	108	36	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.2	Robert Louis Stevenson	0.3	-0.27940538527537223	0
+T026	LDA	2	71	9	la_metamorfosis-kafka_franz	0.3	Franz Kafka	0.3	-0.3087716451707789	0
+T026	LDA	3	16	0	el_tulipan_negro-alejandro_dumas_padre	0.7	Alejandro Dumas	0.7	-1.4224735251000216	0
+T027	NMF	0	164	28	david_copperfield-charles_dickens	0.3	Charles Dickens	0.3	-0.4181930155131509	0
+T027	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8709326815873655	0
+T027	NMF	2	20	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.7455725884907504	0
+T027	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.6990245600791535	0
+T028	NMF	0	172	45	david_copperfield-charles_dickens	0.3	Charles Dickens	0.3	-0.3121328562509388	0
+T028	NMF	1	7	0	la_metamorfosis-kafka_franz	0.7	Franz Kafka	0.7	-0.9524353867320904	0
+T028	NMF	2	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.4787424586512178	0
+T028	NMF	3	21	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.7455725884907504	0
+T029	NMF	0	166	28	david_copperfield-charles_dickens	0.3	Charles Dickens	0.3	-0.4181930155131509	0
+T029	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8709326815873655	0
+T029	NMF	2	18	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.7455725884907504	0
+T029	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.6990245600791535	0
+T030	NMF	0	164	28	david_copperfield-charles_dickens	0.3	Charles Dickens	0.3	-0.4181930155131509	0
+T030	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8709326815873655	0
+T030	NMF	2	20	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.7455725884907504	0
+T030	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.6990245600791535	0
+T032	NMF	0	166	28	al_faro-woolf_virginia	0.2	Virginia Woolf	0.2	-0.5649655682468586	0
+T032	NMF	1	16	17	el_sabueso_de_los_baskerville-conan_doyle_arthur	0.7	Arthur Conan Doyle	0.7	-0.8709326815873655	0
+T032	NMF	2	18	0	los_tres_mosqueteros-alejandro_dumas_padre	1.0	Alejandro Dumas	1.0	-0.7455725884907504	0
+T032	NMF	3	10	0	por_el_camino_de_swann-marcel_proust	1.0	Marcel Proust	1.0	-0.6134657244855967	0

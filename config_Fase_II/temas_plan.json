@@ -1,0 +1,663 @@
+{
+  "version": "temas_v1",
+  "seed": 42,
+  "max_features": 5000,
+  "thresholds": {
+    "docente": [
+      3,
+      0.85
+    ],
+    "filtrado": [
+      2,
+      0.95
+    ],
+    "amplio": [
+      1,
+      1.0
+    ]
+  },
+  "rationale": "Plan acotado de un factor respecto a N2/unigramas/4 temas. Umbrales y límite de 5000 características tomados del ejemplo docente; sin SVD. No se selecciona por test.",
+  "test": "reservado, sin transformaciones ni evaluación en paso 6",
+  "trials": [
+    {
+      "stage": "normalizacion",
+      "algo": "LDA",
+      "norm": "N0",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T001"
+    },
+    {
+      "stage": "normalizacion",
+      "algo": "NMF",
+      "norm": "N0",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T002"
+    },
+    {
+      "stage": "normalizacion",
+      "algo": "LDA",
+      "norm": "N1",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T003"
+    },
+    {
+      "stage": "normalizacion",
+      "algo": "NMF",
+      "norm": "N1",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T004"
+    },
+    {
+      "stage": "normalizacion",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T005"
+    },
+    {
+      "stage": "normalizacion",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T006"
+    },
+    {
+      "stage": "umbrales",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "filtrado",
+      "k": 4,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T007"
+    },
+    {
+      "stage": "umbrales",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "filtrado",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T008"
+    },
+    {
+      "stage": "umbrales",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "amplio",
+      "k": 4,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T009"
+    },
+    {
+      "stage": "umbrales",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "amplio",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T010"
+    },
+    {
+      "stage": "ngramas",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        2
+      ],
+      "id": "T011"
+    },
+    {
+      "stage": "ngramas",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        2
+      ],
+      "id": "T012"
+    },
+    {
+      "stage": "numero_temas",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 2,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T013"
+    },
+    {
+      "stage": "numero_temas",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 2,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T014"
+    },
+    {
+      "stage": "numero_temas",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 6,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T015"
+    },
+    {
+      "stage": "numero_temas",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 6,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T016"
+    },
+    {
+      "stage": "numero_temas",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 8,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T017"
+    },
+    {
+      "stage": "numero_temas",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 8,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T018"
+    },
+    {
+      "stage": "iteraciones",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 15,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T019"
+    },
+    {
+      "stage": "iteraciones",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 50,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T020"
+    },
+    {
+      "stage": "iteraciones",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 100,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T021"
+    },
+    {
+      "stage": "iteraciones",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 400,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T022"
+    },
+    {
+      "stage": "learning_method",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 30,
+      "learning_method": "online",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T023"
+    },
+    {
+      "stage": "priors",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": 0.1,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T024"
+    },
+    {
+      "stage": "priors",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": 0.01,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T025"
+    },
+    {
+      "stage": "priors",
+      "algo": "LDA",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 30,
+      "learning_method": "batch",
+      "doc_prior": 0.1,
+      "word_prior": 0.01,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T026"
+    },
+    {
+      "stage": "init",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvd",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T027"
+    },
+    {
+      "stage": "init",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "random",
+      "alpha_W": 0.0,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T028"
+    },
+    {
+      "stage": "regularizacion",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0001,
+      "alpha_H": 0.0,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T029"
+    },
+    {
+      "stage": "regularizacion",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0,
+      "alpha_H": 0.01,
+      "l1_ratio": 0.0,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T030"
+    },
+    {
+      "stage": "regularizacion",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 0.0001,
+      "alpha_H": 0.01,
+      "l1_ratio": 0.5,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T031"
+    },
+    {
+      "stage": "revision_regularizacion",
+      "algo": "NMF",
+      "norm": "N2",
+      "threshold": "docente",
+      "k": 4,
+      "max_iter": 200,
+      "learning_method": "batch",
+      "doc_prior": null,
+      "word_prior": null,
+      "init": "nndsvda",
+      "alpha_W": 1e-06,
+      "alpha_H": 1e-05,
+      "l1_ratio": 0.5,
+      "grams": [
+        1,
+        1
+      ],
+      "id": "T032"
+    }
+  ]
+}

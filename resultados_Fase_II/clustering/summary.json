@@ -1,0 +1,158 @@
+{
+  "version": "clustering_v1",
+  "source_docente": "C:\\Users\\ria31\\Downloads\\Unsupervised text clustering script\\Unsupervised text clustering script\\clustering_texto_pipeline_svd.py",
+  "sha256_docente": "f0615cbfd708b30dd2396395d941ab0f71ee4e35c28a9495243a94626cb9d9b0",
+  "sha256_documents": "c6de4b5a6d3732a41722397505c2d1da408cb3e698e78904297be1fd68459976",
+  "sha256_script": "7f9bdaf897d897fc51d2c51b9c7d4f84e5369e54bfdd896e670015603dd83183",
+  "seed": 42,
+  "test_evaluated": false,
+  "trials": 48,
+  "assignment_rows": 12240,
+  "preferred_exploratory": {
+    "KMeans": {
+      "experiment_id": "C005",
+      "algorithm": "KMeans",
+      "stage": "normalizacion_representacion",
+      "normalizacion": "N0",
+      "representacion": "tfidf",
+      "ngram_range": "[1, 1]",
+      "threshold": "filtrado",
+      "svd": "0",
+      "n_clusters": "4",
+      "init": "k-means++",
+      "n_init": "5",
+      "max_iter": "300",
+      "linkage": "",
+      "metric_algoritmo": "euclidean",
+      "metric_silhouette": "cosine",
+      "espacio": "palabras_tfidf",
+      "features_original": "10378",
+      "features_modelo": "10378",
+      "silhouette_train": "0.07834707860930881",
+      "silhouette_dev": "0.2563041698736964",
+      "dev_assignment": "native_predict",
+      "train_sizes": "[47, 92, 55, 16]",
+      "dev_sizes": "[6, 10, 12, 17]",
+      "min_train_cluster": "16",
+      "max_train_fraction": "0.4380952380952381",
+      "normalized_size_entropy": "0.8971033297141319",
+      "stability_subsample_ARI": "0.4072930546302452",
+      "stability_subsample_values": "[0.41219097938983207, 0.4404479036687832, 0.3692402808321202]",
+      "stability_seed_ARI": "0.5528890954908446",
+      "stability_seed_values": "[0.6132183948822758, 0.4925597960994135]",
+      "n_iter_real": "4",
+      "warnings": "",
+      "seconds": "0.345"
+    },
+    "Agglomerative": {
+      "experiment_id": "C042",
+      "algorithm": "Agglomerative",
+      "stage": "revision_equilibrio_dev",
+      "normalizacion": "N0",
+      "representacion": "tfidf",
+      "ngram_range": "[1, 1]",
+      "threshold": "filtrado",
+      "svd": "50",
+      "n_clusters": "4",
+      "init": "",
+      "n_init": "",
+      "max_iter": "",
+      "linkage": "ward",
+      "metric_algoritmo": "euclidean",
+      "metric_silhouette": "euclidean",
+      "espacio": "SVD50+L2",
+      "features_original": "10378",
+      "features_modelo": "50",
+      "silhouette_train": "0.09934901304785497",
+      "silhouette_dev": "0.41547740971575786",
+      "dev_assignment": "approx_nearest_train_centroid_euclidean",
+      "train_sizes": "[118, 17, 59, 16]",
+      "dev_sizes": "[14, 1, 13, 17]",
+      "min_train_cluster": "16",
+      "max_train_fraction": "0.5619047619047619",
+      "normalized_size_entropy": "0.7792306444561526",
+      "stability_subsample_ARI": "0.5329771026791469",
+      "stability_subsample_values": "[0.5175672350845355, 0.5957404785884238, 0.4856235943644814]",
+      "stability_seed_ARI": "",
+      "stability_seed_values": "[]",
+      "n_iter_real": "",
+      "warnings": "",
+      "seconds": "0.345"
+    }
+  },
+  "singleton_exceptions": [
+    {
+      "experiment_id": "C001",
+      "cluster_id": 0
+    },
+    {
+      "experiment_id": "C002",
+      "cluster_id": 3
+    },
+    {
+      "experiment_id": "C004",
+      "cluster_id": 2
+    },
+    {
+      "experiment_id": "C004",
+      "cluster_id": 3
+    },
+    {
+      "experiment_id": "C008",
+      "cluster_id": 1
+    },
+    {
+      "experiment_id": "C008",
+      "cluster_id": 3
+    },
+    {
+      "experiment_id": "C010",
+      "cluster_id": 3
+    },
+    {
+      "experiment_id": "C013",
+      "cluster_id": 0
+    },
+    {
+      "experiment_id": "C014",
+      "cluster_id": 1
+    },
+    {
+      "experiment_id": "C014",
+      "cluster_id": 3
+    },
+    {
+      "experiment_id": "C016",
+      "cluster_id": 2
+    },
+    {
+      "experiment_id": "C016",
+      "cluster_id": 3
+    },
+    {
+      "experiment_id": "C032",
+      "cluster_id": 3
+    }
+  ],
+  "selection_rule": "Revisión exploratoria posterior a los ensayos, no pre-registrada ni selección final: silhouette dev mayor entre candidatos con min train>=5, fracción máxima train<=.6 y estabilidad de submuestreo ARI>=.3. Un grupo sin asignaciones dev no se elimina artificialmente: dev contiene obras distintas. Comprobar mezcla de obras/personajes antes de paso 7. No comparar directamente silhouette entre espacios o distancias diferentes.",
+  "stability": "ARI entre agrupamiento completo y submuestras train del 80% con semillas 11,22,33, manteniendo representación fija; KMeans además semillas 7,21 en train completo. No es robustez del pipeline completo.",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "validations": {
+    "no_test_assignments": true,
+    "all_experiments_255_assignments": true,
+    "representatives_all_available_up_to_three": true,
+    "preferred_minimum_two_representatives": true,
+    "ten_words_per_cluster": true,
+    "preferred_silhouette_independently_recomputed": true,
+    "preferred_assignments_recomputed": true,
+    "preferred_word_matrices_equal_step4": true,
+    "representatives_unique_and_in_cluster": true,
+    "base_and_step4_artifacts_unchanged": true
+  },
+  "original_first_pass_diagnostic": "El criterio inicial exigía al menos 2 dev por grupo, no encontró candidato aglomerativo equilibrado y recurrió al máximo silhouette (C044). La revisión descarta ese agrupamiento 194/16 como excesivamente concentrado; conserva todos los ensayos y documenta el ajuste usando solo train/dev."
+}

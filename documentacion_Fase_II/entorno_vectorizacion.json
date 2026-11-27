@@ -1,0 +1,12 @@
+{
+  "scikit-learn": "1.9.1",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "joblib": "1.6.0",
+  "threadpoolctl": "3.7.0",
+  "narwhals": "2.28.0",
+  "cloudpickle": "3.1.2",
+  "python": "3.14.3",
+  "executable": "C:\\GitHub\\04_literature_retrieval_II_project_eq10\\.venv\\Scripts\\python.exe",
+  "scope": "Entorno independiente de vectorizaci\u00f3n/modelado. Para regenerar paso 3 se requiere adem\u00e1s spaCy 3.8.16 y es_core_news_sm 3.8.0."
+}

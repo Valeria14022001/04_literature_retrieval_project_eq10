@@ -1,0 +1,27 @@
+experiment_id	cluster_id	lexical_cue	documents_with_cue	cluster_size	note
+C005	0	Gregorio	7	47	indicio lexical revisado; no NER ni tema validado
+C005	0	Ramsay	8	47	indicio lexical revisado; no NER ni tema validado
+C005	0	Swann	4	47	indicio lexical revisado; no NER ni tema validado
+C005	0	Odette	3	47	indicio lexical revisado; no NER ni tema validado
+C005	0	D'Artagnan	1	47	indicio lexical revisado; no NER ni tema validado
+C005	0	Athos	1	47	indicio lexical revisado; no NER ni tema validado
+C005	1	Swann	2	92	indicio lexical revisado; no NER ni tema validado
+C005	1	D'Artagnan	15	92	indicio lexical revisado; no NER ni tema validado
+C005	1	Athos	11	92	indicio lexical revisado; no NER ni tema validado
+C005	1	Milady	9	92	indicio lexical revisado; no NER ni tema validado
+C005	2	Swann	4	55	indicio lexical revisado; no NER ni tema validado
+C005	2	Odette	3	55	indicio lexical revisado; no NER ni tema validado
+C005	3	Holmes	6	16	indicio lexical revisado; no NER ni tema validado
+C005	3	Silver	5	16	indicio lexical revisado; no NER ni tema validado
+C005	3	Hawkins	4	16	indicio lexical revisado; no NER ni tema validado
+C042	0	Gregorio	7	118	indicio lexical revisado; no NER ni tema validado
+C042	0	Ramsay	8	118	indicio lexical revisado; no NER ni tema validado
+C042	0	Swann	10	118	indicio lexical revisado; no NER ni tema validado
+C042	0	Odette	6	118	indicio lexical revisado; no NER ni tema validado
+C042	0	Milady	1	118	indicio lexical revisado; no NER ni tema validado
+C042	1	D'Artagnan	16	17	indicio lexical revisado; no NER ni tema validado
+C042	1	Athos	12	17	indicio lexical revisado; no NER ni tema validado
+C042	1	Milady	8	17	indicio lexical revisado; no NER ni tema validado
+C042	3	Holmes	6	16	indicio lexical revisado; no NER ni tema validado
+C042	3	Silver	5	16	indicio lexical revisado; no NER ni tema validado
+C042	3	Hawkins	4	16	indicio lexical revisado; no NER ni tema validado

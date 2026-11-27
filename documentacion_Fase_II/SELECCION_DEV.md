@@ -1,0 +1,23 @@
+# Selección de configuraciones con desarrollo
+
+La selección usa las salidas exploratorias existentes de 48 ensayos de agrupamiento y 32 de modelado temático. Las configuraciones se fijan para la evaluación posterior. Se usaron las asignaciones y métricas de los 45 pasajes de dev, junto con estructura, estabilidad e interpretación en train. Test y el experimento del martes quedaron fuera. No se reentrenaron los modelos.
+
+| Algoritmo | Ensayo | Configuración | Evidencia en dev |
+|---|---|---|---|
+| K-Means | C005 | N0, TF-IDF, unigramas, min_df=2, max_df=0,95, sin SVD, k=4, k-means++, n_init=5, max_iter=300 | Silhouette coseno 0,2563. Tamaños 6/10/12/17 mediante predict. |
+| Aglomerativo | C042 | N0, TF-IDF, unigramas, min_df=2, max_df=0,95, SVD 50 + norma L2, Ward euclídeo, k=4 | Silhouette euclídeo 0,4155 con centroides de train. Tamaños 14/1/13/17. |
+| LDA | T013 | N2, conteos, unigramas, min_df=3, max_df=0,85, tope 5.000 rasgos, 2 temas, batch, 30 iteraciones, priors efectivos 0,5/0,5 | Perplejidad 4.047,48. Tema de mayor peso en 9/36 pasajes. |
+| NMF | T002 | N0, TF-IDF, unigramas, min_df=3, max_df=0,85, tope 5.000 rasgos, 4 componentes, nndsvda, max_iter=200, sin regularización | Error de Frobenius 5,4106 en su espacio. Componente de mayor peso en 13/14/17/1 pasajes. |
+
+## Justificación y límites
+
+- **K-Means.** C005 ocupa los cuatro grupos en dev y el mayor grupo de train reúne 92/210 pasajes. Su ARI medio por submuestreo es 0,4073 y por cambios de semilla 0,5529. C027 logra 0,6141 de silhouette en otro espacio (SVD 100), pero concentra 152/210 en un grupo de train y en dev solo ocupa dos de sus cuatro grupos. El vocabulario de C005 distingue voz narrativa, diálogo y ortografía editorial. El grupo de El sabueso de los Baskerville y La isla del tesoro ilustra el efecto de formas como «á» y «Vd.».
+- **Aglomerativo.** C042 conserva cuatro grupos con al menos 16 pasajes en train y ocupa los cuatro en dev. Su ARI medio por submuestreo es 0,5330. C044 tiene silhouette de 0,6344 y ARI de 1,0, con 194/210 pasajes de train en un solo grupo. C042 conserva más estructura, aunque un grupo recibe un único pasaje dev y en train sus 17 integrantes proceden de Los tres mosqueteros. Ward produce etiquetas nativas en train. El vecino por centroide de train es una aproximación externa para dev y para el eventual análisis de test. Los silhouettes de C005 y C042 se calculan en espacios, distancias y esquemas de asignación diferentes.
+- **LDA.** Dentro del grupo con vocabulario idéntico y los mismos pasajes dev (N2_8ffa626175a7), T013 logra 4.047,48 frente a 6.339,98 de T005 y 6.304,30 de T020. T023 queda cerca (4.142,95), con un solo tema dominante en los 45 pasajes. T013 conserva dos temas dominantes y sus diez pasajes de mayor peso por tema tienen una concentración máxima de 30 % en una obra. A cambio, los términos «dar», «puerta», «sentir» y «señor», «querer», «día» solo permiten una lectura amplia. El Jaccard entre las dos listas top 10 es 0,1765 y el predominio 9/36 muestra un desequilibrio residual.
+- **NMF.** T002 es el único ensayo NMF con cuatro componentes dominantes al menos una vez en dev. T006 y T016 concentran los 45 pasajes en dos componentes (28/17), aunque usan N2 y sus errores de reconstrucción corresponden a otro espacio. La elección de T002 privilegia cobertura en obras de desarrollo. El componente de primera persona destaca «me», «mi», «yo» y el de diálogo conserva guiones, puntos suspensivos y «dijo». Uno de sus componentes solo domina un pasaje dev y todos sus diez pasajes de mayor peso en train son de Los tres mosqueteros. La coherencia UMass de train es −0,8455. Conviene describir los factores como señales de voz, edición y obra junto con posibles motivos narrativos.
+
+## Archivos para reproducir la decisión
+
+- `seleccion_dev.json` identifica el plan, sus parámetros, la semilla y la ruta de cada modelo. Los modelos se ajustaron con train.
+- Evidencia de origen en `resultados/experimentos/{clustering,temas}.tsv`, perfiles y palabras en `resultados/{clustering,temas}/`, y planes en `config/`.
+- `metadatos_corregidos_por_obra.tsv` enlaza 33 obras por book_id y conserva los valores heredados para trazabilidad. El idioma del pasaje es español en las 33 obras. El idioma original se corrige en las 25 traducidas. «Crimen y castigo» se usa como forma normalizada del título, y las demás variantes heredadas se conservan en su columna. La tabla registra a Lloyd Osbourne como coautor y a Auguste Maquet como colaborador en las tres obras de Dumas, según las referencias del catálogo auxiliar y las fuentes enlazadas. La edición y el traductor quedan sin verificar. La tabla auxiliar sirve para interpretar resultados y el corpus congelado conserva sus valores.

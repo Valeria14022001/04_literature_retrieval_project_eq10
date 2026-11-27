@@ -1,0 +1,2803 @@
+experiment_id	cluster_id	metadata	value	count
+C001	0	book_id	cumbres_borrascosas-bronte_emily	1
+C001	0	author	Emily Brontë	1
+C001	1	book_id	al_faro-woolf_virginia	8
+C001	1	book_id	crimen_y_castigo-dostoyevski_fiodor	2
+C001	1	book_id	cumbres_borrascosas-bronte_emily	2
+C001	1	book_id	de_la_tierra_a_la_luna-verne_julio	5
+C001	1	book_id	dracula-stoker_bram	1
+C001	1	book_id	el_horla-guy_de_maupassant	1
+C001	1	book_id	el_lobo_estepario-hesse_herman	1
+C001	1	book_id	el_principito-antoine_de_saint-exupery	1
+C001	1	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	4
+C001	1	book_id	el_tulipan_negro-alejandro_dumas_padre	3
+C001	1	book_id	frankenstein-mary_shelley	3
+C001	1	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C001	1	book_id	la_metamorfosis-kafka_franz	5
+C001	1	book_id	madame_bovary-gustave_flaubert	10
+C001	1	book_id	pepita_jimenez-juan_valera	1
+C001	1	book_id	por_el_camino_de_swann-marcel_proust	4
+C001	1	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	3
+C001	1	author	Alejandro Dumas	3
+C001	1	author	Antoine de Saint-Exupéry	1
+C001	1	author	Bram Stoker	1
+C001	1	author	Emily Brontë	2
+C001	1	author	Fiódor Dostoyevski	2
+C001	1	author	Franz Kafka	5
+C001	1	author	Gustave Flaubert	10
+C001	1	author	Gustavo Adolfo Bécquer	1
+C001	1	author	Guy de Maupassant	1
+C001	1	author	Hermann Hesse	1
+C001	1	author	Juan Valera	1
+C001	1	author	Julio Verne	5
+C001	1	author	Marcel Proust	4
+C001	1	author	Mary Shelley	3
+C001	1	author	Pedro Antonio de Alarcón	4
+C001	1	author	Ramon María del Valle Inclán	3
+C001	1	author	Virginia Woolf	8
+C001	2	book_id	crimen_y_castigo-dostoyevski_fiodor	10
+C001	2	book_id	cumbres_borrascosas-bronte_emily	6
+C001	2	book_id	david_copperfield-charles_dickens	8
+C001	2	book_id	de_la_tierra_a_la_luna-verne_julio	3
+C001	2	book_id	dracula-stoker_bram	11
+C001	2	book_id	el_lobo_estepario-hesse_herman	4
+C001	2	book_id	el_principito-antoine_de_saint-exupery	2
+C001	2	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C001	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	4
+C001	2	book_id	el_tulipan_negro-alejandro_dumas_padre	5
+C001	2	book_id	frankenstein-mary_shelley	3
+C001	2	book_id	la_isla_del_tesoro-robert_louis_stevenson	7
+C001	2	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C001	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	16
+C001	2	book_id	misericordia-benito_perez_galdos	6
+C001	2	book_id	pepita_jimenez-juan_valera	7
+C001	2	book_id	por_el_camino_de_swann-marcel_proust	9
+C001	2	author	Alejandro Dumas	21
+C001	2	author	Antoine de Saint-Exupéry	2
+C001	2	author	Arthur Conan Doyle	8
+C001	2	author	Benito Pérez Galdós	6
+C001	2	author	Bram Stoker	11
+C001	2	author	Charles Dickens	8
+C001	2	author	Emily Brontë	6
+C001	2	author	Fiódor Dostoyevski	10
+C001	2	author	Hermann Hesse	4
+C001	2	author	Juan Valera	7
+C001	2	author	Julio Verne	3
+C001	2	author	Marcel Proust	9
+C001	2	author	Mary Shelley	3
+C001	2	author	Pedro Antonio de Alarcón	4
+C001	2	author	Robert Louis Stevenson	15
+C001	3	book_id	crimen_y_castigo-dostoyevski_fiodor	3
+C001	3	book_id	cumbres_borrascosas-bronte_emily	1
+C001	3	book_id	david_copperfield-charles_dickens	12
+C001	3	book_id	dracula-stoker_bram	2
+C001	3	book_id	el_horla-guy_de_maupassant	1
+C001	3	book_id	el_lobo_estepario-hesse_herman	3
+C001	3	book_id	el_principito-antoine_de_saint-exupery	1
+C001	3	book_id	frankenstein-mary_shelley	2
+C001	3	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C001	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	1
+C001	3	book_id	la_metamorfosis-kafka_franz	2
+C001	3	book_id	los_tres_mosqueteros-alejandro_dumas_padre	2
+C001	3	book_id	misericordia-benito_perez_galdos	2
+C001	3	book_id	por_el_camino_de_swann-marcel_proust	1
+C001	3	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	3
+C001	3	author	Alejandro Dumas	2
+C001	3	author	Antoine de Saint-Exupéry	1
+C001	3	author	Benito Pérez Galdós	2
+C001	3	author	Bram Stoker	2
+C001	3	author	Charles Dickens	12
+C001	3	author	Emily Brontë	1
+C001	3	author	Fiódor Dostoyevski	3
+C001	3	author	Franz Kafka	2
+C001	3	author	Gustavo Adolfo Bécquer	1
+C001	3	author	Guy de Maupassant	1
+C001	3	author	Hermann Hesse	3
+C001	3	author	Marcel Proust	1
+C001	3	author	Mary Shelley	2
+C001	3	author	Ramon María del Valle Inclán	3
+C001	3	author	Robert Louis Stevenson	1
+C002	0	book_id	frankenstein-mary_shelley	1
+C002	0	book_id	misericordia-benito_perez_galdos	1
+C002	0	author	Benito Pérez Galdós	1
+C002	0	author	Mary Shelley	1
+C002	1	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C002	1	author	Julio Verne	8
+C002	2	book_id	al_faro-woolf_virginia	8
+C002	2	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C002	2	book_id	cumbres_borrascosas-bronte_emily	10
+C002	2	book_id	david_copperfield-charles_dickens	20
+C002	2	book_id	dracula-stoker_bram	14
+C002	2	book_id	el_horla-guy_de_maupassant	2
+C002	2	book_id	el_lobo_estepario-hesse_herman	8
+C002	2	book_id	el_principito-antoine_de_saint-exupery	4
+C002	2	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C002	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C002	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C002	2	book_id	frankenstein-mary_shelley	7
+C002	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C002	2	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C002	2	book_id	la_metamorfosis-kafka_franz	7
+C002	2	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C002	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C002	2	book_id	madame_bovary-gustave_flaubert	10
+C002	2	book_id	misericordia-benito_perez_galdos	7
+C002	2	book_id	pepita_jimenez-juan_valera	8
+C002	2	book_id	por_el_camino_de_swann-marcel_proust	14
+C002	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C002	2	author	Alejandro Dumas	26
+C002	2	author	Antoine de Saint-Exupéry	4
+C002	2	author	Arthur Conan Doyle	8
+C002	2	author	Benito Pérez Galdós	7
+C002	2	author	Bram Stoker	14
+C002	2	author	Charles Dickens	20
+C002	2	author	Emily Brontë	10
+C002	2	author	Fiódor Dostoyevski	15
+C002	2	author	Franz Kafka	7
+C002	2	author	Gustave Flaubert	10
+C002	2	author	Gustavo Adolfo Bécquer	2
+C002	2	author	Guy de Maupassant	2
+C002	2	author	Hermann Hesse	8
+C002	2	author	Juan Valera	8
+C002	2	author	Marcel Proust	14
+C002	2	author	Mary Shelley	7
+C002	2	author	Pedro Antonio de Alarcón	7
+C002	2	author	Ramon María del Valle Inclán	6
+C002	2	author	Robert Louis Stevenson	16
+C002	2	author	Virginia Woolf	8
+C002	3	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C002	3	author	Pedro Antonio de Alarcón	1
+C003	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	7
+C003	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C003	0	author	Arthur Conan Doyle	7
+C003	0	author	Robert Louis Stevenson	8
+C003	1	book_id	al_faro-woolf_virginia	8
+C003	1	book_id	crimen_y_castigo-dostoyevski_fiodor	4
+C003	1	book_id	cumbres_borrascosas-bronte_emily	2
+C003	1	book_id	david_copperfield-charles_dickens	2
+C003	1	book_id	de_la_tierra_a_la_luna-verne_julio	5
+C003	1	book_id	dracula-stoker_bram	5
+C003	1	book_id	el_lobo_estepario-hesse_herman	2
+C003	1	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	3
+C003	1	book_id	el_tulipan_negro-alejandro_dumas_padre	5
+C003	1	book_id	frankenstein-mary_shelley	1
+C003	1	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C003	1	book_id	la_metamorfosis-kafka_franz	7
+C003	1	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	1
+C003	1	book_id	los_tres_mosqueteros-alejandro_dumas_padre	10
+C003	1	book_id	madame_bovary-gustave_flaubert	6
+C003	1	book_id	misericordia-benito_perez_galdos	7
+C003	1	book_id	pepita_jimenez-juan_valera	2
+C003	1	book_id	por_el_camino_de_swann-marcel_proust	11
+C003	1	author	Alejandro Dumas	15
+C003	1	author	Benito Pérez Galdós	7
+C003	1	author	Bram Stoker	5
+C003	1	author	Charles Dickens	2
+C003	1	author	Emily Brontë	2
+C003	1	author	Fiódor Dostoyevski	4
+C003	1	author	Franz Kafka	7
+C003	1	author	Gustave Flaubert	6
+C003	1	author	Gustavo Adolfo Bécquer	2
+C003	1	author	Hermann Hesse	2
+C003	1	author	Juan Valera	2
+C003	1	author	Julio Verne	5
+C003	1	author	Marcel Proust	11
+C003	1	author	Mary Shelley	1
+C003	1	author	Pedro Antonio de Alarcón	3
+C003	1	author	Robert Louis Stevenson	1
+C003	1	author	Virginia Woolf	8
+C003	2	book_id	crimen_y_castigo-dostoyevski_fiodor	4
+C003	2	book_id	cumbres_borrascosas-bronte_emily	3
+C003	2	book_id	david_copperfield-charles_dickens	18
+C003	2	book_id	dracula-stoker_bram	8
+C003	2	book_id	el_horla-guy_de_maupassant	2
+C003	2	book_id	el_lobo_estepario-hesse_herman	6
+C003	2	book_id	el_principito-antoine_de_saint-exupery	1
+C003	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	3
+C003	2	book_id	el_tulipan_negro-alejandro_dumas_padre	3
+C003	2	book_id	frankenstein-mary_shelley	7
+C003	2	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	7
+C003	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	8
+C003	2	book_id	madame_bovary-gustave_flaubert	1
+C003	2	book_id	misericordia-benito_perez_galdos	1
+C003	2	book_id	pepita_jimenez-juan_valera	6
+C003	2	book_id	por_el_camino_de_swann-marcel_proust	2
+C003	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C003	2	author	Alejandro Dumas	11
+C003	2	author	Antoine de Saint-Exupéry	1
+C003	2	author	Benito Pérez Galdós	1
+C003	2	author	Bram Stoker	8
+C003	2	author	Charles Dickens	18
+C003	2	author	Emily Brontë	3
+C003	2	author	Fiódor Dostoyevski	4
+C003	2	author	Gustave Flaubert	1
+C003	2	author	Guy de Maupassant	2
+C003	2	author	Hermann Hesse	6
+C003	2	author	Juan Valera	6
+C003	2	author	Marcel Proust	2
+C003	2	author	Mary Shelley	7
+C003	2	author	Pedro Antonio de Alarcón	3
+C003	2	author	Ramon María del Valle Inclán	6
+C003	2	author	Robert Louis Stevenson	7
+C003	3	book_id	crimen_y_castigo-dostoyevski_fiodor	7
+C003	3	book_id	cumbres_borrascosas-bronte_emily	5
+C003	3	book_id	de_la_tierra_a_la_luna-verne_julio	3
+C003	3	book_id	dracula-stoker_bram	1
+C003	3	book_id	el_principito-antoine_de_saint-exupery	3
+C003	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	1
+C003	3	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	2
+C003	3	book_id	madame_bovary-gustave_flaubert	3
+C003	3	book_id	por_el_camino_de_swann-marcel_proust	1
+C003	3	author	Antoine de Saint-Exupéry	3
+C003	3	author	Arthur Conan Doyle	1
+C003	3	author	Bram Stoker	1
+C003	3	author	Emily Brontë	5
+C003	3	author	Fiódor Dostoyevski	7
+C003	3	author	Gustave Flaubert	3
+C003	3	author	Julio Verne	3
+C003	3	author	Marcel Proust	1
+C003	3	author	Pedro Antonio de Alarcón	2
+C004	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C004	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C004	0	author	Arthur Conan Doyle	8
+C004	0	author	Robert Louis Stevenson	8
+C004	1	book_id	al_faro-woolf_virginia	8
+C004	1	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C004	1	book_id	cumbres_borrascosas-bronte_emily	10
+C004	1	book_id	david_copperfield-charles_dickens	20
+C004	1	book_id	de_la_tierra_a_la_luna-verne_julio	7
+C004	1	book_id	dracula-stoker_bram	14
+C004	1	book_id	el_horla-guy_de_maupassant	2
+C004	1	book_id	el_lobo_estepario-hesse_herman	8
+C004	1	book_id	el_principito-antoine_de_saint-exupery	4
+C004	1	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C004	1	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C004	1	book_id	frankenstein-mary_shelley	8
+C004	1	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C004	1	book_id	la_metamorfosis-kafka_franz	7
+C004	1	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C004	1	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C004	1	book_id	madame_bovary-gustave_flaubert	10
+C004	1	book_id	misericordia-benito_perez_galdos	8
+C004	1	book_id	pepita_jimenez-juan_valera	7
+C004	1	book_id	por_el_camino_de_swann-marcel_proust	14
+C004	1	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C004	1	author	Alejandro Dumas	26
+C004	1	author	Antoine de Saint-Exupéry	4
+C004	1	author	Benito Pérez Galdós	8
+C004	1	author	Bram Stoker	14
+C004	1	author	Charles Dickens	20
+C004	1	author	Emily Brontë	10
+C004	1	author	Fiódor Dostoyevski	15
+C004	1	author	Franz Kafka	7
+C004	1	author	Gustave Flaubert	10
+C004	1	author	Gustavo Adolfo Bécquer	2
+C004	1	author	Guy de Maupassant	2
+C004	1	author	Hermann Hesse	8
+C004	1	author	Juan Valera	7
+C004	1	author	Julio Verne	7
+C004	1	author	Marcel Proust	14
+C004	1	author	Mary Shelley	8
+C004	1	author	Pedro Antonio de Alarcón	8
+C004	1	author	Ramon María del Valle Inclán	6
+C004	1	author	Robert Louis Stevenson	8
+C004	1	author	Virginia Woolf	8
+C004	2	book_id	de_la_tierra_a_la_luna-verne_julio	1
+C004	2	author	Julio Verne	1
+C004	3	book_id	pepita_jimenez-juan_valera	1
+C004	3	author	Juan Valera	1
+C005	0	book_id	al_faro-woolf_virginia	8
+C005	0	book_id	crimen_y_castigo-dostoyevski_fiodor	3
+C005	0	book_id	cumbres_borrascosas-bronte_emily	1
+C005	0	book_id	de_la_tierra_a_la_luna-verne_julio	4
+C005	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C005	0	book_id	el_tulipan_negro-alejandro_dumas_padre	4
+C005	0	book_id	frankenstein-mary_shelley	1
+C005	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C005	0	book_id	la_metamorfosis-kafka_franz	7
+C005	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	1
+C005	0	book_id	madame_bovary-gustave_flaubert	5
+C005	0	book_id	misericordia-benito_perez_galdos	3
+C005	0	book_id	pepita_jimenez-juan_valera	1
+C005	0	book_id	por_el_camino_de_swann-marcel_proust	6
+C005	0	author	Alejandro Dumas	5
+C005	0	author	Benito Pérez Galdós	3
+C005	0	author	Emily Brontë	1
+C005	0	author	Fiódor Dostoyevski	3
+C005	0	author	Franz Kafka	7
+C005	0	author	Gustave Flaubert	5
+C005	0	author	Gustavo Adolfo Bécquer	2
+C005	0	author	Juan Valera	1
+C005	0	author	Julio Verne	4
+C005	0	author	Marcel Proust	6
+C005	0	author	Mary Shelley	1
+C005	0	author	Pedro Antonio de Alarcón	1
+C005	0	author	Virginia Woolf	8
+C005	1	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C005	1	book_id	cumbres_borrascosas-bronte_emily	2
+C005	1	book_id	david_copperfield-charles_dickens	20
+C005	1	book_id	dracula-stoker_bram	8
+C005	1	book_id	el_horla-guy_de_maupassant	2
+C005	1	book_id	el_lobo_estepario-hesse_herman	8
+C005	1	book_id	el_tulipan_negro-alejandro_dumas_padre	4
+C005	1	book_id	frankenstein-mary_shelley	6
+C005	1	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C005	1	book_id	los_tres_mosqueteros-alejandro_dumas_padre	17
+C005	1	book_id	misericordia-benito_perez_galdos	1
+C005	1	book_id	pepita_jimenez-juan_valera	6
+C005	1	book_id	por_el_camino_de_swann-marcel_proust	3
+C005	1	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C005	1	author	Alejandro Dumas	21
+C005	1	author	Benito Pérez Galdós	1
+C005	1	author	Bram Stoker	8
+C005	1	author	Charles Dickens	20
+C005	1	author	Emily Brontë	2
+C005	1	author	Fiódor Dostoyevski	1
+C005	1	author	Guy de Maupassant	2
+C005	1	author	Hermann Hesse	8
+C005	1	author	Juan Valera	6
+C005	1	author	Marcel Proust	3
+C005	1	author	Mary Shelley	6
+C005	1	author	Ramon María del Valle Inclán	6
+C005	1	author	Robert Louis Stevenson	8
+C005	2	book_id	crimen_y_castigo-dostoyevski_fiodor	11
+C005	2	book_id	cumbres_borrascosas-bronte_emily	7
+C005	2	book_id	de_la_tierra_a_la_luna-verne_julio	4
+C005	2	book_id	dracula-stoker_bram	6
+C005	2	book_id	el_principito-antoine_de_saint-exupery	4
+C005	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C005	2	book_id	frankenstein-mary_shelley	1
+C005	2	book_id	madame_bovary-gustave_flaubert	5
+C005	2	book_id	misericordia-benito_perez_galdos	4
+C005	2	book_id	pepita_jimenez-juan_valera	1
+C005	2	book_id	por_el_camino_de_swann-marcel_proust	5
+C005	2	author	Antoine de Saint-Exupéry	4
+C005	2	author	Benito Pérez Galdós	4
+C005	2	author	Bram Stoker	6
+C005	2	author	Emily Brontë	7
+C005	2	author	Fiódor Dostoyevski	11
+C005	2	author	Gustave Flaubert	5
+C005	2	author	Juan Valera	1
+C005	2	author	Julio Verne	4
+C005	2	author	Marcel Proust	5
+C005	2	author	Mary Shelley	1
+C005	2	author	Pedro Antonio de Alarcón	7
+C005	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C005	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C005	3	author	Arthur Conan Doyle	8
+C005	3	author	Robert Louis Stevenson	8
+C006	0	book_id	al_faro-woolf_virginia	8
+C006	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C006	0	book_id	cumbres_borrascosas-bronte_emily	10
+C006	0	book_id	david_copperfield-charles_dickens	20
+C006	0	book_id	de_la_tierra_a_la_luna-verne_julio	4
+C006	0	book_id	dracula-stoker_bram	14
+C006	0	book_id	el_horla-guy_de_maupassant	2
+C006	0	book_id	el_lobo_estepario-hesse_herman	8
+C006	0	book_id	el_principito-antoine_de_saint-exupery	4
+C006	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C006	0	book_id	el_tulipan_negro-alejandro_dumas_padre	1
+C006	0	book_id	frankenstein-mary_shelley	8
+C006	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C006	0	book_id	la_metamorfosis-kafka_franz	7
+C006	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C006	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C006	0	book_id	madame_bovary-gustave_flaubert	10
+C006	0	book_id	misericordia-benito_perez_galdos	8
+C006	0	book_id	pepita_jimenez-juan_valera	8
+C006	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C006	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C006	0	author	Alejandro Dumas	19
+C006	0	author	Antoine de Saint-Exupéry	4
+C006	0	author	Benito Pérez Galdós	8
+C006	0	author	Bram Stoker	14
+C006	0	author	Charles Dickens	20
+C006	0	author	Emily Brontë	10
+C006	0	author	Fiódor Dostoyevski	15
+C006	0	author	Franz Kafka	7
+C006	0	author	Gustave Flaubert	10
+C006	0	author	Gustavo Adolfo Bécquer	2
+C006	0	author	Guy de Maupassant	2
+C006	0	author	Hermann Hesse	8
+C006	0	author	Juan Valera	8
+C006	0	author	Julio Verne	4
+C006	0	author	Marcel Proust	14
+C006	0	author	Mary Shelley	8
+C006	0	author	Pedro Antonio de Alarcón	8
+C006	0	author	Ramon María del Valle Inclán	6
+C006	0	author	Robert Louis Stevenson	8
+C006	0	author	Virginia Woolf	8
+C006	1	book_id	el_tulipan_negro-alejandro_dumas_padre	7
+C006	1	author	Alejandro Dumas	7
+C006	2	book_id	de_la_tierra_a_la_luna-verne_julio	4
+C006	2	author	Julio Verne	4
+C006	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C006	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C006	3	author	Arthur Conan Doyle	8
+C006	3	author	Robert Louis Stevenson	8
+C007	0	book_id	al_faro-woolf_virginia	8
+C007	0	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C007	0	book_id	cumbres_borrascosas-bronte_emily	4
+C007	0	book_id	david_copperfield-charles_dickens	1
+C007	0	book_id	dracula-stoker_bram	4
+C007	0	book_id	el_horla-guy_de_maupassant	1
+C007	0	book_id	el_lobo_estepario-hesse_herman	2
+C007	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	1
+C007	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C007	0	book_id	frankenstein-mary_shelley	1
+C007	0	book_id	la_metamorfosis-kafka_franz	6
+C007	0	book_id	madame_bovary-gustave_flaubert	5
+C007	0	book_id	misericordia-benito_perez_galdos	2
+C007	0	book_id	por_el_camino_de_swann-marcel_proust	1
+C007	0	author	Arthur Conan Doyle	1
+C007	0	author	Benito Pérez Galdós	2
+C007	0	author	Bram Stoker	4
+C007	0	author	Charles Dickens	1
+C007	0	author	Emily Brontë	4
+C007	0	author	Fiódor Dostoyevski	1
+C007	0	author	Franz Kafka	6
+C007	0	author	Gustave Flaubert	5
+C007	0	author	Guy de Maupassant	1
+C007	0	author	Hermann Hesse	2
+C007	0	author	Marcel Proust	1
+C007	0	author	Mary Shelley	1
+C007	0	author	Pedro Antonio de Alarcón	1
+C007	0	author	Virginia Woolf	8
+C007	1	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C007	1	author	Ramon María del Valle Inclán	6
+C007	2	book_id	crimen_y_castigo-dostoyevski_fiodor	3
+C007	2	book_id	cumbres_borrascosas-bronte_emily	2
+C007	2	book_id	david_copperfield-charles_dickens	15
+C007	2	book_id	de_la_tierra_a_la_luna-verne_julio	3
+C007	2	book_id	dracula-stoker_bram	4
+C007	2	book_id	el_lobo_estepario-hesse_herman	4
+C007	2	book_id	el_principito-antoine_de_saint-exupery	3
+C007	2	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	3
+C007	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	2
+C007	2	book_id	frankenstein-mary_shelley	2
+C007	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C007	2	book_id	la_isla_del_tesoro-robert_louis_stevenson	3
+C007	2	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	1
+C007	2	book_id	madame_bovary-gustave_flaubert	1
+C007	2	book_id	misericordia-benito_perez_galdos	3
+C007	2	book_id	pepita_jimenez-juan_valera	2
+C007	2	book_id	por_el_camino_de_swann-marcel_proust	10
+C007	2	author	Antoine de Saint-Exupéry	3
+C007	2	author	Arthur Conan Doyle	3
+C007	2	author	Benito Pérez Galdós	3
+C007	2	author	Bram Stoker	4
+C007	2	author	Charles Dickens	15
+C007	2	author	Emily Brontë	2
+C007	2	author	Fiódor Dostoyevski	3
+C007	2	author	Gustave Flaubert	1
+C007	2	author	Gustavo Adolfo Bécquer	1
+C007	2	author	Hermann Hesse	4
+C007	2	author	Juan Valera	2
+C007	2	author	Julio Verne	3
+C007	2	author	Marcel Proust	10
+C007	2	author	Mary Shelley	2
+C007	2	author	Pedro Antonio de Alarcón	2
+C007	2	author	Robert Louis Stevenson	4
+C007	3	book_id	crimen_y_castigo-dostoyevski_fiodor	11
+C007	3	book_id	cumbres_borrascosas-bronte_emily	4
+C007	3	book_id	david_copperfield-charles_dickens	4
+C007	3	book_id	de_la_tierra_a_la_luna-verne_julio	5
+C007	3	book_id	dracula-stoker_bram	6
+C007	3	book_id	el_horla-guy_de_maupassant	1
+C007	3	book_id	el_lobo_estepario-hesse_herman	2
+C007	3	book_id	el_principito-antoine_de_saint-exupery	1
+C007	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	4
+C007	3	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	5
+C007	3	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C007	3	book_id	frankenstein-mary_shelley	5
+C007	3	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C007	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	5
+C007	3	book_id	la_metamorfosis-kafka_franz	1
+C007	3	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	7
+C007	3	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C007	3	book_id	madame_bovary-gustave_flaubert	4
+C007	3	book_id	misericordia-benito_perez_galdos	3
+C007	3	book_id	pepita_jimenez-juan_valera	6
+C007	3	book_id	por_el_camino_de_swann-marcel_proust	3
+C007	3	author	Alejandro Dumas	26
+C007	3	author	Antoine de Saint-Exupéry	1
+C007	3	author	Arthur Conan Doyle	4
+C007	3	author	Benito Pérez Galdós	3
+C007	3	author	Bram Stoker	6
+C007	3	author	Charles Dickens	4
+C007	3	author	Emily Brontë	4
+C007	3	author	Fiódor Dostoyevski	11
+C007	3	author	Franz Kafka	1
+C007	3	author	Gustave Flaubert	4
+C007	3	author	Gustavo Adolfo Bécquer	1
+C007	3	author	Guy de Maupassant	1
+C007	3	author	Hermann Hesse	2
+C007	3	author	Juan Valera	6
+C007	3	author	Julio Verne	5
+C007	3	author	Marcel Proust	3
+C007	3	author	Mary Shelley	5
+C007	3	author	Pedro Antonio de Alarcón	5
+C007	3	author	Robert Louis Stevenson	12
+C008	0	book_id	al_faro-woolf_virginia	8
+C008	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C008	0	book_id	cumbres_borrascosas-bronte_emily	10
+C008	0	book_id	david_copperfield-charles_dickens	20
+C008	0	book_id	dracula-stoker_bram	14
+C008	0	book_id	el_horla-guy_de_maupassant	2
+C008	0	book_id	el_lobo_estepario-hesse_herman	8
+C008	0	book_id	el_principito-antoine_de_saint-exupery	4
+C008	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C008	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C008	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C008	0	book_id	frankenstein-mary_shelley	8
+C008	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C008	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C008	0	book_id	la_metamorfosis-kafka_franz	7
+C008	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C008	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C008	0	book_id	madame_bovary-gustave_flaubert	10
+C008	0	book_id	misericordia-benito_perez_galdos	8
+C008	0	book_id	pepita_jimenez-juan_valera	8
+C008	0	book_id	por_el_camino_de_swann-marcel_proust	13
+C008	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C008	0	author	Alejandro Dumas	26
+C008	0	author	Antoine de Saint-Exupéry	4
+C008	0	author	Arthur Conan Doyle	8
+C008	0	author	Benito Pérez Galdós	8
+C008	0	author	Bram Stoker	14
+C008	0	author	Charles Dickens	20
+C008	0	author	Emily Brontë	10
+C008	0	author	Fiódor Dostoyevski	15
+C008	0	author	Franz Kafka	7
+C008	0	author	Gustave Flaubert	10
+C008	0	author	Gustavo Adolfo Bécquer	2
+C008	0	author	Guy de Maupassant	2
+C008	0	author	Hermann Hesse	8
+C008	0	author	Juan Valera	8
+C008	0	author	Marcel Proust	13
+C008	0	author	Mary Shelley	8
+C008	0	author	Pedro Antonio de Alarcón	7
+C008	0	author	Ramon María del Valle Inclán	6
+C008	0	author	Robert Louis Stevenson	16
+C008	0	author	Virginia Woolf	8
+C008	1	book_id	por_el_camino_de_swann-marcel_proust	1
+C008	1	author	Marcel Proust	1
+C008	2	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C008	2	author	Julio Verne	8
+C008	3	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C008	3	author	Pedro Antonio de Alarcón	1
+C009	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	6
+C009	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	6
+C009	0	author	Arthur Conan Doyle	6
+C009	0	author	Robert Louis Stevenson	6
+C009	1	book_id	de_la_tierra_a_la_luna-verne_julio	5
+C009	1	author	Julio Verne	5
+C009	2	book_id	al_faro-woolf_virginia	8
+C009	2	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C009	2	book_id	cumbres_borrascosas-bronte_emily	10
+C009	2	book_id	david_copperfield-charles_dickens	20
+C009	2	book_id	de_la_tierra_a_la_luna-verne_julio	3
+C009	2	book_id	dracula-stoker_bram	14
+C009	2	book_id	el_horla-guy_de_maupassant	2
+C009	2	book_id	el_lobo_estepario-hesse_herman	8
+C009	2	book_id	el_principito-antoine_de_saint-exupery	4
+C009	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C009	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C009	2	book_id	frankenstein-mary_shelley	8
+C009	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C009	2	book_id	la_metamorfosis-kafka_franz	7
+C009	2	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C009	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C009	2	book_id	madame_bovary-gustave_flaubert	10
+C009	2	book_id	misericordia-benito_perez_galdos	8
+C009	2	book_id	pepita_jimenez-juan_valera	8
+C009	2	book_id	por_el_camino_de_swann-marcel_proust	14
+C009	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C009	2	author	Alejandro Dumas	26
+C009	2	author	Antoine de Saint-Exupéry	4
+C009	2	author	Benito Pérez Galdós	8
+C009	2	author	Bram Stoker	14
+C009	2	author	Charles Dickens	20
+C009	2	author	Emily Brontë	10
+C009	2	author	Fiódor Dostoyevski	15
+C009	2	author	Franz Kafka	7
+C009	2	author	Gustave Flaubert	10
+C009	2	author	Gustavo Adolfo Bécquer	2
+C009	2	author	Guy de Maupassant	2
+C009	2	author	Hermann Hesse	8
+C009	2	author	Juan Valera	8
+C009	2	author	Julio Verne	3
+C009	2	author	Marcel Proust	14
+C009	2	author	Mary Shelley	8
+C009	2	author	Pedro Antonio de Alarcón	8
+C009	2	author	Ramon María del Valle Inclán	6
+C009	2	author	Robert Louis Stevenson	8
+C009	2	author	Virginia Woolf	8
+C009	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	2
+C009	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	2
+C009	3	author	Arthur Conan Doyle	2
+C009	3	author	Robert Louis Stevenson	2
+C010	0	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C010	0	book_id	el_principito-antoine_de_saint-exupery	4
+C010	0	author	Antoine de Saint-Exupéry	4
+C010	0	author	Julio Verne	8
+C010	1	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C010	1	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C010	1	author	Arthur Conan Doyle	8
+C010	1	author	Robert Louis Stevenson	8
+C010	2	book_id	al_faro-woolf_virginia	8
+C010	2	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C010	2	book_id	cumbres_borrascosas-bronte_emily	10
+C010	2	book_id	david_copperfield-charles_dickens	20
+C010	2	book_id	dracula-stoker_bram	14
+C010	2	book_id	el_horla-guy_de_maupassant	2
+C010	2	book_id	el_lobo_estepario-hesse_herman	8
+C010	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C010	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C010	2	book_id	frankenstein-mary_shelley	7
+C010	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C010	2	book_id	la_metamorfosis-kafka_franz	7
+C010	2	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C010	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C010	2	book_id	madame_bovary-gustave_flaubert	10
+C010	2	book_id	misericordia-benito_perez_galdos	8
+C010	2	book_id	pepita_jimenez-juan_valera	8
+C010	2	book_id	por_el_camino_de_swann-marcel_proust	14
+C010	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C010	2	author	Alejandro Dumas	26
+C010	2	author	Benito Pérez Galdós	8
+C010	2	author	Bram Stoker	14
+C010	2	author	Charles Dickens	20
+C010	2	author	Emily Brontë	10
+C010	2	author	Fiódor Dostoyevski	15
+C010	2	author	Franz Kafka	7
+C010	2	author	Gustave Flaubert	10
+C010	2	author	Gustavo Adolfo Bécquer	2
+C010	2	author	Guy de Maupassant	2
+C010	2	author	Hermann Hesse	8
+C010	2	author	Juan Valera	8
+C010	2	author	Marcel Proust	14
+C010	2	author	Mary Shelley	7
+C010	2	author	Pedro Antonio de Alarcón	8
+C010	2	author	Ramon María del Valle Inclán	6
+C010	2	author	Robert Louis Stevenson	8
+C010	2	author	Virginia Woolf	8
+C010	3	book_id	frankenstein-mary_shelley	1
+C010	3	author	Mary Shelley	1
+C011	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C011	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C011	0	author	Arthur Conan Doyle	8
+C011	0	author	Robert Louis Stevenson	8
+C011	1	book_id	crimen_y_castigo-dostoyevski_fiodor	4
+C011	1	book_id	david_copperfield-charles_dickens	17
+C011	1	book_id	el_lobo_estepario-hesse_herman	4
+C011	1	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C011	1	book_id	frankenstein-mary_shelley	1
+C011	1	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C011	1	book_id	misericordia-benito_perez_galdos	1
+C011	1	book_id	pepita_jimenez-juan_valera	2
+C011	1	book_id	por_el_camino_de_swann-marcel_proust	12
+C011	1	author	Benito Pérez Galdós	1
+C011	1	author	Charles Dickens	17
+C011	1	author	Fiódor Dostoyevski	4
+C011	1	author	Gustavo Adolfo Bécquer	1
+C011	1	author	Hermann Hesse	4
+C011	1	author	Juan Valera	2
+C011	1	author	Marcel Proust	12
+C011	1	author	Mary Shelley	1
+C011	1	author	Pedro Antonio de Alarcón	1
+C011	2	book_id	al_faro-woolf_virginia	8
+C011	2	book_id	crimen_y_castigo-dostoyevski_fiodor	11
+C011	2	book_id	cumbres_borrascosas-bronte_emily	10
+C011	2	book_id	david_copperfield-charles_dickens	3
+C011	2	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C011	2	book_id	dracula-stoker_bram	14
+C011	2	book_id	el_horla-guy_de_maupassant	2
+C011	2	book_id	el_lobo_estepario-hesse_herman	4
+C011	2	book_id	el_principito-antoine_de_saint-exupery	4
+C011	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C011	2	book_id	frankenstein-mary_shelley	7
+C011	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C011	2	book_id	la_metamorfosis-kafka_franz	7
+C011	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	2
+C011	2	book_id	madame_bovary-gustave_flaubert	10
+C011	2	book_id	misericordia-benito_perez_galdos	7
+C011	2	book_id	pepita_jimenez-juan_valera	6
+C011	2	book_id	por_el_camino_de_swann-marcel_proust	2
+C011	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C011	2	author	Alejandro Dumas	10
+C011	2	author	Antoine de Saint-Exupéry	4
+C011	2	author	Benito Pérez Galdós	7
+C011	2	author	Bram Stoker	14
+C011	2	author	Charles Dickens	3
+C011	2	author	Emily Brontë	10
+C011	2	author	Fiódor Dostoyevski	11
+C011	2	author	Franz Kafka	7
+C011	2	author	Gustave Flaubert	10
+C011	2	author	Gustavo Adolfo Bécquer	1
+C011	2	author	Guy de Maupassant	2
+C011	2	author	Hermann Hesse	4
+C011	2	author	Juan Valera	6
+C011	2	author	Julio Verne	8
+C011	2	author	Marcel Proust	2
+C011	2	author	Mary Shelley	7
+C011	2	author	Ramon María del Valle Inclán	6
+C011	2	author	Virginia Woolf	8
+C011	3	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C011	3	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C011	3	book_id	los_tres_mosqueteros-alejandro_dumas_padre	16
+C011	3	author	Alejandro Dumas	16
+C011	3	author	Pedro Antonio de Alarcón	7
+C011	3	author	Robert Louis Stevenson	8
+C012	0	book_id	dracula-stoker_bram	1
+C012	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C012	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C012	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	17
+C012	0	author	Alejandro Dumas	25
+C012	0	author	Bram Stoker	1
+C012	0	author	Robert Louis Stevenson	8
+C012	1	book_id	al_faro-woolf_virginia	8
+C012	1	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C012	1	book_id	cumbres_borrascosas-bronte_emily	10
+C012	1	book_id	david_copperfield-charles_dickens	20
+C012	1	book_id	dracula-stoker_bram	13
+C012	1	book_id	el_horla-guy_de_maupassant	2
+C012	1	book_id	el_lobo_estepario-hesse_herman	8
+C012	1	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C012	1	book_id	frankenstein-mary_shelley	8
+C012	1	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C012	1	book_id	la_metamorfosis-kafka_franz	7
+C012	1	book_id	los_tres_mosqueteros-alejandro_dumas_padre	1
+C012	1	book_id	madame_bovary-gustave_flaubert	10
+C012	1	book_id	misericordia-benito_perez_galdos	8
+C012	1	book_id	pepita_jimenez-juan_valera	8
+C012	1	book_id	por_el_camino_de_swann-marcel_proust	14
+C012	1	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C012	1	author	Alejandro Dumas	1
+C012	1	author	Benito Pérez Galdós	8
+C012	1	author	Bram Stoker	13
+C012	1	author	Charles Dickens	20
+C012	1	author	Emily Brontë	10
+C012	1	author	Fiódor Dostoyevski	15
+C012	1	author	Franz Kafka	7
+C012	1	author	Gustave Flaubert	10
+C012	1	author	Gustavo Adolfo Bécquer	2
+C012	1	author	Guy de Maupassant	2
+C012	1	author	Hermann Hesse	8
+C012	1	author	Juan Valera	8
+C012	1	author	Marcel Proust	14
+C012	1	author	Mary Shelley	8
+C012	1	author	Pedro Antonio de Alarcón	8
+C012	1	author	Ramon María del Valle Inclán	6
+C012	1	author	Virginia Woolf	8
+C012	2	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C012	2	book_id	el_principito-antoine_de_saint-exupery	4
+C012	2	author	Antoine de Saint-Exupéry	4
+C012	2	author	Julio Verne	8
+C012	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C012	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C012	3	author	Arthur Conan Doyle	8
+C012	3	author	Robert Louis Stevenson	8
+C013	0	book_id	cumbres_borrascosas-bronte_emily	1
+C013	0	author	Emily Brontë	1
+C013	1	book_id	al_faro-woolf_virginia	2
+C013	1	book_id	crimen_y_castigo-dostoyevski_fiodor	5
+C013	1	book_id	cumbres_borrascosas-bronte_emily	4
+C013	1	book_id	david_copperfield-charles_dickens	3
+C013	1	book_id	de_la_tierra_a_la_luna-verne_julio	1
+C013	1	book_id	dracula-stoker_bram	4
+C013	1	book_id	el_horla-guy_de_maupassant	2
+C013	1	book_id	el_lobo_estepario-hesse_herman	2
+C013	1	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	2
+C013	1	book_id	el_tulipan_negro-alejandro_dumas_padre	7
+C013	1	book_id	frankenstein-mary_shelley	2
+C013	1	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C013	1	book_id	la_isla_del_tesoro-robert_louis_stevenson	3
+C013	1	book_id	la_metamorfosis-kafka_franz	4
+C013	1	book_id	los_tres_mosqueteros-alejandro_dumas_padre	13
+C013	1	book_id	madame_bovary-gustave_flaubert	8
+C013	1	book_id	misericordia-benito_perez_galdos	3
+C013	1	book_id	pepita_jimenez-juan_valera	1
+C013	1	book_id	por_el_camino_de_swann-marcel_proust	1
+C013	1	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C013	1	author	Alejandro Dumas	20
+C013	1	author	Benito Pérez Galdós	3
+C013	1	author	Bram Stoker	4
+C013	1	author	Charles Dickens	3
+C013	1	author	Emily Brontë	4
+C013	1	author	Fiódor Dostoyevski	5
+C013	1	author	Franz Kafka	4
+C013	1	author	Gustave Flaubert	8
+C013	1	author	Gustavo Adolfo Bécquer	1
+C013	1	author	Guy de Maupassant	2
+C013	1	author	Hermann Hesse	2
+C013	1	author	Juan Valera	1
+C013	1	author	Julio Verne	1
+C013	1	author	Marcel Proust	1
+C013	1	author	Mary Shelley	2
+C013	1	author	Pedro Antonio de Alarcón	2
+C013	1	author	Ramon María del Valle Inclán	6
+C013	1	author	Robert Louis Stevenson	3
+C013	1	author	Virginia Woolf	2
+C013	2	book_id	al_faro-woolf_virginia	5
+C013	2	book_id	crimen_y_castigo-dostoyevski_fiodor	10
+C013	2	book_id	cumbres_borrascosas-bronte_emily	4
+C013	2	book_id	david_copperfield-charles_dickens	5
+C013	2	book_id	de_la_tierra_a_la_luna-verne_julio	7
+C013	2	book_id	dracula-stoker_bram	10
+C013	2	book_id	el_lobo_estepario-hesse_herman	3
+C013	2	book_id	el_principito-antoine_de_saint-exupery	3
+C013	2	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C013	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	6
+C013	2	book_id	el_tulipan_negro-alejandro_dumas_padre	1
+C013	2	book_id	frankenstein-mary_shelley	5
+C013	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C013	2	book_id	la_isla_del_tesoro-robert_louis_stevenson	5
+C013	2	book_id	la_metamorfosis-kafka_franz	3
+C013	2	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C013	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	5
+C013	2	book_id	madame_bovary-gustave_flaubert	2
+C013	2	book_id	misericordia-benito_perez_galdos	5
+C013	2	book_id	pepita_jimenez-juan_valera	6
+C013	2	book_id	por_el_camino_de_swann-marcel_proust	10
+C013	2	author	Alejandro Dumas	6
+C013	2	author	Antoine de Saint-Exupéry	3
+C013	2	author	Arthur Conan Doyle	8
+C013	2	author	Benito Pérez Galdós	5
+C013	2	author	Bram Stoker	10
+C013	2	author	Charles Dickens	5
+C013	2	author	Emily Brontë	4
+C013	2	author	Fiódor Dostoyevski	10
+C013	2	author	Franz Kafka	3
+C013	2	author	Gustave Flaubert	2
+C013	2	author	Gustavo Adolfo Bécquer	1
+C013	2	author	Hermann Hesse	3
+C013	2	author	Juan Valera	6
+C013	2	author	Julio Verne	7
+C013	2	author	Marcel Proust	10
+C013	2	author	Mary Shelley	5
+C013	2	author	Pedro Antonio de Alarcón	6
+C013	2	author	Robert Louis Stevenson	13
+C013	2	author	Virginia Woolf	5
+C013	3	book_id	al_faro-woolf_virginia	1
+C013	3	book_id	cumbres_borrascosas-bronte_emily	1
+C013	3	book_id	david_copperfield-charles_dickens	12
+C013	3	book_id	el_lobo_estepario-hesse_herman	3
+C013	3	book_id	el_principito-antoine_de_saint-exupery	1
+C013	3	book_id	frankenstein-mary_shelley	1
+C013	3	book_id	pepita_jimenez-juan_valera	1
+C013	3	book_id	por_el_camino_de_swann-marcel_proust	3
+C013	3	author	Antoine de Saint-Exupéry	1
+C013	3	author	Charles Dickens	12
+C013	3	author	Emily Brontë	1
+C013	3	author	Hermann Hesse	3
+C013	3	author	Juan Valera	1
+C013	3	author	Marcel Proust	3
+C013	3	author	Mary Shelley	1
+C013	3	author	Virginia Woolf	1
+C014	0	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C014	0	author	Julio Verne	8
+C014	1	book_id	misericordia-benito_perez_galdos	1
+C014	1	author	Benito Pérez Galdós	1
+C014	2	book_id	al_faro-woolf_virginia	8
+C014	2	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C014	2	book_id	cumbres_borrascosas-bronte_emily	10
+C014	2	book_id	david_copperfield-charles_dickens	20
+C014	2	book_id	dracula-stoker_bram	14
+C014	2	book_id	el_horla-guy_de_maupassant	2
+C014	2	book_id	el_lobo_estepario-hesse_herman	8
+C014	2	book_id	el_principito-antoine_de_saint-exupery	4
+C014	2	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C014	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C014	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C014	2	book_id	frankenstein-mary_shelley	8
+C014	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C014	2	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C014	2	book_id	la_metamorfosis-kafka_franz	7
+C014	2	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C014	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C014	2	book_id	madame_bovary-gustave_flaubert	10
+C014	2	book_id	misericordia-benito_perez_galdos	7
+C014	2	book_id	pepita_jimenez-juan_valera	8
+C014	2	book_id	por_el_camino_de_swann-marcel_proust	14
+C014	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C014	2	author	Alejandro Dumas	26
+C014	2	author	Antoine de Saint-Exupéry	4
+C014	2	author	Arthur Conan Doyle	8
+C014	2	author	Benito Pérez Galdós	7
+C014	2	author	Bram Stoker	14
+C014	2	author	Charles Dickens	20
+C014	2	author	Emily Brontë	10
+C014	2	author	Fiódor Dostoyevski	15
+C014	2	author	Franz Kafka	7
+C014	2	author	Gustave Flaubert	10
+C014	2	author	Gustavo Adolfo Bécquer	2
+C014	2	author	Guy de Maupassant	2
+C014	2	author	Hermann Hesse	8
+C014	2	author	Juan Valera	8
+C014	2	author	Marcel Proust	14
+C014	2	author	Mary Shelley	8
+C014	2	author	Pedro Antonio de Alarcón	7
+C014	2	author	Ramon María del Valle Inclán	6
+C014	2	author	Robert Louis Stevenson	16
+C014	2	author	Virginia Woolf	8
+C014	3	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C014	3	author	Pedro Antonio de Alarcón	1
+C015	0	book_id	al_faro-woolf_virginia	3
+C015	0	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C015	0	book_id	cumbres_borrascosas-bronte_emily	5
+C015	0	book_id	de_la_tierra_a_la_luna-verne_julio	1
+C015	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	3
+C015	0	book_id	el_tulipan_negro-alejandro_dumas_padre	1
+C015	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	4
+C015	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	16
+C015	0	book_id	madame_bovary-gustave_flaubert	1
+C015	0	author	Alejandro Dumas	17
+C015	0	author	Emily Brontë	5
+C015	0	author	Fiódor Dostoyevski	1
+C015	0	author	Gustave Flaubert	1
+C015	0	author	Julio Verne	1
+C015	0	author	Pedro Antonio de Alarcón	3
+C015	0	author	Robert Louis Stevenson	4
+C015	0	author	Virginia Woolf	3
+C015	1	book_id	al_faro-woolf_virginia	2
+C015	1	book_id	crimen_y_castigo-dostoyevski_fiodor	7
+C015	1	book_id	cumbres_borrascosas-bronte_emily	3
+C015	1	book_id	david_copperfield-charles_dickens	4
+C015	1	book_id	de_la_tierra_a_la_luna-verne_julio	7
+C015	1	book_id	dracula-stoker_bram	5
+C015	1	book_id	el_horla-guy_de_maupassant	2
+C015	1	book_id	el_lobo_estepario-hesse_herman	7
+C015	1	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	7
+C015	1	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	5
+C015	1	book_id	el_tulipan_negro-alejandro_dumas_padre	7
+C015	1	book_id	frankenstein-mary_shelley	7
+C015	1	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C015	1	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C015	1	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	2
+C015	1	book_id	los_tres_mosqueteros-alejandro_dumas_padre	2
+C015	1	book_id	madame_bovary-gustave_flaubert	9
+C015	1	book_id	misericordia-benito_perez_galdos	7
+C015	1	book_id	pepita_jimenez-juan_valera	8
+C015	1	book_id	por_el_camino_de_swann-marcel_proust	7
+C015	1	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C015	1	author	Alejandro Dumas	9
+C015	1	author	Arthur Conan Doyle	7
+C015	1	author	Benito Pérez Galdós	7
+C015	1	author	Bram Stoker	5
+C015	1	author	Charles Dickens	4
+C015	1	author	Emily Brontë	3
+C015	1	author	Fiódor Dostoyevski	7
+C015	1	author	Gustave Flaubert	9
+C015	1	author	Gustavo Adolfo Bécquer	2
+C015	1	author	Guy de Maupassant	2
+C015	1	author	Hermann Hesse	7
+C015	1	author	Juan Valera	8
+C015	1	author	Julio Verne	7
+C015	1	author	Marcel Proust	7
+C015	1	author	Mary Shelley	7
+C015	1	author	Pedro Antonio de Alarcón	5
+C015	1	author	Ramon María del Valle Inclán	6
+C015	1	author	Robert Louis Stevenson	10
+C015	1	author	Virginia Woolf	2
+C015	2	book_id	la_metamorfosis-kafka_franz	7
+C015	2	author	Franz Kafka	7
+C015	3	book_id	al_faro-woolf_virginia	3
+C015	3	book_id	crimen_y_castigo-dostoyevski_fiodor	7
+C015	3	book_id	cumbres_borrascosas-bronte_emily	2
+C015	3	book_id	david_copperfield-charles_dickens	16
+C015	3	book_id	dracula-stoker_bram	9
+C015	3	book_id	el_lobo_estepario-hesse_herman	1
+C015	3	book_id	el_principito-antoine_de_saint-exupery	4
+C015	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	1
+C015	3	book_id	frankenstein-mary_shelley	1
+C015	3	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	2
+C015	3	book_id	misericordia-benito_perez_galdos	1
+C015	3	book_id	por_el_camino_de_swann-marcel_proust	7
+C015	3	author	Antoine de Saint-Exupéry	4
+C015	3	author	Arthur Conan Doyle	1
+C015	3	author	Benito Pérez Galdós	1
+C015	3	author	Bram Stoker	9
+C015	3	author	Charles Dickens	16
+C015	3	author	Emily Brontë	2
+C015	3	author	Fiódor Dostoyevski	7
+C015	3	author	Hermann Hesse	1
+C015	3	author	Marcel Proust	7
+C015	3	author	Mary Shelley	1
+C015	3	author	Robert Louis Stevenson	2
+C015	3	author	Virginia Woolf	3
+C016	0	book_id	al_faro-woolf_virginia	8
+C016	0	book_id	crimen_y_castigo-dostoyevski_fiodor	14
+C016	0	book_id	cumbres_borrascosas-bronte_emily	10
+C016	0	book_id	david_copperfield-charles_dickens	20
+C016	0	book_id	dracula-stoker_bram	14
+C016	0	book_id	el_horla-guy_de_maupassant	2
+C016	0	book_id	el_lobo_estepario-hesse_herman	8
+C016	0	book_id	el_principito-antoine_de_saint-exupery	4
+C016	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C016	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C016	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C016	0	book_id	frankenstein-mary_shelley	7
+C016	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C016	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C016	0	book_id	la_metamorfosis-kafka_franz	7
+C016	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C016	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C016	0	book_id	madame_bovary-gustave_flaubert	10
+C016	0	book_id	misericordia-benito_perez_galdos	8
+C016	0	book_id	pepita_jimenez-juan_valera	8
+C016	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C016	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C016	0	author	Alejandro Dumas	26
+C016	0	author	Antoine de Saint-Exupéry	4
+C016	0	author	Arthur Conan Doyle	8
+C016	0	author	Benito Pérez Galdós	8
+C016	0	author	Bram Stoker	14
+C016	0	author	Charles Dickens	20
+C016	0	author	Emily Brontë	10
+C016	0	author	Fiódor Dostoyevski	14
+C016	0	author	Franz Kafka	7
+C016	0	author	Gustave Flaubert	10
+C016	0	author	Gustavo Adolfo Bécquer	2
+C016	0	author	Guy de Maupassant	2
+C016	0	author	Hermann Hesse	8
+C016	0	author	Juan Valera	8
+C016	0	author	Marcel Proust	14
+C016	0	author	Mary Shelley	7
+C016	0	author	Pedro Antonio de Alarcón	8
+C016	0	author	Ramon María del Valle Inclán	6
+C016	0	author	Robert Louis Stevenson	16
+C016	0	author	Virginia Woolf	8
+C016	1	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C016	1	author	Julio Verne	8
+C016	2	book_id	frankenstein-mary_shelley	1
+C016	2	author	Mary Shelley	1
+C016	3	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C016	3	author	Fiódor Dostoyevski	1
+C017	0	book_id	al_faro-woolf_virginia	8
+C017	0	book_id	crimen_y_castigo-dostoyevski_fiodor	14
+C017	0	book_id	cumbres_borrascosas-bronte_emily	10
+C017	0	book_id	david_copperfield-charles_dickens	2
+C017	0	book_id	de_la_tierra_a_la_luna-verne_julio	5
+C017	0	book_id	dracula-stoker_bram	13
+C017	0	book_id	el_horla-guy_de_maupassant	1
+C017	0	book_id	el_lobo_estepario-hesse_herman	5
+C017	0	book_id	el_principito-antoine_de_saint-exupery	3
+C017	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	4
+C017	0	book_id	el_tulipan_negro-alejandro_dumas_padre	6
+C017	0	book_id	frankenstein-mary_shelley	6
+C017	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C017	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C017	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C017	0	book_id	madame_bovary-gustave_flaubert	10
+C017	0	book_id	misericordia-benito_perez_galdos	8
+C017	0	book_id	pepita_jimenez-juan_valera	8
+C017	0	book_id	por_el_camino_de_swann-marcel_proust	4
+C017	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C017	0	author	Alejandro Dumas	24
+C017	0	author	Antoine de Saint-Exupéry	3
+C017	0	author	Benito Pérez Galdós	8
+C017	0	author	Bram Stoker	13
+C017	0	author	Charles Dickens	2
+C017	0	author	Emily Brontë	10
+C017	0	author	Fiódor Dostoyevski	14
+C017	0	author	Gustave Flaubert	10
+C017	0	author	Gustavo Adolfo Bécquer	1
+C017	0	author	Guy de Maupassant	1
+C017	0	author	Hermann Hesse	5
+C017	0	author	Juan Valera	8
+C017	0	author	Julio Verne	5
+C017	0	author	Marcel Proust	4
+C017	0	author	Mary Shelley	6
+C017	0	author	Pedro Antonio de Alarcón	4
+C017	0	author	Ramon María del Valle Inclán	6
+C017	0	author	Robert Louis Stevenson	8
+C017	0	author	Virginia Woolf	8
+C017	1	book_id	por_el_camino_de_swann-marcel_proust	10
+C017	1	author	Marcel Proust	10
+C017	2	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C017	2	book_id	david_copperfield-charles_dickens	18
+C017	2	book_id	de_la_tierra_a_la_luna-verne_julio	3
+C017	2	book_id	dracula-stoker_bram	1
+C017	2	book_id	el_horla-guy_de_maupassant	1
+C017	2	book_id	el_lobo_estepario-hesse_herman	3
+C017	2	book_id	el_principito-antoine_de_saint-exupery	1
+C017	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	4
+C017	2	book_id	el_tulipan_negro-alejandro_dumas_padre	2
+C017	2	book_id	frankenstein-mary_shelley	2
+C017	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C017	2	book_id	la_metamorfosis-kafka_franz	7
+C017	2	author	Alejandro Dumas	2
+C017	2	author	Antoine de Saint-Exupéry	1
+C017	2	author	Bram Stoker	1
+C017	2	author	Charles Dickens	18
+C017	2	author	Fiódor Dostoyevski	1
+C017	2	author	Franz Kafka	7
+C017	2	author	Gustavo Adolfo Bécquer	1
+C017	2	author	Guy de Maupassant	1
+C017	2	author	Hermann Hesse	3
+C017	2	author	Julio Verne	3
+C017	2	author	Mary Shelley	2
+C017	2	author	Pedro Antonio de Alarcón	4
+C017	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C017	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C017	3	author	Arthur Conan Doyle	8
+C017	3	author	Robert Louis Stevenson	8
+C018	0	book_id	al_faro-woolf_virginia	8
+C018	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C018	0	book_id	cumbres_borrascosas-bronte_emily	10
+C018	0	book_id	david_copperfield-charles_dickens	20
+C018	0	book_id	dracula-stoker_bram	13
+C018	0	book_id	el_horla-guy_de_maupassant	2
+C018	0	book_id	el_lobo_estepario-hesse_herman	8
+C018	0	book_id	el_principito-antoine_de_saint-exupery	4
+C018	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C018	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C018	0	book_id	frankenstein-mary_shelley	8
+C018	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C018	0	book_id	la_metamorfosis-kafka_franz	7
+C018	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C018	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C018	0	book_id	madame_bovary-gustave_flaubert	10
+C018	0	book_id	misericordia-benito_perez_galdos	8
+C018	0	book_id	pepita_jimenez-juan_valera	8
+C018	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C018	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C018	0	author	Alejandro Dumas	18
+C018	0	author	Antoine de Saint-Exupéry	4
+C018	0	author	Arthur Conan Doyle	8
+C018	0	author	Benito Pérez Galdós	8
+C018	0	author	Bram Stoker	13
+C018	0	author	Charles Dickens	20
+C018	0	author	Emily Brontë	10
+C018	0	author	Fiódor Dostoyevski	15
+C018	0	author	Franz Kafka	7
+C018	0	author	Gustave Flaubert	10
+C018	0	author	Guy de Maupassant	2
+C018	0	author	Hermann Hesse	8
+C018	0	author	Juan Valera	8
+C018	0	author	Marcel Proust	14
+C018	0	author	Mary Shelley	8
+C018	0	author	Pedro Antonio de Alarcón	8
+C018	0	author	Ramon María del Valle Inclán	6
+C018	0	author	Robert Louis Stevenson	16
+C018	0	author	Virginia Woolf	8
+C018	1	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C018	1	author	Julio Verne	8
+C018	2	book_id	dracula-stoker_bram	1
+C018	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C018	2	author	Alejandro Dumas	8
+C018	2	author	Bram Stoker	1
+C018	3	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C018	3	author	Gustavo Adolfo Bécquer	2
+C019	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	17
+C019	0	author	Alejandro Dumas	17
+C019	1	book_id	al_faro-woolf_virginia	8
+C019	1	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C019	1	book_id	cumbres_borrascosas-bronte_emily	10
+C019	1	book_id	david_copperfield-charles_dickens	20
+C019	1	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C019	1	book_id	dracula-stoker_bram	14
+C019	1	book_id	el_horla-guy_de_maupassant	2
+C019	1	book_id	el_lobo_estepario-hesse_herman	8
+C019	1	book_id	el_principito-antoine_de_saint-exupery	4
+C019	1	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C019	1	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C019	1	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C019	1	book_id	frankenstein-mary_shelley	8
+C019	1	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C019	1	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C019	1	book_id	la_metamorfosis-kafka_franz	7
+C019	1	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C019	1	book_id	los_tres_mosqueteros-alejandro_dumas_padre	1
+C019	1	book_id	madame_bovary-gustave_flaubert	10
+C019	1	book_id	misericordia-benito_perez_galdos	8
+C019	1	book_id	pepita_jimenez-juan_valera	8
+C019	1	book_id	por_el_camino_de_swann-marcel_proust	14
+C019	1	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C019	1	author	Alejandro Dumas	9
+C019	1	author	Antoine de Saint-Exupéry	4
+C019	1	author	Arthur Conan Doyle	8
+C019	1	author	Benito Pérez Galdós	8
+C019	1	author	Bram Stoker	14
+C019	1	author	Charles Dickens	20
+C019	1	author	Emily Brontë	10
+C019	1	author	Fiódor Dostoyevski	15
+C019	1	author	Franz Kafka	7
+C019	1	author	Gustave Flaubert	10
+C019	1	author	Gustavo Adolfo Bécquer	2
+C019	1	author	Guy de Maupassant	2
+C019	1	author	Hermann Hesse	8
+C019	1	author	Juan Valera	8
+C019	1	author	Julio Verne	8
+C019	1	author	Marcel Proust	14
+C019	1	author	Mary Shelley	8
+C019	1	author	Pedro Antonio de Alarcón	8
+C019	1	author	Ramon María del Valle Inclán	6
+C019	1	author	Robert Louis Stevenson	16
+C019	1	author	Virginia Woolf	8
+C020	0	book_id	al_faro-woolf_virginia	8
+C020	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C020	0	book_id	cumbres_borrascosas-bronte_emily	10
+C020	0	book_id	david_copperfield-charles_dickens	20
+C020	0	book_id	dracula-stoker_bram	14
+C020	0	book_id	el_horla-guy_de_maupassant	2
+C020	0	book_id	el_lobo_estepario-hesse_herman	8
+C020	0	book_id	el_principito-antoine_de_saint-exupery	4
+C020	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C020	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C020	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C020	0	book_id	frankenstein-mary_shelley	8
+C020	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C020	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C020	0	book_id	la_metamorfosis-kafka_franz	7
+C020	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C020	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C020	0	book_id	madame_bovary-gustave_flaubert	10
+C020	0	book_id	misericordia-benito_perez_galdos	8
+C020	0	book_id	pepita_jimenez-juan_valera	8
+C020	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C020	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C020	0	author	Alejandro Dumas	26
+C020	0	author	Antoine de Saint-Exupéry	4
+C020	0	author	Arthur Conan Doyle	8
+C020	0	author	Benito Pérez Galdós	8
+C020	0	author	Bram Stoker	14
+C020	0	author	Charles Dickens	20
+C020	0	author	Emily Brontë	10
+C020	0	author	Fiódor Dostoyevski	15
+C020	0	author	Franz Kafka	7
+C020	0	author	Gustave Flaubert	10
+C020	0	author	Gustavo Adolfo Bécquer	2
+C020	0	author	Guy de Maupassant	2
+C020	0	author	Hermann Hesse	8
+C020	0	author	Juan Valera	8
+C020	0	author	Marcel Proust	14
+C020	0	author	Mary Shelley	8
+C020	0	author	Pedro Antonio de Alarcón	8
+C020	0	author	Ramon María del Valle Inclán	6
+C020	0	author	Robert Louis Stevenson	16
+C020	0	author	Virginia Woolf	8
+C020	1	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C020	1	author	Julio Verne	8
+C021	0	book_id	el_horla-guy_de_maupassant	1
+C021	0	book_id	el_lobo_estepario-hesse_herman	7
+C021	0	book_id	frankenstein-mary_shelley	1
+C021	0	book_id	pepita_jimenez-juan_valera	1
+C021	0	author	Guy de Maupassant	1
+C021	0	author	Hermann Hesse	7
+C021	0	author	Juan Valera	1
+C021	0	author	Mary Shelley	1
+C021	1	book_id	por_el_camino_de_swann-marcel_proust	10
+C021	1	author	Marcel Proust	10
+C021	2	book_id	crimen_y_castigo-dostoyevski_fiodor	14
+C021	2	author	Fiódor Dostoyevski	14
+C021	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C021	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C021	3	author	Arthur Conan Doyle	8
+C021	3	author	Robert Louis Stevenson	8
+C021	4	book_id	al_faro-woolf_virginia	8
+C021	4	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C021	4	book_id	cumbres_borrascosas-bronte_emily	10
+C021	4	book_id	david_copperfield-charles_dickens	3
+C021	4	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C021	4	book_id	dracula-stoker_bram	14
+C021	4	book_id	el_horla-guy_de_maupassant	1
+C021	4	book_id	el_lobo_estepario-hesse_herman	1
+C021	4	book_id	el_principito-antoine_de_saint-exupery	4
+C021	4	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C021	4	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C021	4	book_id	frankenstein-mary_shelley	7
+C021	4	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C021	4	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C021	4	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C021	4	book_id	madame_bovary-gustave_flaubert	10
+C021	4	book_id	misericordia-benito_perez_galdos	8
+C021	4	book_id	pepita_jimenez-juan_valera	7
+C021	4	book_id	por_el_camino_de_swann-marcel_proust	4
+C021	4	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C021	4	author	Alejandro Dumas	26
+C021	4	author	Antoine de Saint-Exupéry	4
+C021	4	author	Benito Pérez Galdós	8
+C021	4	author	Bram Stoker	14
+C021	4	author	Charles Dickens	3
+C021	4	author	Emily Brontë	10
+C021	4	author	Fiódor Dostoyevski	1
+C021	4	author	Gustave Flaubert	10
+C021	4	author	Gustavo Adolfo Bécquer	2
+C021	4	author	Guy de Maupassant	1
+C021	4	author	Hermann Hesse	1
+C021	4	author	Juan Valera	7
+C021	4	author	Julio Verne	8
+C021	4	author	Marcel Proust	4
+C021	4	author	Mary Shelley	7
+C021	4	author	Pedro Antonio de Alarcón	8
+C021	4	author	Ramon María del Valle Inclán	6
+C021	4	author	Robert Louis Stevenson	8
+C021	4	author	Virginia Woolf	8
+C021	5	book_id	david_copperfield-charles_dickens	17
+C021	5	book_id	la_metamorfosis-kafka_franz	7
+C021	5	author	Charles Dickens	17
+C021	5	author	Franz Kafka	7
+C022	0	book_id	al_faro-woolf_virginia	8
+C022	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C022	0	book_id	cumbres_borrascosas-bronte_emily	10
+C022	0	book_id	david_copperfield-charles_dickens	20
+C022	0	book_id	dracula-stoker_bram	13
+C022	0	book_id	el_horla-guy_de_maupassant	2
+C022	0	book_id	el_lobo_estepario-hesse_herman	8
+C022	0	book_id	el_principito-antoine_de_saint-exupery	4
+C022	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C022	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C022	0	book_id	frankenstein-mary_shelley	8
+C022	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C022	0	book_id	la_metamorfosis-kafka_franz	7
+C022	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C022	0	book_id	madame_bovary-gustave_flaubert	10
+C022	0	book_id	misericordia-benito_perez_galdos	8
+C022	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C022	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C022	0	author	Alejandro Dumas	18
+C022	0	author	Antoine de Saint-Exupéry	4
+C022	0	author	Arthur Conan Doyle	8
+C022	0	author	Benito Pérez Galdós	8
+C022	0	author	Bram Stoker	13
+C022	0	author	Charles Dickens	20
+C022	0	author	Emily Brontë	10
+C022	0	author	Fiódor Dostoyevski	15
+C022	0	author	Franz Kafka	7
+C022	0	author	Gustave Flaubert	10
+C022	0	author	Guy de Maupassant	2
+C022	0	author	Hermann Hesse	8
+C022	0	author	Marcel Proust	14
+C022	0	author	Mary Shelley	8
+C022	0	author	Pedro Antonio de Alarcón	8
+C022	0	author	Ramon María del Valle Inclán	6
+C022	0	author	Robert Louis Stevenson	8
+C022	0	author	Virginia Woolf	8
+C022	1	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C022	1	author	Robert Louis Stevenson	8
+C022	2	book_id	dracula-stoker_bram	1
+C022	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C022	2	author	Alejandro Dumas	8
+C022	2	author	Bram Stoker	1
+C022	3	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C022	3	author	Gustavo Adolfo Bécquer	2
+C022	4	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C022	4	author	Julio Verne	8
+C022	5	book_id	pepita_jimenez-juan_valera	8
+C022	5	author	Juan Valera	8
+C023	0	book_id	al_faro-woolf_virginia	8
+C023	0	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C023	0	book_id	cumbres_borrascosas-bronte_emily	3
+C023	0	book_id	dracula-stoker_bram	1
+C023	0	book_id	el_horla-guy_de_maupassant	2
+C023	0	book_id	el_lobo_estepario-hesse_herman	2
+C023	0	book_id	frankenstein-mary_shelley	3
+C023	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C023	0	book_id	la_metamorfosis-kafka_franz	2
+C023	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	1
+C023	0	book_id	madame_bovary-gustave_flaubert	10
+C023	0	book_id	pepita_jimenez-juan_valera	2
+C023	0	book_id	por_el_camino_de_swann-marcel_proust	1
+C023	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	1
+C023	0	author	Alejandro Dumas	1
+C023	0	author	Bram Stoker	1
+C023	0	author	Emily Brontë	3
+C023	0	author	Fiódor Dostoyevski	1
+C023	0	author	Franz Kafka	2
+C023	0	author	Gustave Flaubert	10
+C023	0	author	Gustavo Adolfo Bécquer	1
+C023	0	author	Guy de Maupassant	2
+C023	0	author	Hermann Hesse	2
+C023	0	author	Juan Valera	2
+C023	0	author	Marcel Proust	1
+C023	0	author	Mary Shelley	3
+C023	0	author	Ramon María del Valle Inclán	1
+C023	0	author	Virginia Woolf	8
+C023	1	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C023	1	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	5
+C023	1	author	Alejandro Dumas	8
+C023	1	author	Ramon María del Valle Inclán	5
+C023	2	book_id	crimen_y_castigo-dostoyevski_fiodor	14
+C023	2	book_id	cumbres_borrascosas-bronte_emily	7
+C023	2	book_id	david_copperfield-charles_dickens	2
+C023	2	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C023	2	book_id	dracula-stoker_bram	13
+C023	2	book_id	el_lobo_estepario-hesse_herman	6
+C023	2	book_id	el_principito-antoine_de_saint-exupery	4
+C023	2	book_id	frankenstein-mary_shelley	5
+C023	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C023	2	book_id	la_metamorfosis-kafka_franz	5
+C023	2	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C023	2	book_id	misericordia-benito_perez_galdos	6
+C023	2	book_id	pepita_jimenez-juan_valera	6
+C023	2	book_id	por_el_camino_de_swann-marcel_proust	2
+C023	2	author	Antoine de Saint-Exupéry	4
+C023	2	author	Benito Pérez Galdós	6
+C023	2	author	Bram Stoker	13
+C023	2	author	Charles Dickens	2
+C023	2	author	Emily Brontë	7
+C023	2	author	Fiódor Dostoyevski	14
+C023	2	author	Franz Kafka	5
+C023	2	author	Gustavo Adolfo Bécquer	1
+C023	2	author	Hermann Hesse	6
+C023	2	author	Juan Valera	6
+C023	2	author	Julio Verne	8
+C023	2	author	Marcel Proust	2
+C023	2	author	Mary Shelley	5
+C023	2	author	Robert Louis Stevenson	8
+C023	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C023	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C023	3	author	Arthur Conan Doyle	8
+C023	3	author	Robert Louis Stevenson	8
+C023	4	book_id	david_copperfield-charles_dickens	18
+C023	4	book_id	por_el_camino_de_swann-marcel_proust	1
+C023	4	author	Charles Dickens	18
+C023	4	author	Marcel Proust	1
+C023	5	book_id	por_el_camino_de_swann-marcel_proust	10
+C023	5	author	Marcel Proust	10
+C023	6	book_id	los_tres_mosqueteros-alejandro_dumas_padre	17
+C023	6	author	Alejandro Dumas	17
+C023	7	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C023	7	book_id	misericordia-benito_perez_galdos	2
+C023	7	author	Benito Pérez Galdós	2
+C023	7	author	Pedro Antonio de Alarcón	8
+C024	0	book_id	al_faro-woolf_virginia	8
+C024	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C024	0	book_id	cumbres_borrascosas-bronte_emily	10
+C024	0	book_id	david_copperfield-charles_dickens	20
+C024	0	book_id	dracula-stoker_bram	13
+C024	0	book_id	el_horla-guy_de_maupassant	2
+C024	0	book_id	el_lobo_estepario-hesse_herman	8
+C024	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C024	0	book_id	frankenstein-mary_shelley	8
+C024	0	book_id	la_metamorfosis-kafka_franz	7
+C024	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C024	0	book_id	madame_bovary-gustave_flaubert	10
+C024	0	book_id	misericordia-benito_perez_galdos	8
+C024	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C024	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C024	0	author	Alejandro Dumas	18
+C024	0	author	Benito Pérez Galdós	8
+C024	0	author	Bram Stoker	13
+C024	0	author	Charles Dickens	20
+C024	0	author	Emily Brontë	10
+C024	0	author	Fiódor Dostoyevski	15
+C024	0	author	Franz Kafka	7
+C024	0	author	Gustave Flaubert	10
+C024	0	author	Guy de Maupassant	2
+C024	0	author	Hermann Hesse	8
+C024	0	author	Marcel Proust	14
+C024	0	author	Mary Shelley	8
+C024	0	author	Pedro Antonio de Alarcón	8
+C024	0	author	Ramon María del Valle Inclán	6
+C024	0	author	Virginia Woolf	8
+C024	1	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C024	1	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C024	1	author	Arthur Conan Doyle	8
+C024	1	author	Robert Louis Stevenson	8
+C024	2	book_id	dracula-stoker_bram	1
+C024	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C024	2	author	Alejandro Dumas	8
+C024	2	author	Bram Stoker	1
+C024	3	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C024	3	author	Robert Louis Stevenson	8
+C024	4	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C024	4	author	Julio Verne	8
+C024	5	book_id	pepita_jimenez-juan_valera	8
+C024	5	author	Juan Valera	8
+C024	6	book_id	el_principito-antoine_de_saint-exupery	4
+C024	6	author	Antoine de Saint-Exupéry	4
+C024	7	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C024	7	author	Gustavo Adolfo Bécquer	2
+C025	0	book_id	de_la_tierra_a_la_luna-verne_julio	6
+C025	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C025	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C025	0	author	Arthur Conan Doyle	8
+C025	0	author	Julio Verne	6
+C025	0	author	Robert Louis Stevenson	8
+C025	1	book_id	por_el_camino_de_swann-marcel_proust	10
+C025	1	author	Marcel Proust	10
+C025	2	book_id	al_faro-woolf_virginia	8
+C025	2	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C025	2	book_id	cumbres_borrascosas-bronte_emily	4
+C025	2	book_id	de_la_tierra_a_la_luna-verne_julio	1
+C025	2	book_id	dracula-stoker_bram	6
+C025	2	book_id	el_horla-guy_de_maupassant	2
+C025	2	book_id	el_lobo_estepario-hesse_herman	8
+C025	2	book_id	el_principito-antoine_de_saint-exupery	2
+C025	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C025	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C025	2	book_id	frankenstein-mary_shelley	7
+C025	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C025	2	book_id	la_metamorfosis-kafka_franz	7
+C025	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	1
+C025	2	book_id	madame_bovary-gustave_flaubert	10
+C025	2	book_id	misericordia-benito_perez_galdos	8
+C025	2	book_id	por_el_camino_de_swann-marcel_proust	4
+C025	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C025	2	author	Alejandro Dumas	9
+C025	2	author	Antoine de Saint-Exupéry	2
+C025	2	author	Benito Pérez Galdós	8
+C025	2	author	Bram Stoker	6
+C025	2	author	Emily Brontë	4
+C025	2	author	Fiódor Dostoyevski	1
+C025	2	author	Franz Kafka	7
+C025	2	author	Gustave Flaubert	10
+C025	2	author	Gustavo Adolfo Bécquer	2
+C025	2	author	Guy de Maupassant	2
+C025	2	author	Hermann Hesse	8
+C025	2	author	Julio Verne	1
+C025	2	author	Marcel Proust	4
+C025	2	author	Mary Shelley	7
+C025	2	author	Pedro Antonio de Alarcón	8
+C025	2	author	Ramon María del Valle Inclán	6
+C025	2	author	Virginia Woolf	8
+C025	3	book_id	crimen_y_castigo-dostoyevski_fiodor	14
+C025	3	book_id	cumbres_borrascosas-bronte_emily	6
+C025	3	book_id	david_copperfield-charles_dickens	20
+C025	3	book_id	de_la_tierra_a_la_luna-verne_julio	1
+C025	3	book_id	dracula-stoker_bram	8
+C025	3	book_id	el_principito-antoine_de_saint-exupery	2
+C025	3	book_id	frankenstein-mary_shelley	1
+C025	3	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C025	3	book_id	los_tres_mosqueteros-alejandro_dumas_padre	17
+C025	3	book_id	pepita_jimenez-juan_valera	8
+C025	3	author	Alejandro Dumas	17
+C025	3	author	Antoine de Saint-Exupéry	2
+C025	3	author	Bram Stoker	8
+C025	3	author	Charles Dickens	20
+C025	3	author	Emily Brontë	6
+C025	3	author	Fiódor Dostoyevski	14
+C025	3	author	Juan Valera	8
+C025	3	author	Julio Verne	1
+C025	3	author	Mary Shelley	1
+C025	3	author	Robert Louis Stevenson	8
+C026	0	book_id	al_faro-woolf_virginia	8
+C026	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C026	0	book_id	cumbres_borrascosas-bronte_emily	10
+C026	0	book_id	david_copperfield-charles_dickens	20
+C026	0	book_id	dracula-stoker_bram	14
+C026	0	book_id	el_horla-guy_de_maupassant	2
+C026	0	book_id	el_lobo_estepario-hesse_herman	8
+C026	0	book_id	el_principito-antoine_de_saint-exupery	4
+C026	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C026	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C026	0	book_id	el_tulipan_negro-alejandro_dumas_padre	1
+C026	0	book_id	frankenstein-mary_shelley	8
+C026	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C026	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C026	0	book_id	la_metamorfosis-kafka_franz	7
+C026	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C026	0	book_id	madame_bovary-gustave_flaubert	10
+C026	0	book_id	misericordia-benito_perez_galdos	8
+C026	0	book_id	pepita_jimenez-juan_valera	8
+C026	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C026	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C026	0	author	Alejandro Dumas	19
+C026	0	author	Antoine de Saint-Exupéry	4
+C026	0	author	Arthur Conan Doyle	8
+C026	0	author	Benito Pérez Galdós	8
+C026	0	author	Bram Stoker	14
+C026	0	author	Charles Dickens	20
+C026	0	author	Emily Brontë	10
+C026	0	author	Fiódor Dostoyevski	15
+C026	0	author	Franz Kafka	7
+C026	0	author	Gustave Flaubert	10
+C026	0	author	Gustavo Adolfo Bécquer	2
+C026	0	author	Guy de Maupassant	2
+C026	0	author	Hermann Hesse	8
+C026	0	author	Juan Valera	8
+C026	0	author	Marcel Proust	14
+C026	0	author	Mary Shelley	8
+C026	0	author	Pedro Antonio de Alarcón	8
+C026	0	author	Ramon María del Valle Inclán	6
+C026	0	author	Robert Louis Stevenson	8
+C026	0	author	Virginia Woolf	8
+C026	1	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C026	1	author	Robert Louis Stevenson	8
+C026	2	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C026	2	author	Julio Verne	8
+C026	3	book_id	el_tulipan_negro-alejandro_dumas_padre	7
+C026	3	author	Alejandro Dumas	7
+C027	0	book_id	al_faro-woolf_virginia	8
+C027	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C027	0	book_id	cumbres_borrascosas-bronte_emily	10
+C027	0	book_id	david_copperfield-charles_dickens	2
+C027	0	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C027	0	book_id	dracula-stoker_bram	14
+C027	0	book_id	el_horla-guy_de_maupassant	2
+C027	0	book_id	el_lobo_estepario-hesse_herman	8
+C027	0	book_id	el_principito-antoine_de_saint-exupery	4
+C027	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C027	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C027	0	book_id	frankenstein-mary_shelley	8
+C027	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C027	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C027	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C027	0	book_id	madame_bovary-gustave_flaubert	10
+C027	0	book_id	misericordia-benito_perez_galdos	8
+C027	0	book_id	pepita_jimenez-juan_valera	8
+C027	0	book_id	por_el_camino_de_swann-marcel_proust	4
+C027	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C027	0	author	Alejandro Dumas	26
+C027	0	author	Antoine de Saint-Exupéry	4
+C027	0	author	Benito Pérez Galdós	8
+C027	0	author	Bram Stoker	14
+C027	0	author	Charles Dickens	2
+C027	0	author	Emily Brontë	10
+C027	0	author	Fiódor Dostoyevski	15
+C027	0	author	Gustave Flaubert	10
+C027	0	author	Gustavo Adolfo Bécquer	2
+C027	0	author	Guy de Maupassant	2
+C027	0	author	Hermann Hesse	8
+C027	0	author	Juan Valera	8
+C027	0	author	Julio Verne	8
+C027	0	author	Marcel Proust	4
+C027	0	author	Mary Shelley	8
+C027	0	author	Pedro Antonio de Alarcón	1
+C027	0	author	Ramon María del Valle Inclán	6
+C027	0	author	Robert Louis Stevenson	8
+C027	0	author	Virginia Woolf	8
+C027	1	book_id	por_el_camino_de_swann-marcel_proust	10
+C027	1	author	Marcel Proust	10
+C027	2	book_id	david_copperfield-charles_dickens	18
+C027	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C027	2	book_id	la_metamorfosis-kafka_franz	7
+C027	2	author	Charles Dickens	18
+C027	2	author	Franz Kafka	7
+C027	2	author	Pedro Antonio de Alarcón	7
+C027	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C027	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C027	3	author	Arthur Conan Doyle	8
+C027	3	author	Robert Louis Stevenson	8
+C028	0	book_id	al_faro-woolf_virginia	8
+C028	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C028	0	book_id	cumbres_borrascosas-bronte_emily	10
+C028	0	book_id	david_copperfield-charles_dickens	20
+C028	0	book_id	dracula-stoker_bram	13
+C028	0	book_id	el_horla-guy_de_maupassant	2
+C028	0	book_id	el_lobo_estepario-hesse_herman	8
+C028	0	book_id	el_principito-antoine_de_saint-exupery	4
+C028	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C028	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C028	0	book_id	frankenstein-mary_shelley	8
+C028	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C028	0	book_id	la_metamorfosis-kafka_franz	7
+C028	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C028	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C028	0	book_id	madame_bovary-gustave_flaubert	10
+C028	0	book_id	misericordia-benito_perez_galdos	8
+C028	0	book_id	pepita_jimenez-juan_valera	8
+C028	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C028	0	author	Alejandro Dumas	18
+C028	0	author	Antoine de Saint-Exupéry	4
+C028	0	author	Arthur Conan Doyle	8
+C028	0	author	Benito Pérez Galdós	8
+C028	0	author	Bram Stoker	13
+C028	0	author	Charles Dickens	20
+C028	0	author	Emily Brontë	10
+C028	0	author	Fiódor Dostoyevski	15
+C028	0	author	Franz Kafka	7
+C028	0	author	Gustave Flaubert	10
+C028	0	author	Guy de Maupassant	2
+C028	0	author	Hermann Hesse	8
+C028	0	author	Juan Valera	8
+C028	0	author	Marcel Proust	14
+C028	0	author	Mary Shelley	8
+C028	0	author	Pedro Antonio de Alarcón	8
+C028	0	author	Robert Louis Stevenson	16
+C028	0	author	Virginia Woolf	8
+C028	1	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C028	1	author	Julio Verne	8
+C028	2	book_id	dracula-stoker_bram	1
+C028	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C028	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C028	2	author	Alejandro Dumas	8
+C028	2	author	Bram Stoker	1
+C028	2	author	Ramon María del Valle Inclán	6
+C028	3	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C028	3	author	Gustavo Adolfo Bécquer	2
+C029	0	book_id	al_faro-woolf_virginia	8
+C029	0	book_id	crimen_y_castigo-dostoyevski_fiodor	13
+C029	0	book_id	cumbres_borrascosas-bronte_emily	10
+C029	0	book_id	david_copperfield-charles_dickens	20
+C029	0	book_id	de_la_tierra_a_la_luna-verne_julio	6
+C029	0	book_id	dracula-stoker_bram	3
+C029	0	book_id	el_horla-guy_de_maupassant	2
+C029	0	book_id	el_lobo_estepario-hesse_herman	6
+C029	0	book_id	el_principito-antoine_de_saint-exupery	4
+C029	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	7
+C029	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C029	0	book_id	el_tulipan_negro-alejandro_dumas_padre	1
+C029	0	book_id	frankenstein-mary_shelley	7
+C029	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	3
+C029	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C029	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	15
+C029	0	book_id	madame_bovary-gustave_flaubert	9
+C029	0	book_id	misericordia-benito_perez_galdos	6
+C029	0	book_id	pepita_jimenez-juan_valera	5
+C029	0	book_id	por_el_camino_de_swann-marcel_proust	3
+C029	0	author	Alejandro Dumas	16
+C029	0	author	Antoine de Saint-Exupéry	4
+C029	0	author	Arthur Conan Doyle	7
+C029	0	author	Benito Pérez Galdós	6
+C029	0	author	Bram Stoker	3
+C029	0	author	Charles Dickens	20
+C029	0	author	Emily Brontë	10
+C029	0	author	Fiódor Dostoyevski	13
+C029	0	author	Gustave Flaubert	9
+C029	0	author	Guy de Maupassant	2
+C029	0	author	Hermann Hesse	6
+C029	0	author	Juan Valera	5
+C029	0	author	Julio Verne	6
+C029	0	author	Marcel Proust	3
+C029	0	author	Mary Shelley	7
+C029	0	author	Pedro Antonio de Alarcón	7
+C029	0	author	Robert Louis Stevenson	11
+C029	0	author	Virginia Woolf	8
+C029	1	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C029	1	book_id	el_lobo_estepario-hesse_herman	2
+C029	1	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C029	1	book_id	frankenstein-mary_shelley	1
+C029	1	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C029	1	book_id	los_tres_mosqueteros-alejandro_dumas_padre	2
+C029	1	book_id	misericordia-benito_perez_galdos	1
+C029	1	book_id	pepita_jimenez-juan_valera	2
+C029	1	book_id	por_el_camino_de_swann-marcel_proust	11
+C029	1	author	Alejandro Dumas	2
+C029	1	author	Benito Pérez Galdós	1
+C029	1	author	Fiódor Dostoyevski	1
+C029	1	author	Gustavo Adolfo Bécquer	1
+C029	1	author	Hermann Hesse	2
+C029	1	author	Juan Valera	2
+C029	1	author	Marcel Proust	11
+C029	1	author	Mary Shelley	1
+C029	1	author	Pedro Antonio de Alarcón	1
+C029	2	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C029	2	book_id	de_la_tierra_a_la_luna-verne_julio	2
+C029	2	book_id	dracula-stoker_bram	11
+C029	2	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	1
+C029	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C029	2	book_id	la_isla_del_tesoro-robert_louis_stevenson	5
+C029	2	book_id	la_metamorfosis-kafka_franz	7
+C029	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	1
+C029	2	book_id	madame_bovary-gustave_flaubert	1
+C029	2	book_id	misericordia-benito_perez_galdos	1
+C029	2	book_id	pepita_jimenez-juan_valera	1
+C029	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C029	2	author	Alejandro Dumas	1
+C029	2	author	Arthur Conan Doyle	1
+C029	2	author	Benito Pérez Galdós	1
+C029	2	author	Bram Stoker	11
+C029	2	author	Fiódor Dostoyevski	1
+C029	2	author	Franz Kafka	7
+C029	2	author	Gustave Flaubert	1
+C029	2	author	Gustavo Adolfo Bécquer	1
+C029	2	author	Juan Valera	1
+C029	2	author	Julio Verne	2
+C029	2	author	Ramon María del Valle Inclán	6
+C029	2	author	Robert Louis Stevenson	5
+C029	3	book_id	el_tulipan_negro-alejandro_dumas_padre	7
+C029	3	author	Alejandro Dumas	7
+C030	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C030	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C030	0	author	Arthur Conan Doyle	8
+C030	0	author	Robert Louis Stevenson	8
+C030	1	book_id	al_faro-woolf_virginia	2
+C030	1	book_id	cumbres_borrascosas-bronte_emily	10
+C030	1	book_id	david_copperfield-charles_dickens	19
+C030	1	book_id	de_la_tierra_a_la_luna-verne_julio	2
+C030	1	book_id	dracula-stoker_bram	5
+C030	1	book_id	el_principito-antoine_de_saint-exupery	4
+C030	1	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	3
+C030	1	book_id	misericordia-benito_perez_galdos	2
+C030	1	book_id	por_el_camino_de_swann-marcel_proust	12
+C030	1	author	Antoine de Saint-Exupéry	4
+C030	1	author	Benito Pérez Galdós	2
+C030	1	author	Bram Stoker	5
+C030	1	author	Charles Dickens	19
+C030	1	author	Emily Brontë	10
+C030	1	author	Julio Verne	2
+C030	1	author	Marcel Proust	12
+C030	1	author	Robert Louis Stevenson	3
+C030	1	author	Virginia Woolf	2
+C030	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C030	2	author	Pedro Antonio de Alarcón	8
+C030	3	book_id	al_faro-woolf_virginia	6
+C030	3	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C030	3	book_id	david_copperfield-charles_dickens	1
+C030	3	book_id	de_la_tierra_a_la_luna-verne_julio	6
+C030	3	book_id	dracula-stoker_bram	9
+C030	3	book_id	el_horla-guy_de_maupassant	2
+C030	3	book_id	el_lobo_estepario-hesse_herman	8
+C030	3	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C030	3	book_id	frankenstein-mary_shelley	8
+C030	3	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C030	3	book_id	la_metamorfosis-kafka_franz	7
+C030	3	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	5
+C030	3	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C030	3	book_id	madame_bovary-gustave_flaubert	10
+C030	3	book_id	misericordia-benito_perez_galdos	6
+C030	3	book_id	pepita_jimenez-juan_valera	8
+C030	3	book_id	por_el_camino_de_swann-marcel_proust	2
+C030	3	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C030	3	author	Alejandro Dumas	26
+C030	3	author	Benito Pérez Galdós	6
+C030	3	author	Bram Stoker	9
+C030	3	author	Charles Dickens	1
+C030	3	author	Fiódor Dostoyevski	15
+C030	3	author	Franz Kafka	7
+C030	3	author	Gustave Flaubert	10
+C030	3	author	Gustavo Adolfo Bécquer	2
+C030	3	author	Guy de Maupassant	2
+C030	3	author	Hermann Hesse	8
+C030	3	author	Juan Valera	8
+C030	3	author	Julio Verne	6
+C030	3	author	Marcel Proust	2
+C030	3	author	Mary Shelley	8
+C030	3	author	Ramon María del Valle Inclán	6
+C030	3	author	Robert Louis Stevenson	5
+C030	3	author	Virginia Woolf	6
+C031	0	book_id	al_faro-woolf_virginia	8
+C031	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C031	0	book_id	cumbres_borrascosas-bronte_emily	10
+C031	0	book_id	david_copperfield-charles_dickens	20
+C031	0	book_id	dracula-stoker_bram	13
+C031	0	book_id	el_horla-guy_de_maupassant	2
+C031	0	book_id	el_lobo_estepario-hesse_herman	8
+C031	0	book_id	el_principito-antoine_de_saint-exupery	4
+C031	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C031	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C031	0	book_id	frankenstein-mary_shelley	8
+C031	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C031	0	book_id	la_metamorfosis-kafka_franz	7
+C031	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C031	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C031	0	book_id	madame_bovary-gustave_flaubert	10
+C031	0	book_id	misericordia-benito_perez_galdos	8
+C031	0	book_id	pepita_jimenez-juan_valera	8
+C031	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C031	0	author	Alejandro Dumas	18
+C031	0	author	Antoine de Saint-Exupéry	4
+C031	0	author	Arthur Conan Doyle	8
+C031	0	author	Benito Pérez Galdós	8
+C031	0	author	Bram Stoker	13
+C031	0	author	Charles Dickens	20
+C031	0	author	Emily Brontë	10
+C031	0	author	Fiódor Dostoyevski	15
+C031	0	author	Franz Kafka	7
+C031	0	author	Gustave Flaubert	10
+C031	0	author	Guy de Maupassant	2
+C031	0	author	Hermann Hesse	8
+C031	0	author	Juan Valera	8
+C031	0	author	Marcel Proust	14
+C031	0	author	Mary Shelley	8
+C031	0	author	Pedro Antonio de Alarcón	8
+C031	0	author	Robert Louis Stevenson	16
+C031	0	author	Virginia Woolf	8
+C031	1	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C031	1	author	Julio Verne	8
+C031	2	book_id	dracula-stoker_bram	1
+C031	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C031	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C031	2	author	Alejandro Dumas	8
+C031	2	author	Bram Stoker	1
+C031	2	author	Ramon María del Valle Inclán	6
+C031	3	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C031	3	author	Gustavo Adolfo Bécquer	2
+C032	0	book_id	al_faro-woolf_virginia	8
+C032	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C032	0	book_id	cumbres_borrascosas-bronte_emily	10
+C032	0	book_id	david_copperfield-charles_dickens	20
+C032	0	book_id	dracula-stoker_bram	14
+C032	0	book_id	el_horla-guy_de_maupassant	1
+C032	0	book_id	el_lobo_estepario-hesse_herman	8
+C032	0	book_id	el_principito-antoine_de_saint-exupery	4
+C032	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C032	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C032	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C032	0	book_id	frankenstein-mary_shelley	8
+C032	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C032	0	book_id	la_metamorfosis-kafka_franz	7
+C032	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C032	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C032	0	book_id	madame_bovary-gustave_flaubert	10
+C032	0	book_id	misericordia-benito_perez_galdos	8
+C032	0	book_id	pepita_jimenez-juan_valera	8
+C032	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C032	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C032	0	author	Alejandro Dumas	26
+C032	0	author	Antoine de Saint-Exupéry	4
+C032	0	author	Arthur Conan Doyle	8
+C032	0	author	Benito Pérez Galdós	8
+C032	0	author	Bram Stoker	14
+C032	0	author	Charles Dickens	20
+C032	0	author	Emily Brontë	10
+C032	0	author	Fiódor Dostoyevski	15
+C032	0	author	Franz Kafka	7
+C032	0	author	Gustave Flaubert	10
+C032	0	author	Guy de Maupassant	1
+C032	0	author	Hermann Hesse	8
+C032	0	author	Juan Valera	8
+C032	0	author	Marcel Proust	14
+C032	0	author	Mary Shelley	8
+C032	0	author	Pedro Antonio de Alarcón	7
+C032	0	author	Ramon María del Valle Inclán	6
+C032	0	author	Robert Louis Stevenson	16
+C032	0	author	Virginia Woolf	8
+C032	1	book_id	el_horla-guy_de_maupassant	1
+C032	1	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C032	1	author	Gustavo Adolfo Bécquer	2
+C032	1	author	Guy de Maupassant	1
+C032	2	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C032	2	author	Julio Verne	8
+C032	3	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C032	3	author	Pedro Antonio de Alarcón	1
+C033	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	17
+C033	0	author	Alejandro Dumas	17
+C033	1	book_id	al_faro-woolf_virginia	8
+C033	1	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C033	1	book_id	cumbres_borrascosas-bronte_emily	10
+C033	1	book_id	david_copperfield-charles_dickens	20
+C033	1	book_id	de_la_tierra_a_la_luna-verne_julio	6
+C033	1	book_id	dracula-stoker_bram	14
+C033	1	book_id	el_horla-guy_de_maupassant	2
+C033	1	book_id	el_lobo_estepario-hesse_herman	8
+C033	1	book_id	el_principito-antoine_de_saint-exupery	4
+C033	1	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C033	1	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C033	1	book_id	frankenstein-mary_shelley	8
+C033	1	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C033	1	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C033	1	book_id	la_metamorfosis-kafka_franz	7
+C033	1	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C033	1	book_id	los_tres_mosqueteros-alejandro_dumas_padre	1
+C033	1	book_id	madame_bovary-gustave_flaubert	10
+C033	1	book_id	pepita_jimenez-juan_valera	1
+C033	1	book_id	por_el_camino_de_swann-marcel_proust	3
+C033	1	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	5
+C033	1	author	Alejandro Dumas	9
+C033	1	author	Antoine de Saint-Exupéry	4
+C033	1	author	Arthur Conan Doyle	8
+C033	1	author	Bram Stoker	14
+C033	1	author	Charles Dickens	20
+C033	1	author	Emily Brontë	10
+C033	1	author	Fiódor Dostoyevski	15
+C033	1	author	Franz Kafka	7
+C033	1	author	Gustave Flaubert	10
+C033	1	author	Gustavo Adolfo Bécquer	1
+C033	1	author	Guy de Maupassant	2
+C033	1	author	Hermann Hesse	8
+C033	1	author	Juan Valera	1
+C033	1	author	Julio Verne	6
+C033	1	author	Marcel Proust	3
+C033	1	author	Mary Shelley	8
+C033	1	author	Ramon María del Valle Inclán	5
+C033	1	author	Robert Louis Stevenson	16
+C033	1	author	Virginia Woolf	8
+C033	2	book_id	por_el_camino_de_swann-marcel_proust	10
+C033	2	author	Marcel Proust	10
+C033	3	book_id	de_la_tierra_a_la_luna-verne_julio	2
+C033	3	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C033	3	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C033	3	book_id	misericordia-benito_perez_galdos	8
+C033	3	book_id	pepita_jimenez-juan_valera	7
+C033	3	book_id	por_el_camino_de_swann-marcel_proust	1
+C033	3	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	1
+C033	3	author	Benito Pérez Galdós	8
+C033	3	author	Gustavo Adolfo Bécquer	1
+C033	3	author	Juan Valera	7
+C033	3	author	Julio Verne	2
+C033	3	author	Marcel Proust	1
+C033	3	author	Pedro Antonio de Alarcón	8
+C033	3	author	Ramon María del Valle Inclán	1
+C034	0	book_id	al_faro-woolf_virginia	8
+C034	0	book_id	crimen_y_castigo-dostoyevski_fiodor	14
+C034	0	book_id	cumbres_borrascosas-bronte_emily	10
+C034	0	book_id	david_copperfield-charles_dickens	2
+C034	0	book_id	de_la_tierra_a_la_luna-verne_julio	5
+C034	0	book_id	dracula-stoker_bram	13
+C034	0	book_id	el_horla-guy_de_maupassant	1
+C034	0	book_id	el_lobo_estepario-hesse_herman	5
+C034	0	book_id	el_principito-antoine_de_saint-exupery	3
+C034	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	4
+C034	0	book_id	el_tulipan_negro-alejandro_dumas_padre	6
+C034	0	book_id	frankenstein-mary_shelley	6
+C034	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C034	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C034	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C034	0	book_id	madame_bovary-gustave_flaubert	10
+C034	0	book_id	misericordia-benito_perez_galdos	8
+C034	0	book_id	pepita_jimenez-juan_valera	8
+C034	0	book_id	por_el_camino_de_swann-marcel_proust	4
+C034	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C034	0	author	Alejandro Dumas	24
+C034	0	author	Antoine de Saint-Exupéry	3
+C034	0	author	Benito Pérez Galdós	8
+C034	0	author	Bram Stoker	13
+C034	0	author	Charles Dickens	2
+C034	0	author	Emily Brontë	10
+C034	0	author	Fiódor Dostoyevski	14
+C034	0	author	Gustave Flaubert	10
+C034	0	author	Gustavo Adolfo Bécquer	1
+C034	0	author	Guy de Maupassant	1
+C034	0	author	Hermann Hesse	5
+C034	0	author	Juan Valera	8
+C034	0	author	Julio Verne	5
+C034	0	author	Marcel Proust	4
+C034	0	author	Mary Shelley	6
+C034	0	author	Pedro Antonio de Alarcón	4
+C034	0	author	Ramon María del Valle Inclán	6
+C034	0	author	Robert Louis Stevenson	8
+C034	0	author	Virginia Woolf	8
+C034	1	book_id	por_el_camino_de_swann-marcel_proust	10
+C034	1	author	Marcel Proust	10
+C034	2	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C034	2	book_id	david_copperfield-charles_dickens	18
+C034	2	book_id	de_la_tierra_a_la_luna-verne_julio	3
+C034	2	book_id	dracula-stoker_bram	1
+C034	2	book_id	el_horla-guy_de_maupassant	1
+C034	2	book_id	el_lobo_estepario-hesse_herman	3
+C034	2	book_id	el_principito-antoine_de_saint-exupery	1
+C034	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	4
+C034	2	book_id	el_tulipan_negro-alejandro_dumas_padre	2
+C034	2	book_id	frankenstein-mary_shelley	2
+C034	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C034	2	book_id	la_metamorfosis-kafka_franz	7
+C034	2	author	Alejandro Dumas	2
+C034	2	author	Antoine de Saint-Exupéry	1
+C034	2	author	Bram Stoker	1
+C034	2	author	Charles Dickens	18
+C034	2	author	Fiódor Dostoyevski	1
+C034	2	author	Franz Kafka	7
+C034	2	author	Gustavo Adolfo Bécquer	1
+C034	2	author	Guy de Maupassant	1
+C034	2	author	Hermann Hesse	3
+C034	2	author	Julio Verne	3
+C034	2	author	Mary Shelley	2
+C034	2	author	Pedro Antonio de Alarcón	4
+C034	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C034	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C034	3	author	Arthur Conan Doyle	8
+C034	3	author	Robert Louis Stevenson	8
+C035	0	book_id	al_faro-woolf_virginia	8
+C035	0	book_id	crimen_y_castigo-dostoyevski_fiodor	14
+C035	0	book_id	cumbres_borrascosas-bronte_emily	10
+C035	0	book_id	david_copperfield-charles_dickens	2
+C035	0	book_id	de_la_tierra_a_la_luna-verne_julio	5
+C035	0	book_id	dracula-stoker_bram	13
+C035	0	book_id	el_horla-guy_de_maupassant	1
+C035	0	book_id	el_lobo_estepario-hesse_herman	5
+C035	0	book_id	el_principito-antoine_de_saint-exupery	3
+C035	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	4
+C035	0	book_id	el_tulipan_negro-alejandro_dumas_padre	6
+C035	0	book_id	frankenstein-mary_shelley	6
+C035	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C035	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C035	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C035	0	book_id	madame_bovary-gustave_flaubert	10
+C035	0	book_id	misericordia-benito_perez_galdos	8
+C035	0	book_id	pepita_jimenez-juan_valera	8
+C035	0	book_id	por_el_camino_de_swann-marcel_proust	4
+C035	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C035	0	author	Alejandro Dumas	24
+C035	0	author	Antoine de Saint-Exupéry	3
+C035	0	author	Benito Pérez Galdós	8
+C035	0	author	Bram Stoker	13
+C035	0	author	Charles Dickens	2
+C035	0	author	Emily Brontë	10
+C035	0	author	Fiódor Dostoyevski	14
+C035	0	author	Gustave Flaubert	10
+C035	0	author	Gustavo Adolfo Bécquer	1
+C035	0	author	Guy de Maupassant	1
+C035	0	author	Hermann Hesse	5
+C035	0	author	Juan Valera	8
+C035	0	author	Julio Verne	5
+C035	0	author	Marcel Proust	4
+C035	0	author	Mary Shelley	6
+C035	0	author	Pedro Antonio de Alarcón	4
+C035	0	author	Ramon María del Valle Inclán	6
+C035	0	author	Robert Louis Stevenson	8
+C035	0	author	Virginia Woolf	8
+C035	1	book_id	por_el_camino_de_swann-marcel_proust	10
+C035	1	author	Marcel Proust	10
+C035	2	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C035	2	book_id	david_copperfield-charles_dickens	18
+C035	2	book_id	de_la_tierra_a_la_luna-verne_julio	3
+C035	2	book_id	dracula-stoker_bram	1
+C035	2	book_id	el_horla-guy_de_maupassant	1
+C035	2	book_id	el_lobo_estepario-hesse_herman	3
+C035	2	book_id	el_principito-antoine_de_saint-exupery	1
+C035	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	4
+C035	2	book_id	el_tulipan_negro-alejandro_dumas_padre	2
+C035	2	book_id	frankenstein-mary_shelley	2
+C035	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C035	2	book_id	la_metamorfosis-kafka_franz	7
+C035	2	author	Alejandro Dumas	2
+C035	2	author	Antoine de Saint-Exupéry	1
+C035	2	author	Bram Stoker	1
+C035	2	author	Charles Dickens	18
+C035	2	author	Fiódor Dostoyevski	1
+C035	2	author	Franz Kafka	7
+C035	2	author	Gustavo Adolfo Bécquer	1
+C035	2	author	Guy de Maupassant	1
+C035	2	author	Hermann Hesse	3
+C035	2	author	Julio Verne	3
+C035	2	author	Mary Shelley	2
+C035	2	author	Pedro Antonio de Alarcón	4
+C035	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C035	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C035	3	author	Arthur Conan Doyle	8
+C035	3	author	Robert Louis Stevenson	8
+C036	0	book_id	al_faro-woolf_virginia	8
+C036	0	book_id	crimen_y_castigo-dostoyevski_fiodor	14
+C036	0	book_id	cumbres_borrascosas-bronte_emily	10
+C036	0	book_id	david_copperfield-charles_dickens	2
+C036	0	book_id	de_la_tierra_a_la_luna-verne_julio	5
+C036	0	book_id	dracula-stoker_bram	13
+C036	0	book_id	el_horla-guy_de_maupassant	1
+C036	0	book_id	el_lobo_estepario-hesse_herman	5
+C036	0	book_id	el_principito-antoine_de_saint-exupery	3
+C036	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	4
+C036	0	book_id	el_tulipan_negro-alejandro_dumas_padre	6
+C036	0	book_id	frankenstein-mary_shelley	6
+C036	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C036	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C036	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C036	0	book_id	madame_bovary-gustave_flaubert	10
+C036	0	book_id	misericordia-benito_perez_galdos	8
+C036	0	book_id	pepita_jimenez-juan_valera	8
+C036	0	book_id	por_el_camino_de_swann-marcel_proust	4
+C036	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C036	0	author	Alejandro Dumas	24
+C036	0	author	Antoine de Saint-Exupéry	3
+C036	0	author	Benito Pérez Galdós	8
+C036	0	author	Bram Stoker	13
+C036	0	author	Charles Dickens	2
+C036	0	author	Emily Brontë	10
+C036	0	author	Fiódor Dostoyevski	14
+C036	0	author	Gustave Flaubert	10
+C036	0	author	Gustavo Adolfo Bécquer	1
+C036	0	author	Guy de Maupassant	1
+C036	0	author	Hermann Hesse	5
+C036	0	author	Juan Valera	8
+C036	0	author	Julio Verne	5
+C036	0	author	Marcel Proust	4
+C036	0	author	Mary Shelley	6
+C036	0	author	Pedro Antonio de Alarcón	4
+C036	0	author	Ramon María del Valle Inclán	6
+C036	0	author	Robert Louis Stevenson	8
+C036	0	author	Virginia Woolf	8
+C036	1	book_id	por_el_camino_de_swann-marcel_proust	10
+C036	1	author	Marcel Proust	10
+C036	2	book_id	crimen_y_castigo-dostoyevski_fiodor	1
+C036	2	book_id	david_copperfield-charles_dickens	18
+C036	2	book_id	de_la_tierra_a_la_luna-verne_julio	3
+C036	2	book_id	dracula-stoker_bram	1
+C036	2	book_id	el_horla-guy_de_maupassant	1
+C036	2	book_id	el_lobo_estepario-hesse_herman	3
+C036	2	book_id	el_principito-antoine_de_saint-exupery	1
+C036	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	4
+C036	2	book_id	el_tulipan_negro-alejandro_dumas_padre	2
+C036	2	book_id	frankenstein-mary_shelley	2
+C036	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	1
+C036	2	book_id	la_metamorfosis-kafka_franz	7
+C036	2	author	Alejandro Dumas	2
+C036	2	author	Antoine de Saint-Exupéry	1
+C036	2	author	Bram Stoker	1
+C036	2	author	Charles Dickens	18
+C036	2	author	Fiódor Dostoyevski	1
+C036	2	author	Franz Kafka	7
+C036	2	author	Gustavo Adolfo Bécquer	1
+C036	2	author	Guy de Maupassant	1
+C036	2	author	Hermann Hesse	3
+C036	2	author	Julio Verne	3
+C036	2	author	Mary Shelley	2
+C036	2	author	Pedro Antonio de Alarcón	4
+C036	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C036	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C036	3	author	Arthur Conan Doyle	8
+C036	3	author	Robert Louis Stevenson	8
+C037	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C037	0	book_id	david_copperfield-charles_dickens	20
+C037	0	book_id	el_principito-antoine_de_saint-exupery	4
+C037	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C037	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C037	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	16
+C037	0	author	Alejandro Dumas	16
+C037	0	author	Antoine de Saint-Exupéry	4
+C037	0	author	Charles Dickens	20
+C037	0	author	Fiódor Dostoyevski	15
+C037	0	author	Pedro Antonio de Alarcón	7
+C037	0	author	Robert Louis Stevenson	8
+C037	1	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C037	1	author	Julio Verne	8
+C037	2	book_id	al_faro-woolf_virginia	8
+C037	2	book_id	cumbres_borrascosas-bronte_emily	10
+C037	2	book_id	dracula-stoker_bram	14
+C037	2	book_id	el_horla-guy_de_maupassant	2
+C037	2	book_id	el_lobo_estepario-hesse_herman	8
+C037	2	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C037	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C037	2	book_id	el_tulipan_negro-alejandro_dumas_padre	1
+C037	2	book_id	frankenstein-mary_shelley	8
+C037	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C037	2	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C037	2	book_id	la_metamorfosis-kafka_franz	7
+C037	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	2
+C037	2	book_id	madame_bovary-gustave_flaubert	10
+C037	2	book_id	misericordia-benito_perez_galdos	8
+C037	2	book_id	pepita_jimenez-juan_valera	8
+C037	2	book_id	por_el_camino_de_swann-marcel_proust	14
+C037	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C037	2	author	Alejandro Dumas	3
+C037	2	author	Arthur Conan Doyle	8
+C037	2	author	Benito Pérez Galdós	8
+C037	2	author	Bram Stoker	14
+C037	2	author	Emily Brontë	10
+C037	2	author	Franz Kafka	7
+C037	2	author	Gustave Flaubert	10
+C037	2	author	Gustavo Adolfo Bécquer	2
+C037	2	author	Guy de Maupassant	2
+C037	2	author	Hermann Hesse	8
+C037	2	author	Juan Valera	8
+C037	2	author	Marcel Proust	14
+C037	2	author	Mary Shelley	8
+C037	2	author	Pedro Antonio de Alarcón	1
+C037	2	author	Ramon María del Valle Inclán	6
+C037	2	author	Robert Louis Stevenson	8
+C037	2	author	Virginia Woolf	8
+C037	3	book_id	el_tulipan_negro-alejandro_dumas_padre	7
+C037	3	author	Alejandro Dumas	7
+C038	0	book_id	al_faro-woolf_virginia	8
+C038	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C038	0	book_id	cumbres_borrascosas-bronte_emily	10
+C038	0	book_id	david_copperfield-charles_dickens	20
+C038	0	book_id	dracula-stoker_bram	13
+C038	0	book_id	el_horla-guy_de_maupassant	2
+C038	0	book_id	el_lobo_estepario-hesse_herman	8
+C038	0	book_id	el_principito-antoine_de_saint-exupery	4
+C038	0	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C038	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C038	0	book_id	frankenstein-mary_shelley	8
+C038	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C038	0	book_id	la_metamorfosis-kafka_franz	7
+C038	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C038	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C038	0	book_id	madame_bovary-gustave_flaubert	10
+C038	0	book_id	misericordia-benito_perez_galdos	8
+C038	0	book_id	pepita_jimenez-juan_valera	8
+C038	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C038	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C038	0	author	Alejandro Dumas	18
+C038	0	author	Antoine de Saint-Exupéry	4
+C038	0	author	Arthur Conan Doyle	8
+C038	0	author	Benito Pérez Galdós	8
+C038	0	author	Bram Stoker	13
+C038	0	author	Charles Dickens	20
+C038	0	author	Emily Brontë	10
+C038	0	author	Fiódor Dostoyevski	15
+C038	0	author	Franz Kafka	7
+C038	0	author	Gustave Flaubert	10
+C038	0	author	Guy de Maupassant	2
+C038	0	author	Hermann Hesse	8
+C038	0	author	Juan Valera	8
+C038	0	author	Marcel Proust	14
+C038	0	author	Mary Shelley	8
+C038	0	author	Pedro Antonio de Alarcón	8
+C038	0	author	Ramon María del Valle Inclán	6
+C038	0	author	Robert Louis Stevenson	16
+C038	0	author	Virginia Woolf	8
+C038	1	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C038	1	author	Julio Verne	8
+C038	2	book_id	dracula-stoker_bram	1
+C038	2	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C038	2	author	Alejandro Dumas	8
+C038	2	author	Bram Stoker	1
+C038	3	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C038	3	author	Gustavo Adolfo Bécquer	2
+C039	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C039	0	book_id	david_copperfield-charles_dickens	20
+C039	0	book_id	el_principito-antoine_de_saint-exupery	4
+C039	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C039	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C039	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	16
+C039	0	author	Alejandro Dumas	16
+C039	0	author	Antoine de Saint-Exupéry	4
+C039	0	author	Charles Dickens	20
+C039	0	author	Fiódor Dostoyevski	15
+C039	0	author	Pedro Antonio de Alarcón	7
+C039	0	author	Robert Louis Stevenson	8
+C039	1	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C039	1	author	Julio Verne	8
+C039	2	book_id	al_faro-woolf_virginia	8
+C039	2	book_id	cumbres_borrascosas-bronte_emily	10
+C039	2	book_id	dracula-stoker_bram	14
+C039	2	book_id	el_horla-guy_de_maupassant	2
+C039	2	book_id	el_lobo_estepario-hesse_herman	8
+C039	2	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C039	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C039	2	book_id	el_tulipan_negro-alejandro_dumas_padre	1
+C039	2	book_id	frankenstein-mary_shelley	8
+C039	2	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C039	2	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C039	2	book_id	la_metamorfosis-kafka_franz	7
+C039	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	2
+C039	2	book_id	madame_bovary-gustave_flaubert	10
+C039	2	book_id	misericordia-benito_perez_galdos	8
+C039	2	book_id	pepita_jimenez-juan_valera	8
+C039	2	book_id	por_el_camino_de_swann-marcel_proust	14
+C039	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C039	2	author	Alejandro Dumas	3
+C039	2	author	Arthur Conan Doyle	8
+C039	2	author	Benito Pérez Galdós	8
+C039	2	author	Bram Stoker	14
+C039	2	author	Emily Brontë	10
+C039	2	author	Franz Kafka	7
+C039	2	author	Gustave Flaubert	10
+C039	2	author	Gustavo Adolfo Bécquer	2
+C039	2	author	Guy de Maupassant	2
+C039	2	author	Hermann Hesse	8
+C039	2	author	Juan Valera	8
+C039	2	author	Marcel Proust	14
+C039	2	author	Mary Shelley	8
+C039	2	author	Pedro Antonio de Alarcón	1
+C039	2	author	Ramon María del Valle Inclán	6
+C039	2	author	Robert Louis Stevenson	8
+C039	2	author	Virginia Woolf	8
+C039	3	book_id	el_tulipan_negro-alejandro_dumas_padre	7
+C039	3	author	Alejandro Dumas	7
+C040	0	book_id	al_faro-woolf_virginia	8
+C040	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C040	0	book_id	cumbres_borrascosas-bronte_emily	10
+C040	0	book_id	david_copperfield-charles_dickens	20
+C040	0	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C040	0	book_id	dracula-stoker_bram	14
+C040	0	book_id	el_horla-guy_de_maupassant	2
+C040	0	book_id	el_lobo_estepario-hesse_herman	8
+C040	0	book_id	el_principito-antoine_de_saint-exupery	4
+C040	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C040	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C040	0	book_id	frankenstein-mary_shelley	8
+C040	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C040	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	1
+C040	0	book_id	la_metamorfosis-kafka_franz	7
+C040	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C040	0	book_id	madame_bovary-gustave_flaubert	10
+C040	0	book_id	misericordia-benito_perez_galdos	8
+C040	0	book_id	pepita_jimenez-juan_valera	8
+C040	0	book_id	por_el_camino_de_swann-marcel_proust	4
+C040	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C040	0	author	Alejandro Dumas	8
+C040	0	author	Antoine de Saint-Exupéry	4
+C040	0	author	Benito Pérez Galdós	8
+C040	0	author	Bram Stoker	14
+C040	0	author	Charles Dickens	20
+C040	0	author	Emily Brontë	10
+C040	0	author	Fiódor Dostoyevski	15
+C040	0	author	Franz Kafka	7
+C040	0	author	Gustave Flaubert	10
+C040	0	author	Gustavo Adolfo Bécquer	2
+C040	0	author	Guy de Maupassant	2
+C040	0	author	Hermann Hesse	8
+C040	0	author	Juan Valera	8
+C040	0	author	Julio Verne	8
+C040	0	author	Marcel Proust	4
+C040	0	author	Mary Shelley	8
+C040	0	author	Pedro Antonio de Alarcón	8
+C040	0	author	Ramon María del Valle Inclán	6
+C040	0	author	Robert Louis Stevenson	9
+C040	0	author	Virginia Woolf	8
+C040	1	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C040	1	book_id	la_isla_del_tesoro-robert_louis_stevenson	7
+C040	1	author	Arthur Conan Doyle	8
+C040	1	author	Robert Louis Stevenson	7
+C040	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C040	2	author	Alejandro Dumas	18
+C040	3	book_id	por_el_camino_de_swann-marcel_proust	10
+C040	3	author	Marcel Proust	10
+C041	0	book_id	al_faro-woolf_virginia	8
+C041	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C041	0	book_id	cumbres_borrascosas-bronte_emily	10
+C041	0	book_id	david_copperfield-charles_dickens	20
+C041	0	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C041	0	book_id	dracula-stoker_bram	14
+C041	0	book_id	el_horla-guy_de_maupassant	2
+C041	0	book_id	el_lobo_estepario-hesse_herman	8
+C041	0	book_id	el_principito-antoine_de_saint-exupery	4
+C041	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C041	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C041	0	book_id	frankenstein-mary_shelley	8
+C041	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C041	0	book_id	la_metamorfosis-kafka_franz	7
+C041	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C041	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C041	0	book_id	madame_bovary-gustave_flaubert	10
+C041	0	book_id	misericordia-benito_perez_galdos	8
+C041	0	book_id	pepita_jimenez-juan_valera	8
+C041	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C041	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C041	0	author	Alejandro Dumas	26
+C041	0	author	Antoine de Saint-Exupéry	4
+C041	0	author	Benito Pérez Galdós	8
+C041	0	author	Bram Stoker	14
+C041	0	author	Charles Dickens	20
+C041	0	author	Emily Brontë	10
+C041	0	author	Fiódor Dostoyevski	15
+C041	0	author	Franz Kafka	7
+C041	0	author	Gustave Flaubert	10
+C041	0	author	Gustavo Adolfo Bécquer	2
+C041	0	author	Guy de Maupassant	2
+C041	0	author	Hermann Hesse	8
+C041	0	author	Juan Valera	8
+C041	0	author	Julio Verne	8
+C041	0	author	Marcel Proust	14
+C041	0	author	Mary Shelley	8
+C041	0	author	Pedro Antonio de Alarcón	8
+C041	0	author	Ramon María del Valle Inclán	6
+C041	0	author	Robert Louis Stevenson	8
+C041	0	author	Virginia Woolf	8
+C041	1	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C041	1	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C041	1	author	Arthur Conan Doyle	8
+C041	1	author	Robert Louis Stevenson	8
+C042	0	book_id	al_faro-woolf_virginia	8
+C042	0	book_id	crimen_y_castigo-dostoyevski_fiodor	6
+C042	0	book_id	cumbres_borrascosas-bronte_emily	3
+C042	0	book_id	david_copperfield-charles_dickens	20
+C042	0	book_id	dracula-stoker_bram	14
+C042	0	book_id	el_horla-guy_de_maupassant	2
+C042	0	book_id	el_lobo_estepario-hesse_herman	8
+C042	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C042	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C042	0	book_id	frankenstein-mary_shelley	8
+C042	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C042	0	book_id	la_metamorfosis-kafka_franz	7
+C042	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C042	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	1
+C042	0	book_id	pepita_jimenez-juan_valera	8
+C042	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C042	0	author	Alejandro Dumas	9
+C042	0	author	Bram Stoker	14
+C042	0	author	Charles Dickens	20
+C042	0	author	Emily Brontë	3
+C042	0	author	Fiódor Dostoyevski	6
+C042	0	author	Franz Kafka	7
+C042	0	author	Gustavo Adolfo Bécquer	2
+C042	0	author	Guy de Maupassant	2
+C042	0	author	Hermann Hesse	8
+C042	0	author	Juan Valera	8
+C042	0	author	Marcel Proust	14
+C042	0	author	Mary Shelley	8
+C042	0	author	Pedro Antonio de Alarcón	1
+C042	0	author	Robert Louis Stevenson	8
+C042	0	author	Virginia Woolf	8
+C042	1	book_id	los_tres_mosqueteros-alejandro_dumas_padre	17
+C042	1	author	Alejandro Dumas	17
+C042	2	book_id	crimen_y_castigo-dostoyevski_fiodor	9
+C042	2	book_id	cumbres_borrascosas-bronte_emily	7
+C042	2	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C042	2	book_id	el_principito-antoine_de_saint-exupery	4
+C042	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C042	2	book_id	madame_bovary-gustave_flaubert	10
+C042	2	book_id	misericordia-benito_perez_galdos	8
+C042	2	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C042	2	author	Antoine de Saint-Exupéry	4
+C042	2	author	Benito Pérez Galdós	8
+C042	2	author	Emily Brontë	7
+C042	2	author	Fiódor Dostoyevski	9
+C042	2	author	Gustave Flaubert	10
+C042	2	author	Julio Verne	8
+C042	2	author	Pedro Antonio de Alarcón	7
+C042	2	author	Ramon María del Valle Inclán	6
+C042	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C042	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C042	3	author	Arthur Conan Doyle	8
+C042	3	author	Robert Louis Stevenson	8
+C043	0	book_id	al_faro-woolf_virginia	8
+C043	0	book_id	crimen_y_castigo-dostoyevski_fiodor	4
+C043	0	book_id	cumbres_borrascosas-bronte_emily	3
+C043	0	book_id	david_copperfield-charles_dickens	20
+C043	0	book_id	dracula-stoker_bram	6
+C043	0	book_id	el_lobo_estepario-hesse_herman	8
+C043	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C043	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C043	0	book_id	frankenstein-mary_shelley	3
+C043	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C043	0	book_id	la_metamorfosis-kafka_franz	7
+C043	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C043	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C043	0	book_id	madame_bovary-gustave_flaubert	10
+C043	0	book_id	misericordia-benito_perez_galdos	4
+C043	0	book_id	pepita_jimenez-juan_valera	8
+C043	0	book_id	por_el_camino_de_swann-marcel_proust	13
+C043	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C043	0	author	Alejandro Dumas	26
+C043	0	author	Benito Pérez Galdós	4
+C043	0	author	Bram Stoker	6
+C043	0	author	Charles Dickens	20
+C043	0	author	Emily Brontë	3
+C043	0	author	Fiódor Dostoyevski	4
+C043	0	author	Franz Kafka	7
+C043	0	author	Gustave Flaubert	10
+C043	0	author	Gustavo Adolfo Bécquer	2
+C043	0	author	Hermann Hesse	8
+C043	0	author	Juan Valera	8
+C043	0	author	Marcel Proust	13
+C043	0	author	Mary Shelley	3
+C043	0	author	Pedro Antonio de Alarcón	1
+C043	0	author	Ramon María del Valle Inclán	6
+C043	0	author	Robert Louis Stevenson	8
+C043	0	author	Virginia Woolf	8
+C043	1	book_id	crimen_y_castigo-dostoyevski_fiodor	11
+C043	1	book_id	cumbres_borrascosas-bronte_emily	7
+C043	1	book_id	dracula-stoker_bram	8
+C043	1	book_id	el_horla-guy_de_maupassant	2
+C043	1	book_id	el_principito-antoine_de_saint-exupery	4
+C043	1	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C043	1	book_id	frankenstein-mary_shelley	5
+C043	1	book_id	misericordia-benito_perez_galdos	4
+C043	1	book_id	por_el_camino_de_swann-marcel_proust	1
+C043	1	author	Antoine de Saint-Exupéry	4
+C043	1	author	Benito Pérez Galdós	4
+C043	1	author	Bram Stoker	8
+C043	1	author	Emily Brontë	7
+C043	1	author	Fiódor Dostoyevski	11
+C043	1	author	Guy de Maupassant	2
+C043	1	author	Marcel Proust	1
+C043	1	author	Mary Shelley	5
+C043	1	author	Pedro Antonio de Alarcón	7
+C043	2	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C043	2	author	Julio Verne	8
+C043	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C043	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C043	3	author	Arthur Conan Doyle	8
+C043	3	author	Robert Louis Stevenson	8
+C044	0	book_id	al_faro-woolf_virginia	8
+C044	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C044	0	book_id	cumbres_borrascosas-bronte_emily	10
+C044	0	book_id	david_copperfield-charles_dickens	20
+C044	0	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C044	0	book_id	dracula-stoker_bram	14
+C044	0	book_id	el_horla-guy_de_maupassant	2
+C044	0	book_id	el_lobo_estepario-hesse_herman	8
+C044	0	book_id	el_principito-antoine_de_saint-exupery	4
+C044	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C044	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C044	0	book_id	frankenstein-mary_shelley	8
+C044	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C044	0	book_id	la_metamorfosis-kafka_franz	7
+C044	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C044	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C044	0	book_id	madame_bovary-gustave_flaubert	10
+C044	0	book_id	misericordia-benito_perez_galdos	8
+C044	0	book_id	pepita_jimenez-juan_valera	8
+C044	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C044	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C044	0	author	Alejandro Dumas	26
+C044	0	author	Antoine de Saint-Exupéry	4
+C044	0	author	Benito Pérez Galdós	8
+C044	0	author	Bram Stoker	14
+C044	0	author	Charles Dickens	20
+C044	0	author	Emily Brontë	10
+C044	0	author	Fiódor Dostoyevski	15
+C044	0	author	Franz Kafka	7
+C044	0	author	Gustave Flaubert	10
+C044	0	author	Gustavo Adolfo Bécquer	2
+C044	0	author	Guy de Maupassant	2
+C044	0	author	Hermann Hesse	8
+C044	0	author	Juan Valera	8
+C044	0	author	Julio Verne	8
+C044	0	author	Marcel Proust	14
+C044	0	author	Mary Shelley	8
+C044	0	author	Pedro Antonio de Alarcón	8
+C044	0	author	Ramon María del Valle Inclán	6
+C044	0	author	Robert Louis Stevenson	8
+C044	0	author	Virginia Woolf	8
+C044	1	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C044	1	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C044	1	author	Arthur Conan Doyle	8
+C044	1	author	Robert Louis Stevenson	8
+C045	0	book_id	al_faro-woolf_virginia	8
+C045	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C045	0	book_id	cumbres_borrascosas-bronte_emily	10
+C045	0	book_id	david_copperfield-charles_dickens	20
+C045	0	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C045	0	book_id	dracula-stoker_bram	14
+C045	0	book_id	el_horla-guy_de_maupassant	2
+C045	0	book_id	el_lobo_estepario-hesse_herman	8
+C045	0	book_id	el_principito-antoine_de_saint-exupery	4
+C045	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C045	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C045	0	book_id	frankenstein-mary_shelley	8
+C045	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C045	0	book_id	la_metamorfosis-kafka_franz	7
+C045	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C045	0	book_id	madame_bovary-gustave_flaubert	10
+C045	0	book_id	misericordia-benito_perez_galdos	8
+C045	0	book_id	pepita_jimenez-juan_valera	8
+C045	0	book_id	por_el_camino_de_swann-marcel_proust	4
+C045	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C045	0	author	Alejandro Dumas	8
+C045	0	author	Antoine de Saint-Exupéry	4
+C045	0	author	Benito Pérez Galdós	8
+C045	0	author	Bram Stoker	14
+C045	0	author	Charles Dickens	20
+C045	0	author	Emily Brontë	10
+C045	0	author	Fiódor Dostoyevski	15
+C045	0	author	Franz Kafka	7
+C045	0	author	Gustave Flaubert	10
+C045	0	author	Gustavo Adolfo Bécquer	2
+C045	0	author	Guy de Maupassant	2
+C045	0	author	Hermann Hesse	8
+C045	0	author	Juan Valera	8
+C045	0	author	Julio Verne	8
+C045	0	author	Marcel Proust	4
+C045	0	author	Mary Shelley	8
+C045	0	author	Pedro Antonio de Alarcón	8
+C045	0	author	Ramon María del Valle Inclán	6
+C045	0	author	Robert Louis Stevenson	8
+C045	0	author	Virginia Woolf	8
+C045	1	book_id	por_el_camino_de_swann-marcel_proust	10
+C045	1	author	Marcel Proust	10
+C045	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C045	2	author	Alejandro Dumas	18
+C045	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C045	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C045	3	author	Arthur Conan Doyle	8
+C045	3	author	Robert Louis Stevenson	8
+C046	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C046	0	book_id	cumbres_borrascosas-bronte_emily	10
+C046	0	book_id	dracula-stoker_bram	11
+C046	0	book_id	el_lobo_estepario-hesse_herman	1
+C046	0	book_id	el_principito-antoine_de_saint-exupery	4
+C046	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C046	0	book_id	el_tulipan_negro-alejandro_dumas_padre	7
+C046	0	book_id	frankenstein-mary_shelley	8
+C046	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C046	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C046	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	16
+C046	0	book_id	misericordia-benito_perez_galdos	8
+C046	0	book_id	pepita_jimenez-juan_valera	8
+C046	0	book_id	por_el_camino_de_swann-marcel_proust	2
+C046	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C046	0	author	Alejandro Dumas	23
+C046	0	author	Antoine de Saint-Exupéry	4
+C046	0	author	Benito Pérez Galdós	8
+C046	0	author	Bram Stoker	11
+C046	0	author	Emily Brontë	10
+C046	0	author	Fiódor Dostoyevski	15
+C046	0	author	Gustavo Adolfo Bécquer	2
+C046	0	author	Hermann Hesse	1
+C046	0	author	Juan Valera	8
+C046	0	author	Marcel Proust	2
+C046	0	author	Mary Shelley	8
+C046	0	author	Pedro Antonio de Alarcón	1
+C046	0	author	Ramon María del Valle Inclán	6
+C046	0	author	Robert Louis Stevenson	8
+C046	1	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C046	1	author	Julio Verne	8
+C046	2	book_id	al_faro-woolf_virginia	8
+C046	2	book_id	david_copperfield-charles_dickens	20
+C046	2	book_id	dracula-stoker_bram	3
+C046	2	book_id	el_horla-guy_de_maupassant	2
+C046	2	book_id	el_lobo_estepario-hesse_herman	7
+C046	2	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C046	2	book_id	el_tulipan_negro-alejandro_dumas_padre	1
+C046	2	book_id	la_metamorfosis-kafka_franz	7
+C046	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	2
+C046	2	book_id	madame_bovary-gustave_flaubert	10
+C046	2	book_id	por_el_camino_de_swann-marcel_proust	12
+C046	2	author	Alejandro Dumas	3
+C046	2	author	Bram Stoker	3
+C046	2	author	Charles Dickens	20
+C046	2	author	Franz Kafka	7
+C046	2	author	Gustave Flaubert	10
+C046	2	author	Guy de Maupassant	2
+C046	2	author	Hermann Hesse	7
+C046	2	author	Marcel Proust	12
+C046	2	author	Pedro Antonio de Alarcón	7
+C046	2	author	Virginia Woolf	8
+C046	3	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C046	3	book_id	la_isla_del_tesoro-robert_louis_stevenson	8
+C046	3	author	Arthur Conan Doyle	8
+C046	3	author	Robert Louis Stevenson	8
+C047	0	book_id	al_faro-woolf_virginia	8
+C047	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C047	0	book_id	cumbres_borrascosas-bronte_emily	10
+C047	0	book_id	david_copperfield-charles_dickens	20
+C047	0	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C047	0	book_id	dracula-stoker_bram	14
+C047	0	book_id	el_horla-guy_de_maupassant	2
+C047	0	book_id	el_lobo_estepario-hesse_herman	8
+C047	0	book_id	el_principito-antoine_de_saint-exupery	4
+C047	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	8
+C047	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C047	0	book_id	frankenstein-mary_shelley	8
+C047	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C047	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	1
+C047	0	book_id	la_metamorfosis-kafka_franz	7
+C047	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C047	0	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C047	0	book_id	madame_bovary-gustave_flaubert	10
+C047	0	book_id	misericordia-benito_perez_galdos	8
+C047	0	book_id	pepita_jimenez-juan_valera	8
+C047	0	book_id	por_el_camino_de_swann-marcel_proust	14
+C047	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C047	0	author	Alejandro Dumas	26
+C047	0	author	Antoine de Saint-Exupéry	4
+C047	0	author	Benito Pérez Galdós	8
+C047	0	author	Bram Stoker	14
+C047	0	author	Charles Dickens	20
+C047	0	author	Emily Brontë	10
+C047	0	author	Fiódor Dostoyevski	15
+C047	0	author	Franz Kafka	7
+C047	0	author	Gustave Flaubert	10
+C047	0	author	Gustavo Adolfo Bécquer	2
+C047	0	author	Guy de Maupassant	2
+C047	0	author	Hermann Hesse	8
+C047	0	author	Juan Valera	8
+C047	0	author	Julio Verne	8
+C047	0	author	Marcel Proust	14
+C047	0	author	Mary Shelley	8
+C047	0	author	Pedro Antonio de Alarcón	8
+C047	0	author	Ramon María del Valle Inclán	6
+C047	0	author	Robert Louis Stevenson	9
+C047	0	author	Virginia Woolf	8
+C047	1	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C047	1	book_id	la_isla_del_tesoro-robert_louis_stevenson	7
+C047	1	author	Arthur Conan Doyle	8
+C047	1	author	Robert Louis Stevenson	7
+C048	0	book_id	al_faro-woolf_virginia	8
+C048	0	book_id	crimen_y_castigo-dostoyevski_fiodor	15
+C048	0	book_id	cumbres_borrascosas-bronte_emily	10
+C048	0	book_id	david_copperfield-charles_dickens	20
+C048	0	book_id	de_la_tierra_a_la_luna-verne_julio	8
+C048	0	book_id	dracula-stoker_bram	14
+C048	0	book_id	el_horla-guy_de_maupassant	2
+C048	0	book_id	el_lobo_estepario-hesse_herman	8
+C048	0	book_id	el_principito-antoine_de_saint-exupery	4
+C048	0	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	1
+C048	0	book_id	el_tulipan_negro-alejandro_dumas_padre	8
+C048	0	book_id	frankenstein-mary_shelley	8
+C048	0	book_id	la_corza_blanca-gustavo_adolfo_becquer	2
+C048	0	book_id	la_isla_del_tesoro-robert_louis_stevenson	1
+C048	0	book_id	las_aventuras_de_un_cadaver-robert_louis_stevenson	8
+C048	0	book_id	madame_bovary-gustave_flaubert	10
+C048	0	book_id	misericordia-benito_perez_galdos	8
+C048	0	book_id	pepita_jimenez-juan_valera	8
+C048	0	book_id	por_el_camino_de_swann-marcel_proust	4
+C048	0	book_id	sonata_de_primavera-ramon_maria_del_valle-inclan	6
+C048	0	author	Alejandro Dumas	8
+C048	0	author	Antoine de Saint-Exupéry	4
+C048	0	author	Benito Pérez Galdós	8
+C048	0	author	Bram Stoker	14
+C048	0	author	Charles Dickens	20
+C048	0	author	Emily Brontë	10
+C048	0	author	Fiódor Dostoyevski	15
+C048	0	author	Gustave Flaubert	10
+C048	0	author	Gustavo Adolfo Bécquer	2
+C048	0	author	Guy de Maupassant	2
+C048	0	author	Hermann Hesse	8
+C048	0	author	Juan Valera	8
+C048	0	author	Julio Verne	8
+C048	0	author	Marcel Proust	4
+C048	0	author	Mary Shelley	8
+C048	0	author	Pedro Antonio de Alarcón	1
+C048	0	author	Ramon María del Valle Inclán	6
+C048	0	author	Robert Louis Stevenson	9
+C048	0	author	Virginia Woolf	8
+C048	1	book_id	el_sabueso_de_los_baskerville-conan_doyle_arthur	8
+C048	1	book_id	la_isla_del_tesoro-robert_louis_stevenson	7
+C048	1	author	Arthur Conan Doyle	8
+C048	1	author	Robert Louis Stevenson	7
+C048	2	book_id	los_tres_mosqueteros-alejandro_dumas_padre	18
+C048	2	author	Alejandro Dumas	18
+C048	3	book_id	por_el_camino_de_swann-marcel_proust	10
+C048	3	author	Marcel Proust	10
+C048	4	book_id	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	7
+C048	4	author	Pedro Antonio de Alarcón	7
+C048	5	book_id	la_metamorfosis-kafka_franz	7
+C048	5	author	Franz Kafka	7

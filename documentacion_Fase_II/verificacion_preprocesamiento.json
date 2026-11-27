@@ -1,0 +1,8 @@
+{
+  "300_filas_por_configuracion": true,
+  "ids_y_splits_conservados": true,
+  "conteos_tokens_consistentes": true,
+  "50_archivos_heredados_intactos": true,
+  "documents_intacto": true,
+  "N2_coincide_fase_I_en_5_muestras_train": true
+}

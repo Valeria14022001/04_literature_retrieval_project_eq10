@@ -1,0 +1,51 @@
+[
+  {
+    "id": "sintetico_negaciones",
+    "original": "No quiso partir, ni hablar; nunca regresó, jamás escribió y tampoco vivió sin recuerdos.",
+    "N0": "No quiso partir , ni hablar ; nunca regresó , jamás escribió y tampoco vivió sin recuerdos .",
+    "N1": "no quiso ni hablar nunca regresó jamás escribió tampoco vivió sin recuerdos",
+    "N2": "no querer partir hablar nunca regresar jamás escribir tampoco vivir recuerdo"
+  },
+  {
+    "id": "sintetico_literario",
+    "original": "—¡Oh, caballero! Las doncellas soñaban con el crepúsculo y los recuerdos del alma.",
+    "N0": "— ¡ Oh , caballero ! Las doncellas soñaban con el crepúsculo y los recuerdos del alma .",
+    "N1": "oh caballero doncellas soñaban crepúsculo recuerdos alma",
+    "N2": "oh caballero doncella soñar crepúsculo recuerdo alma"
+  },
+  {
+    "id": "sintetico_vacio",
+    "original": "¡...!",
+    "N0": "¡ ... !",
+    "N1": "",
+    "N2": ""
+  },
+  {
+    "id": "sintetico_stopwords",
+    "original": "el la de y",
+    "N0": "el la de y",
+    "N1": "",
+    "N2": ""
+  },
+  {
+    "id": "F0001",
+    "original": "—No hay excursión al faro, James —dijo, mientras estaba junto a la ventana, con torpeza, aunque intentando, por deferencia a la señora Ramsay, suavizar su voz hasta lograr algún remedo de cordialidad.\n\nOdioso hombrecillo, pensó la señora Ramsay, ¿por qué seguir diciéndolo?\n\nIII\n\n—Quizá mañana te despiertes y encuentres el sol brillando y los pájaros cantando —dijo ella con ternura, acariciando el pelo del niño, pues su marido, con su amarga frase de que no haría buen tiempo, le había quebrado los ánimos, podía verlo. Ir al faro era para él una pasión, lo veía, y luego, como si su marido no hub",
+    "N0": "— No hay excursión al faro , James — dijo , mientras estaba junto a la ventana , con torpeza , aunque intentando , por deferencia a la señora Ramsay , suavizar su voz hasta lograr algún remedo de cordialidad . Odioso hombrecillo , pensó la señora Ramsay , ¿ por qué seguir diciéndolo ? III — Quizá mañana te despiertes y encuentres el sol brillando y los pájaros cantando — dijo ella con ternura , acariciando el pelo del niño , pues su marido , con su amarga frase de que no haría buen tiempo , le había quebrado los ánimos , podía verlo . Ir al faro era para él una pasión , lo veía , y luego , como si su marido no hub",
+    "N1": "no excursión faro james ventana torpeza intentando deferencia señora ramsay suavizar voz lograr remedo cordialidad odioso hombrecillo pensó señora ramsay seguir diciéndolo iii mañana despiertes encuentres sol brillando pájaros cantando ternura acariciando pelo niño marido amarga frase no haría tiempo quebrado ánimos podía verlo faro pasión veía marido no hub",
+    "N2": "no haber excursión faro james decir estar junto ventana torpeza intentar deferencia señora ramsay suavizar voz lograr remedo cordialidad odioso hombrecillo pensar señora ramsay seguir diciéndolo iii quizá mañana despiert encuentr sol brillar pájaro cantar decir ternura acariciar pelo niño marido amargo frase no hacer buen tiempo haber quebrar ánimo poder ver él ir faro ser pasión ver luego marido no hub"
+  },
+  {
+    "id": "F0002",
+    "original": "Le habría dado por llorar. ¡Era malo, era malo, era infinitamente malo! Podría haberlo hecho de otra manera, desde luego; el color podría haberse diluido y desvaído; las formas, eterealizadas; así lo habría visto Paunceforte. Pero ella no lo veía así. Ella veía el color ardiendo sobre una estructura de acero; la luz del ala de una mariposa posada sobre los arcos de una catedral. De todo eso solo quedaban unas pocas marcas al azar garabateadas en el lienzo. Y nunca se vería; nunca se colgaría siquiera; y allí estaba el señor Tansley susurrándole al oído: «Las mujeres no saben pintar, las mujere",
+    "N0": "Le habría dado por llorar . ¡ Era malo , era malo , era infinitamente malo ! Podría haberlo hecho de otra manera , desde luego ; el color podría haberse diluido y desvaído ; las formas , eterealizadas ; así lo habría visto Paunceforte . Pero ella no lo veía así . Ella veía el color ardiendo sobre una estructura de acero ; la luz del ala de una mariposa posada sobre los arcos de una catedral . De todo eso solo quedaban unas pocas marcas al azar garabateadas en el lienzo . Y nunca se vería ; nunca se colgaría siquiera ; y allí estaba el señor Tansley susurrándole al oído : « Las mujeres no saben pintar , las mujere",
+    "N1": "habría llorar malo malo infinitamente malo haberlo color haberse diluido desvaído formas eterealizadas habría visto paunceforte no veía veía color ardiendo estructura acero luz ala mariposa posada arcos catedral quedaban marcas azar garabateadas lienzo nunca vería nunca colgaría siquiera señor tansley susurrándole oído mujeres no pintar mujere",
+    "N2": "haber dar llorar ser malo ser malo ser infinitamente malo poder haber él hacer manera desde luego color poder haber él diluir desvaído forma eterealizada así haber ver paunceforte no ver así ver color arder estructura acero luz ala maripós posada arco catedral solo quedar marca azar garabateada lienzo nunca ver nunca colgar siquiera allí estar señor tansley susurrándolar oído mujer no saber pintar mujere"
+  },
+  {
+    "id": "F0003",
+    "original": "No, pensó, reuniendo algunas de las imágenes que había recortado —un frigorífico, una cortadora de césped, un caballero en traje de noche—: los niños nunca olvidan. Por eso era tan importante lo que uno decía y lo que uno hacía, y era un alivio cuando se iban a la cama. Pues ahora no necesitaba pensar en nadie. Podía ser ella misma, sola. Y eso era lo que ahora sentía a menudo necesitar: pensar; bueno, ni siquiera pensar. Estar en silencio; estar sola. Todo el ser y el hacer, expansivo, reluciente, vocal, se evaporaba; y uno se recogía, con una sensación de solemnidad, para ser uno mismo, un n",
+    "N0": "No , pensó , reuniendo algunas de las imágenes que había recortado — un frigorífico , una cortadora de césped , un caballero en traje de noche — : los niños nunca olvidan . Por eso era tan importante lo que uno decía y lo que uno hacía , y era un alivio cuando se iban a la cama . Pues ahora no necesitaba pensar en nadie . Podía ser ella misma , sola . Y eso era lo que ahora sentía a menudo necesitar : pensar ; bueno , ni siquiera pensar . Estar en silencio ; estar sola . Todo el ser y el hacer , expansivo , reluciente , vocal , se evaporaba ; y uno se recogía , con una sensación de solemnidad , para ser uno mismo , un n",
+    "N1": "no pensó reuniendo imágenes recortado frigorífico cortadora césped caballero traje noche niños nunca olvidan importante decía hacía alivio iban cama no necesitaba pensar podía sentía necesitar pensar ni siquiera pensar silencio expansivo reluciente vocal evaporaba recogía sensación solemnidad n",
+    "N2": "no pensar reunir imagen haber recortar frigorífico cortadora césped caballero traje noche niño nunca olvidar ser tanto importante decir hacer ser alivio ir cama ahora no necesitar pensar poder ser mismo solo ser ahora sentir menudo necesitar pensar bueno siquiera pensar estar silencio estar solo ser hacer expansivo reluciente vocal evaporar recogiar sensación solemnidad ser mismo n"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "factor_exports_exact": true,
+  "all_IDs_and_splits_correct": true,
+  "three_representatives_ranked_by_raw_weight": true,
+  "representative_texts_original": true,
+  "LDA_perplexity_recomputed": true,
+  "NMF_IDF_and_reconstruction_independently_checked": true,
+  "no_test_assignments": true,
+  "clustering_artifacts_unchanged": true
+}

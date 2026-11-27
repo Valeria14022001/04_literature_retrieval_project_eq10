@@ -1,0 +1,32 @@
+algorithm	experiment_id	group_id	book_id	title	author	n
+KMeans	C005	0	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas	1
+KMeans	C005	0	el_proceso-kafka_franz	El proceso	Franz Kafka	2
+KMeans	C005	0	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce	3
+KMeans	C005	1	el_caballero_carmelo-abraham_valdelomar	El caballero Carmelo	Abraham Valdelomar	2
+KMeans	C005	1	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas	19
+KMeans	C005	1	el_proceso-kafka_franz	El proceso	Franz Kafka	6
+KMeans	C005	1	sonata_de_estio-ramon_maria_del_valle-inclan	Sonata de estío	Ramón del Valle-Inclán	7
+KMeans	C005	2	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce	5
+Agglomerative	C042	0	el_caballero_carmelo-abraham_valdelomar	El caballero Carmelo	Abraham Valdelomar	2
+Agglomerative	C042	0	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas	8
+Agglomerative	C042	0	el_proceso-kafka_franz	El proceso	Franz Kafka	8
+Agglomerative	C042	0	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce	3
+Agglomerative	C042	0	sonata_de_estio-ramon_maria_del_valle-inclan	Sonata de estío	Ramón del Valle-Inclán	7
+Agglomerative	C042	1	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas	12
+Agglomerative	C042	2	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce	5
+LDA	T013	0	el_caballero_carmelo-abraham_valdelomar	El caballero Carmelo	Abraham Valdelomar	1
+LDA	T013	0	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas	2
+LDA	T013	0	el_proceso-kafka_franz	El proceso	Franz Kafka	2
+LDA	T013	0	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce	6
+LDA	T013	0	sonata_de_estio-ramon_maria_del_valle-inclan	Sonata de estío	Ramón del Valle-Inclán	7
+LDA	T013	1	el_caballero_carmelo-abraham_valdelomar	El caballero Carmelo	Abraham Valdelomar	1
+LDA	T013	1	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas	18
+LDA	T013	1	el_proceso-kafka_franz	El proceso	Franz Kafka	6
+LDA	T013	1	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce	2
+NMF	T002	0	el_caballero_carmelo-abraham_valdelomar	El caballero Carmelo	Abraham Valdelomar	2
+NMF	T002	0	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas	2
+NMF	T002	0	el_proceso-kafka_franz	El proceso	Franz Kafka	8
+NMF	T002	0	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce	3
+NMF	T002	0	sonata_de_estio-ramon_maria_del_valle-inclan	Sonata de estío	Ramón del Valle-Inclán	7
+NMF	T002	1	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce	5
+NMF	T002	3	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas	18

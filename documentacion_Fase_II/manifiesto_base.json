@@ -1,0 +1,332 @@
+{
+  "version": "fase_II_base_1.0",
+  "version_corpus_heredada": "v2 de fase I",
+  "fecha_utc": "2026-11-02T17:32:46.874445+00:00",
+  "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10",
+  "corpus": "datos/originales/literature_raw_corpus.tsv",
+  "sha256_corpus": "e94fe3603fb9ba41d9ded0e89bb57977637c710fc8eaec57a476cfad52b6ab28",
+  "fragmentos": 300,
+  "obras": 33,
+  "autores": 27,
+  "columnas": [
+    "fragment_id",
+    "book_id",
+    "title",
+    "author",
+    "chapter_position",
+    "text",
+    "language",
+    "source",
+    "url",
+    "tipo",
+    "genero",
+    "epoca",
+    "idioma_original",
+    "pais_origen",
+    "position_rel",
+    "n_words",
+    "narrative_role",
+    "zone",
+    "importance",
+    "winning_query",
+    "candidato_id"
+  ],
+  "cambios_al_corpus": [],
+  "benchmark": "referencias/fase_I/benchmark",
+  "archivos": [
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\benchmark\\juicios_evidencia.tsv",
+      "destino": "referencias/fase_I/benchmark/juicios_evidencia.tsv",
+      "bytes": 227055,
+      "sha256": "d003ccf04b591675eac37823d8f1e116e813ecdebcb1036c4606ffe748ec4955"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\benchmark\\qrels.tsv",
+      "destino": "referencias/fase_I/benchmark/qrels.tsv",
+      "bytes": 2502,
+      "sha256": "1b26605f186456ea15564a241429512cc5e5a616a53f4101c8773831c16d4623"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\benchmark\\queries.tsv",
+      "destino": "referencias/fase_I/benchmark/queries.tsv",
+      "bytes": 1173,
+      "sha256": "946e2eba186d1255626a7590c227fdffca14687b6315aa92be7020c73a6cefd9"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\auditoria\\cambios.tsv",
+      "destino": "referencias/fase_I/auditoria/cambios.tsv",
+      "bytes": 84416,
+      "sha256": "4109bc498dee862b110257f68158e1374110fa064bb320323f4adcdeb5bb8d1a"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\auditoria\\evaluaciones_narrativas.csv",
+      "destino": "referencias/fase_I/auditoria/evaluaciones_narrativas.csv",
+      "bytes": 192655,
+      "sha256": "ec64327e79459f254882802c54ee8fa92f9dc70579e48de8fdd1991125c0af97"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\auditoria\\incidencias_pendientes.tsv",
+      "destino": "referencias/fase_I/auditoria/incidencias_pendientes.tsv",
+      "bytes": 8751,
+      "sha256": "4f64aaacf639e38b6914e5b13ba5a5ed263ebb43dca7ddc37c2ab7f582ef1f61"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\auditoria\\LEEME.md",
+      "destino": "referencias/fase_I/auditoria/LEEME.md",
+      "bytes": 991,
+      "sha256": "d4aa444fb5a4f656292e4c5086c6f1e14c38617b0ba3ba476253ad2b88548f6a"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\auditoria\\resumen_tecnico.json",
+      "destino": "referencias/fase_I/auditoria/resumen_tecnico.json",
+      "bytes": 943,
+      "sha256": "ad7fc4d52c9b1187381cb4b34e8a33fa8d6219eee861232d9a6b6afbed2a1b0a"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\README.md",
+      "destino": "referencias/fase_I/README.md",
+      "bytes": 4404,
+      "sha256": "4c31c27afdd082af9623d33390e372fbdaa43771cdd1d0c5fdbca5ec2bb4583f"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\Guia_para_profesor.md",
+      "destino": "referencias/fase_I/Guia_para_profesor.md",
+      "bytes": 4945,
+      "sha256": "73b9cdf482cf8062b708362d3b54b76442ac96f4ca1e69c2e622cbd6c8ef22a1"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\catalogo_libros.csv",
+      "destino": "referencias/fase_I/catalogo_libros.csv",
+      "bytes": 4710,
+      "sha256": "5f8e9027bd39ffe51f44f39a584e55d6951ad0e34d6b59252cb2da375a614de6"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\requirements.txt",
+      "destino": "referencias/fase_I/requirements.txt",
+      "bytes": 663,
+      "sha256": "5b852f4979eea9f245840cd3544c61f4d10a1cb4f4736b98a3deefade858e004"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\literature_raw_corpus.tsv",
+      "destino": "datos/originales/literature_raw_corpus.tsv",
+      "bytes": 1995581,
+      "sha256": "e94fe3603fb9ba41d9ded0e89bb57977637c710fc8eaec57a476cfad52b6ab28"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\normalizacion.json",
+      "destino": "referencias/fase_I/datos/normalizacion.json",
+      "bytes": 401,
+      "sha256": "d21ca90e8888e6ad2a4b37268d8cea837f5fda425f03874c926a6274268bcf4f"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\al_faro-woolf_virginia.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/al_faro-woolf_virginia.txt",
+      "bytes": 408113,
+      "sha256": "4c174d48dc46d3dd98b5f4619064b7369249288cf06f3cf774d24a23f99749fb"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\bola_de_sebo-guy_de_maupassant.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/bola_de_sebo-guy_de_maupassant.txt",
+      "bytes": 83201,
+      "sha256": "af107c7b5b7b27e55c6f6c7e73c28ad907163f1f5d30dbb5767bb6a3cbfbd608"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\candido_o_el_optimismo-voltaire.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/candido_o_el_optimismo-voltaire.txt",
+      "bytes": 182832,
+      "sha256": "c36a769eeeadbf2297f485a312113876ae56a7a8f1684934247307fc01ec7d99"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\crimen_y_castigo-dostoyevski_fiodor.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/crimen_y_castigo-dostoyevski_fiodor.txt",
+      "bytes": 1091527,
+      "sha256": "f7474908e52282de23836cb109cb4b5bcc657f7dd842f63e7216ac60ea317b1a"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\cumbres_borrascosas-bronte_emily.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/cumbres_borrascosas-bronte_emily.txt",
+      "bytes": 695050,
+      "sha256": "6e17316569a335bff720126321e34fea1602427926d5c9397f49ebf794453c07"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\david_copperfield-charles_dickens.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/david_copperfield-charles_dickens.txt",
+      "bytes": 2017105,
+      "sha256": "4bd0f0d1305202417cd0098cf55c14c0d92da71f655dc7f58a590dd7e22b40c8"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\de_la_tierra_a_la_luna-verne_julio.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/de_la_tierra_a_la_luna-verne_julio.txt",
+      "bytes": 348053,
+      "sha256": "06610a6665a5dfb22b9d8e84d526894c19fee11f7354544807e211c02a91cc66"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\dracula-stoker_bram.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/dracula-stoker_bram.txt",
+      "bytes": 976631,
+      "sha256": "70774f16f99b9c4bc10a435aa0ea1e9c593555ffd9ef8089e250c726b29f2296"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\el_caballero_carmelo-abraham_valdelomar.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/el_caballero_carmelo-abraham_valdelomar.txt",
+      "bytes": 21743,
+      "sha256": "919804d08d4b49073e6983229f0884b1f7fa35ddffa7e20d6609427d2db5cc62"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\el_conde_de_montecristo-alejandro_dumas_padre.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/el_conde_de_montecristo-alejandro_dumas_padre.txt",
+      "bytes": 2740139,
+      "sha256": "a9bfc1a5556c1f9cb9cbd056df5a7af93034183fc4ab878c8b764c26313361b9"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\el_extrano_caso_del_dr_jekyll_y_mr_hyde-robert_louis_stevenson.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/el_extrano_caso_del_dr_jekyll_y_mr_hyde-robert_louis_stevenson.txt",
+      "bytes": 148040,
+      "sha256": "5d1abcb4e7cdf160dec8e16016d419520c2152547c9681c7e7dab081656fcabf"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\el_horla-guy_de_maupassant.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/el_horla-guy_de_maupassant.txt",
+      "bytes": 52881,
+      "sha256": "28d848e09d109964ac9bf6085c4d06593af873b68568c8c2d0dc79a476e76021"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\el_lobo_estepario-hesse_herman.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/el_lobo_estepario-hesse_herman.txt",
+      "bytes": 405054,
+      "sha256": "25c445751578656ac19ec45605dfadf9e0c5bb8391db188c548218069567900f"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\el_principito-antoine_de_saint-exupery.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/el_principito-antoine_de_saint-exupery.txt",
+      "bytes": 80438,
+      "sha256": "65d140d41b9bd24920eec5d091dca1ced2f5535b9a92f3d70108c7df1e852299"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\el_proceso-kafka_franz.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/el_proceso-kafka_franz.txt",
+      "bytes": 464581,
+      "sha256": "3324c447681ba7aca546db240640a50deed821d6e1657d1057060cedbeda3600"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\el_sabueso_de_los_baskerville-conan_doyle_arthur.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/el_sabueso_de_los_baskerville-conan_doyle_arthur.txt",
+      "bytes": 384182,
+      "sha256": "79722adaed36b1c4498903ebffb69c51c795d3626f234f5e2f4a276098b71717"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\el_sombrero_de_tres_picos-de_alarcon_pedro_antonio.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/el_sombrero_de_tres_picos-de_alarcon_pedro_antonio.txt",
+      "bytes": 157239,
+      "sha256": "61c8aa059613a174c3c14bbea087e41ea2163467019e1b0094fb279591bd9e78"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\el_tulipan_negro-alejandro_dumas_padre.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/el_tulipan_negro-alejandro_dumas_padre.txt",
+      "bytes": 452044,
+      "sha256": "408d9a8bde2fb4d3edf459f158051b75b9d2f9f0abf5002e33d56ed8065486e1"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\frankenstein-mary_shelley.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/frankenstein-mary_shelley.txt",
+      "bytes": 442575,
+      "sha256": "b11ba1b11546124c4f6891ffdcc673f15a29a6e75f57958a353ab5eaee54b1db"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\las_aventuras_de_un_cadaver-robert_louis_stevenson.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/las_aventuras_de_un_cadaver-robert_louis_stevenson.txt",
+      "bytes": 386649,
+      "sha256": "c75dcd71ab50f3346d12e4826464dd066191ea661cb84435371e23a6e4ff99c8"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\la_corza_blanca-gustavo_adolfo_becquer.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/la_corza_blanca-gustavo_adolfo_becquer.txt",
+      "bytes": 38306,
+      "sha256": "1f89ba9ec4fd0098ab706cf14fa4aa7dc0c6c3175cc5d55355a1aaa172ca57c4"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\la_isla_del_tesoro-robert_louis_stevenson.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/la_isla_del_tesoro-robert_louis_stevenson.txt",
+      "bytes": 515995,
+      "sha256": "6fc7df6ab054066f9a604be09f5b9bd2c661f792e38f2e82b53d06cccd496a91"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\la_metamorfosis-kafka_franz.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/la_metamorfosis-kafka_franz.txt",
+      "bytes": 124562,
+      "sha256": "5bfec94771a26ef01a19e9e52e064ebdd9d8a845b804621b758128d2d42a23d7"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\los_pazos_de_ulloa-pardo_bazan_emilia.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/los_pazos_de_ulloa-pardo_bazan_emilia.txt",
+      "bytes": 511179,
+      "sha256": "34635bf0e616e3fd80d16652e83400f525803dd7d2da571abcfc8cc3ad14ca47"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\los_tres_mosqueteros-alejandro_dumas_padre.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/los_tres_mosqueteros-alejandro_dumas_padre.txt",
+      "bytes": 1376983,
+      "sha256": "096c15c2cbd4d090aec5f596b8b82ce7455068a452eec4ae1f170cb093d0e260"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\madame_bovary-gustave_flaubert.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/madame_bovary-gustave_flaubert.txt",
+      "bytes": 696508,
+      "sha256": "0bad44d995a1ec76cb9ec9029a8737b1891d02e808e8231c7b927c168247ef27"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\misericordia-benito_perez_galdos.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/misericordia-benito_perez_galdos.txt",
+      "bytes": 494167,
+      "sha256": "0867e6d0cc3277492dc03005b1767df81e7ca87e506c4a8c754348f5e812766a"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\mujercitas-alcott_louisa_may.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/mujercitas-alcott_louisa_may.txt",
+      "bytes": 1082754,
+      "sha256": "a5d86df8d650f439784b37a001d82022b5e3e794e16dd7ab413740d1bf2fcb7d"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\pepita_jimenez-juan_valera.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/pepita_jimenez-juan_valera.txt",
+      "bytes": 321087,
+      "sha256": "839ad9d58d39a5351bbe30633b547af556ace4a1d0f788a93095f883dfafaeaf"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\por_el_camino_de_swann-marcel_proust.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/por_el_camino_de_swann-marcel_proust.txt",
+      "bytes": 983651,
+      "sha256": "c3500b15d741c9579d10c781b00a25e56c924b155867d29c4a3e96143f7af693"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\procedencia.json",
+      "destino": "referencias/fase_I/datos/fuentes_epub/procedencia.json",
+      "bytes": 10049,
+      "sha256": "6d851b749f82e4359382d5f1b53968f049f23e11c827442b0bdfb62a132d5ac5"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\retrato_del_artista_adolescente-james_joyce.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/retrato_del_artista_adolescente-james_joyce.txt",
+      "bytes": 508886,
+      "sha256": "608420a7db58ad12e8ab340cc972d600847f6bee4212ed1e771df5352b9b9b01"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\sonata_de_estio-ramon_maria_del_valle-inclan.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/sonata_de_estio-ramon_maria_del_valle-inclan.txt",
+      "bytes": 135459,
+      "sha256": "0890810a6281d3a5d1ea24de7f3912a37f69c4e2609d9be1432e5c75de613414"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\datos\\fuentes_epub\\sonata_de_primavera-ramon_maria_del_valle-inclan.txt",
+      "destino": "referencias/fase_I/datos/fuentes_epub/sonata_de_primavera-ramon_maria_del_valle-inclan.txt",
+      "bytes": 116361,
+      "sha256": "3a00314e1a4f9a1b283552e4aafc2ed77a744b2281dc0a9225e9104e2ecdaeab"
+    },
+    {
+      "origen": "C:\\GitHub\\04_literature_retrieval_project_eq10\\informes\\Informe_PS1.pdf",
+      "destino": "referencias/fase_I/informes/Informe_PS1.pdf",
+      "bytes": 2011128,
+      "sha256": "f5dd370c1c9e4bd0f5f3c7f3d3e330ceeb7b5ce8d5d997e6eb3b6e3945ac2d47"
+    }
+  ]
+}

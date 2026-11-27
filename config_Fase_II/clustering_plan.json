@@ -1,0 +1,920 @@
+{
+  "version": "clustering_v1",
+  "seed": 42,
+  "criterio_busqueda": "Comparaciones de un factor respecto a N2/TF-IDF/unigramas/min_df2/max_df.95/k4; plan fijado antes de métricas. SVD opcional 50/100 como ejemplo docente.",
+  "test": "reservado, no transformado ni asignado",
+  "ensayos": [
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N0",
+      "rep": "binaria",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C001"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N0",
+      "rep": "binaria",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C002"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N0",
+      "rep": "frecuencia",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C003"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N0",
+      "rep": "frecuencia",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C004"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N0",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C005"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N0",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C006"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N1",
+      "rep": "binaria",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C007"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N1",
+      "rep": "binaria",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C008"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N1",
+      "rep": "frecuencia",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C009"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N1",
+      "rep": "frecuencia",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C010"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N1",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C011"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N1",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C012"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N2",
+      "rep": "binaria",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C013"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N2",
+      "rep": "binaria",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C014"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N2",
+      "rep": "frecuencia",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C015"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N2",
+      "rep": "frecuencia",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C016"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C017"
+    },
+    {
+      "stage": "normalizacion_representacion",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C018"
+    },
+    {
+      "stage": "numero_grupos",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 2,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C019"
+    },
+    {
+      "stage": "numero_grupos",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 2,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C020"
+    },
+    {
+      "stage": "numero_grupos",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 6,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C021"
+    },
+    {
+      "stage": "numero_grupos",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 6,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C022"
+    },
+    {
+      "stage": "numero_grupos",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 8,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C023"
+    },
+    {
+      "stage": "numero_grupos",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 8,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C024"
+    },
+    {
+      "stage": "SVD_docente",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 50,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C025"
+    },
+    {
+      "stage": "SVD_docente",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 50,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C026"
+    },
+    {
+      "stage": "SVD_docente",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 100,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C027"
+    },
+    {
+      "stage": "SVD_docente",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 100,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C028"
+    },
+    {
+      "stage": "ngramas",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        2
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C029"
+    },
+    {
+      "stage": "umbral",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "amplio",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C030"
+    },
+    {
+      "stage": "ngramas",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        2
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C031"
+    },
+    {
+      "stage": "umbral",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "amplio",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C032"
+    },
+    {
+      "stage": "ajuste_KMeans",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "random",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C033"
+    },
+    {
+      "stage": "ajuste_KMeans",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C034"
+    },
+    {
+      "stage": "ajuste_KMeans",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 100,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C035"
+    },
+    {
+      "stage": "ajuste_KMeans",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "KMeans",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 600,
+      "linkage": "average",
+      "metric": "cosine",
+      "id": "C036"
+    },
+    {
+      "stage": "ajuste_aglomerativo",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "complete",
+      "metric": "cosine",
+      "id": "C037"
+    },
+    {
+      "stage": "ajuste_aglomerativo",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "average",
+      "metric": "euclidean",
+      "id": "C038"
+    },
+    {
+      "stage": "ajuste_aglomerativo",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "complete",
+      "metric": "euclidean",
+      "id": "C039"
+    },
+    {
+      "stage": "ajuste_aglomerativo",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 50,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "ward",
+      "metric": "euclidean",
+      "id": "C040"
+    },
+    {
+      "stage": "revision_equilibrio_dev",
+      "norm": "N0",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 50,
+      "algo": "Agglomerative",
+      "k": 2,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "ward",
+      "metric": "euclidean",
+      "id": "C041"
+    },
+    {
+      "stage": "revision_equilibrio_dev",
+      "norm": "N0",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 50,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "ward",
+      "metric": "euclidean",
+      "id": "C042"
+    },
+    {
+      "stage": "revision_equilibrio_dev",
+      "norm": "N0",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "complete",
+      "metric": "cosine",
+      "id": "C043"
+    },
+    {
+      "stage": "revision_equilibrio_dev",
+      "norm": "N1",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 50,
+      "algo": "Agglomerative",
+      "k": 2,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "ward",
+      "metric": "euclidean",
+      "id": "C044"
+    },
+    {
+      "stage": "revision_equilibrio_dev",
+      "norm": "N1",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 50,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "ward",
+      "metric": "euclidean",
+      "id": "C045"
+    },
+    {
+      "stage": "revision_equilibrio_dev",
+      "norm": "N1",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 0,
+      "algo": "Agglomerative",
+      "k": 4,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "complete",
+      "metric": "cosine",
+      "id": "C046"
+    },
+    {
+      "stage": "revision_equilibrio_dev",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 50,
+      "algo": "Agglomerative",
+      "k": 2,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "ward",
+      "metric": "euclidean",
+      "id": "C047"
+    },
+    {
+      "stage": "revision_equilibrio_dev",
+      "norm": "N2",
+      "rep": "tfidf",
+      "grams": [
+        1,
+        1
+      ],
+      "threshold": "filtrado",
+      "svd": 50,
+      "algo": "Agglomerative",
+      "k": 6,
+      "init": "k-means++",
+      "n_init": 5,
+      "max_iter": 300,
+      "linkage": "ward",
+      "metric": "euclidean",
+      "id": "C048"
+    }
+  ]
+}

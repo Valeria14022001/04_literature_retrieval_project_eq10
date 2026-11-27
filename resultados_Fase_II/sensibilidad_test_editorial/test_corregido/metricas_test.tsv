@@ -1,0 +1,5 @@
+algorithm	experiment_id	metric	dev	test	n_test	zero_vectors	test_sizes
+KMeans	C005	silhouette_cosine	0.2563041698736964	0.08321905999732823	45	0	[6, 34, 5, 0]
+Agglomerative	C042	silhouette_euclidean	0.41547740971575786	0.19092215042231975	45	0	[28, 12, 5, 0]
+LDA	T013	perplexity	4047.478637111618	3853.9398313915885	45	0	[18, 27]
+NMF	T002	frobenius_reconstruction_error	5.410616211622133	6.17686094339725	45	0	[22, 5, 0, 18]

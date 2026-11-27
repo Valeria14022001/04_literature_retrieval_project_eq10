@@ -1,0 +1,909 @@
+{
+  "version": "representaciones_v1",
+  "ajuste": "solo train, 210 fragmentos",
+  "entrada": "tokens_json derivados exclusivamente de text",
+  "SVD": false,
+  "configuraciones": [
+    {
+      "experiment_id": "N0_1-1_amplio_binaria",
+      "normalizacion": "N0",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-1_amplio_binaria.joblib",
+      "sha256_pipeline": "f0ecdb409ddc66dd2371318ce417c4eebf05eaf34eacf74c30da212140d5e909"
+    },
+    {
+      "experiment_id": "N0_1-1_amplio_frecuencia",
+      "normalizacion": "N0",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-1_amplio_frecuencia.joblib",
+      "sha256_pipeline": "70ddf604fbd6626dfc2f53f30a9665fbff8520b2975ec2fcd77c168e5448df22"
+    },
+    {
+      "experiment_id": "N0_1-1_amplio_tfidf",
+      "normalizacion": "N0",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-1_amplio_tfidf.joblib",
+      "sha256_pipeline": "4cb6d50465fb9a089916fe74381f6f2d41d4b4265bfc1df957548b47ecbce3c3"
+    },
+    {
+      "experiment_id": "N0_1-1_filtrado_binaria",
+      "normalizacion": "N0",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-1_filtrado_binaria.joblib",
+      "sha256_pipeline": "5b0cafb85e87f973072005e14575c668246f36b38487b5d15962bf26d76c837e"
+    },
+    {
+      "experiment_id": "N0_1-1_filtrado_frecuencia",
+      "normalizacion": "N0",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-1_filtrado_frecuencia.joblib",
+      "sha256_pipeline": "8835b22bf9f2138e31219c094d7439e15e3de4fe1d3f77c324fb530d02276cc8"
+    },
+    {
+      "experiment_id": "N0_1-1_filtrado_tfidf",
+      "normalizacion": "N0",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-1_filtrado_tfidf.joblib",
+      "sha256_pipeline": "7e3dec838bbdfe7ee09cf121ba039708f3a9d61b013177c05dab3e5a3d00f058"
+    },
+    {
+      "experiment_id": "N0_1-2_amplio_binaria",
+      "normalizacion": "N0",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-2_amplio_binaria.joblib",
+      "sha256_pipeline": "88aa03608ae8a00b4ff4c409819014f880e75d4d028b4e9af7b0d63e23c7dfad"
+    },
+    {
+      "experiment_id": "N0_1-2_amplio_frecuencia",
+      "normalizacion": "N0",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-2_amplio_frecuencia.joblib",
+      "sha256_pipeline": "fa73c00659aaf3abff4ec1d570b6dbe7b76b27a6ec459f9e7f822733946c0c28"
+    },
+    {
+      "experiment_id": "N0_1-2_amplio_tfidf",
+      "normalizacion": "N0",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-2_amplio_tfidf.joblib",
+      "sha256_pipeline": "5dfef56d95a8987ed871431c6f19de9803d6686a8ae27b869a0890449cb5256d"
+    },
+    {
+      "experiment_id": "N0_1-2_filtrado_binaria",
+      "normalizacion": "N0",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-2_filtrado_binaria.joblib",
+      "sha256_pipeline": "220223d3ca21505ec73f503b37ad7cbcdc2aeab400c9fbdb6833fb52b802e034"
+    },
+    {
+      "experiment_id": "N0_1-2_filtrado_frecuencia",
+      "normalizacion": "N0",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-2_filtrado_frecuencia.joblib",
+      "sha256_pipeline": "1b6973451c8c0d280e74eadc64f9703ffcbf0c4f5e15993b5e37f3cc2ee9549f"
+    },
+    {
+      "experiment_id": "N0_1-2_filtrado_tfidf",
+      "normalizacion": "N0",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N0_1-2_filtrado_tfidf.joblib",
+      "sha256_pipeline": "3a24947f5395d118ef2006906344fc3651fe1a5bbb1bf87a9ff57965d0651eb6"
+    },
+    {
+      "experiment_id": "N1_1-1_amplio_binaria",
+      "normalizacion": "N1",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-1_amplio_binaria.joblib",
+      "sha256_pipeline": "27a027b6c7a049582cc985e248a45a8303365e1d3ec1c8124ddc20ac78ba4bd3"
+    },
+    {
+      "experiment_id": "N1_1-1_amplio_frecuencia",
+      "normalizacion": "N1",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-1_amplio_frecuencia.joblib",
+      "sha256_pipeline": "8d8aaff070cea6f4802d6d68ca840231f2272aa9b406087bd8998bab0587d74e"
+    },
+    {
+      "experiment_id": "N1_1-1_amplio_tfidf",
+      "normalizacion": "N1",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-1_amplio_tfidf.joblib",
+      "sha256_pipeline": "d21d7a333ab5d3a5297c08645883bc0b25ebf1e8051972c3fec3b8a3a6a5f19b"
+    },
+    {
+      "experiment_id": "N1_1-1_filtrado_binaria",
+      "normalizacion": "N1",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-1_filtrado_binaria.joblib",
+      "sha256_pipeline": "849e4ce6464441fdb8bde47d7d8a054aec2c00f78d9344ffdea2a30eb4623856"
+    },
+    {
+      "experiment_id": "N1_1-1_filtrado_frecuencia",
+      "normalizacion": "N1",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-1_filtrado_frecuencia.joblib",
+      "sha256_pipeline": "954d0a24592d99776f55bbbd14e558baab397b2f82c53b1ddcb73ea0474d0501"
+    },
+    {
+      "experiment_id": "N1_1-1_filtrado_tfidf",
+      "normalizacion": "N1",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-1_filtrado_tfidf.joblib",
+      "sha256_pipeline": "1f75950447a1feb902a54e1adbd26bdce6cbdaa979e3868e0c8a0e1f3d2f2617"
+    },
+    {
+      "experiment_id": "N1_1-2_amplio_binaria",
+      "normalizacion": "N1",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-2_amplio_binaria.joblib",
+      "sha256_pipeline": "222916460a9dd7e5cf69236a035453e7310dd15500d69b85f070ce9a15feaaf9"
+    },
+    {
+      "experiment_id": "N1_1-2_amplio_frecuencia",
+      "normalizacion": "N1",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-2_amplio_frecuencia.joblib",
+      "sha256_pipeline": "6b445929a4feced5d32af7b02ab14f546b3984891bccb60d4123f8fb98d4bfc5"
+    },
+    {
+      "experiment_id": "N1_1-2_amplio_tfidf",
+      "normalizacion": "N1",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-2_amplio_tfidf.joblib",
+      "sha256_pipeline": "05e52e465a12a194b52ebb8cfaf4c0d0c6a3b4b119341c446008969713633492"
+    },
+    {
+      "experiment_id": "N1_1-2_filtrado_binaria",
+      "normalizacion": "N1",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-2_filtrado_binaria.joblib",
+      "sha256_pipeline": "bfa9bc01345439e8abee459ca0705aee3895f6bf6c4c3f9ac68fffc47bf7523e"
+    },
+    {
+      "experiment_id": "N1_1-2_filtrado_frecuencia",
+      "normalizacion": "N1",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-2_filtrado_frecuencia.joblib",
+      "sha256_pipeline": "d823ddcc0696d19e850ffb947845dec66161cfecb2fdc301e38cef1634af704a"
+    },
+    {
+      "experiment_id": "N1_1-2_filtrado_tfidf",
+      "normalizacion": "N1",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N1_1-2_filtrado_tfidf.joblib",
+      "sha256_pipeline": "2bcdea47e45c141e0c574339abd3ebd14da43cf1be3297071ce1f94370ca0c04"
+    },
+    {
+      "experiment_id": "N2_1-1_amplio_binaria",
+      "normalizacion": "N2",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-1_amplio_binaria.joblib",
+      "sha256_pipeline": "5b01854486e1490713f7223ebeb5c144352e3d9847d4a54644fdf710d7f71549"
+    },
+    {
+      "experiment_id": "N2_1-1_amplio_frecuencia",
+      "normalizacion": "N2",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-1_amplio_frecuencia.joblib",
+      "sha256_pipeline": "f8c9eeb0e7aa138c7dcaaa68c6137155ec5639d4dc980d7b7943ab6c7ea27107"
+    },
+    {
+      "experiment_id": "N2_1-1_amplio_tfidf",
+      "normalizacion": "N2",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-1_amplio_tfidf.joblib",
+      "sha256_pipeline": "a7b14199887904314f776f98a185768c1d03ba6ab9bc0328ae8eaf77cd741125"
+    },
+    {
+      "experiment_id": "N2_1-1_filtrado_binaria",
+      "normalizacion": "N2",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-1_filtrado_binaria.joblib",
+      "sha256_pipeline": "f4e7cb4edc46df161737ccf0bfa3141eb0d5e40abc18f8329a5474994637c37d"
+    },
+    {
+      "experiment_id": "N2_1-1_filtrado_frecuencia",
+      "normalizacion": "N2",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-1_filtrado_frecuencia.joblib",
+      "sha256_pipeline": "1d8aa77cdea6e823634b358597b34389da9e3601fcf83980513bfb2fe54bca4f"
+    },
+    {
+      "experiment_id": "N2_1-1_filtrado_tfidf",
+      "normalizacion": "N2",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-1_filtrado_tfidf.joblib",
+      "sha256_pipeline": "50a45bf99505cbc070e5a88e9fb06c749b8b31d8b6cd6821427be2a725b3dcaf"
+    },
+    {
+      "experiment_id": "N2_1-2_amplio_binaria",
+      "normalizacion": "N2",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-2_amplio_binaria.joblib",
+      "sha256_pipeline": "63954d0bf8b8af1c60c5ab85d83cfdaa0803e8b1520e96e19570ef31645b13c9"
+    },
+    {
+      "experiment_id": "N2_1-2_amplio_frecuencia",
+      "normalizacion": "N2",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-2_amplio_frecuencia.joblib",
+      "sha256_pipeline": "1f4fa421ea075b45c96207391a7bb6b6d27947afd865998782344d850a8a6edd"
+    },
+    {
+      "experiment_id": "N2_1-2_amplio_tfidf",
+      "normalizacion": "N2",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "max_df": 1.0,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-2_amplio_tfidf.joblib",
+      "sha256_pipeline": "010159667dc318f132abdf8179853ff63de5cd8832e75b8f02f6b467209f2dcf"
+    },
+    {
+      "experiment_id": "N2_1-2_filtrado_binaria",
+      "normalizacion": "N2",
+      "representacion": "binaria",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-2_filtrado_binaria.joblib",
+      "sha256_pipeline": "a36752f7aa4673a129d03d91f200f3d2fcadcd12b249b4bdd7edd39d55129b3e"
+    },
+    {
+      "experiment_id": "N2_1-2_filtrado_frecuencia",
+      "normalizacion": "N2",
+      "representacion": "frecuencia",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "LDA"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-2_filtrado_frecuencia.joblib",
+      "sha256_pipeline": "0d1a8315877a718afd8f4d08419c11684a3c6a7279627d2c96f0f478d68142fb"
+    },
+    {
+      "experiment_id": "N2_1-2_filtrado_tfidf",
+      "normalizacion": "N2",
+      "representacion": "tfidf",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.95,
+      "uso": [
+        "clustering",
+        "NMF"
+      ],
+      "pipeline": "modelos/representaciones/N2_1-2_filtrado_tfidf.joblib",
+      "sha256_pipeline": "0c780b525a33b3e1ab573c01cd200e0e6508e652f22f116485ae40a8561ebf1a"
+    }
+  ],
+  "sha256_documents": "c6de4b5a6d3732a41722397505c2d1da408cb3e698e78904297be1fd68459976",
+  "sha256_script": "3a6beb21fdad5f2f9fcfe2e834926e56a233b9771977ad9b6a55fa75c6b8214a",
+  "sha256_modulo": "f0a839a34b0af63ada2c7ade9b8a8bb88d400ef130e2b55bd2228eab1d1a0e83",
+  "archivos": {
+    "datos/procesados/representaciones/N0_1-1_amplio_binaria/dev.npz": "55761b58f453ed343232387390b860e97bcf4d40868aa497a8436564f55ad27b",
+    "datos/procesados/representaciones/N0_1-1_amplio_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-1_amplio_binaria/features.tsv": "46d49285fa94ed015bb2977a7b5e763f58037113c0fc42b10582f5a48365799d",
+    "datos/procesados/representaciones/N0_1-1_amplio_binaria/test.npz": "b41637c02e5723fb747f12d8340ec798a44f6cddce9917234a879bb8ace360f6",
+    "datos/procesados/representaciones/N0_1-1_amplio_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-1_amplio_binaria/train.npz": "8e8095e24e11ff2ba16a6ef8d1b585a68cfd97742b2c1646e6712525f5b5a1c3",
+    "datos/procesados/representaciones/N0_1-1_amplio_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N0_1-1_amplio_frecuencia/dev.npz": "3856b48eeb9f1814c60b7142e25a15b5b26d55e3649ff80fdb147bedbee992ac",
+    "datos/procesados/representaciones/N0_1-1_amplio_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-1_amplio_frecuencia/features.tsv": "46d49285fa94ed015bb2977a7b5e763f58037113c0fc42b10582f5a48365799d",
+    "datos/procesados/representaciones/N0_1-1_amplio_frecuencia/test.npz": "7b7100157854a8d964e14d089ab77c996708ea0826ea451dddbc7e5ac84f32d8",
+    "datos/procesados/representaciones/N0_1-1_amplio_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-1_amplio_frecuencia/train.npz": "b0269745db0fb1808be87b48a9f1358564b6b95252ca0d923a1e092ac774d64e",
+    "datos/procesados/representaciones/N0_1-1_amplio_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N0_1-1_amplio_tfidf/dev.npz": "e82a88395c4dbd800035bc9179af76ecbcaea06c8f7ad84b47135f89de7a0c80",
+    "datos/procesados/representaciones/N0_1-1_amplio_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-1_amplio_tfidf/features.tsv": "46d49285fa94ed015bb2977a7b5e763f58037113c0fc42b10582f5a48365799d",
+    "datos/procesados/representaciones/N0_1-1_amplio_tfidf/test.npz": "f2acfa2a3b175aa1b832c446b208dded9d63e733ead2af1dbf642900ecd51beb",
+    "datos/procesados/representaciones/N0_1-1_amplio_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-1_amplio_tfidf/train.npz": "389ab8d7f4ead29ebf1bc762f49b1e8f44c93107dd5d2462805f8ac6ecd1cd82",
+    "datos/procesados/representaciones/N0_1-1_amplio_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N0_1-1_filtrado_binaria/dev.npz": "f11e0a3ea377b9775f8b00c435fb52ba44f97be4798a817cd2a814a9748d2580",
+    "datos/procesados/representaciones/N0_1-1_filtrado_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-1_filtrado_binaria/features.tsv": "795d0947a3aed4c5db770eaa6f516c34e21d3cbd94cdb02c29b75930b58598b4",
+    "datos/procesados/representaciones/N0_1-1_filtrado_binaria/test.npz": "fe4076637407eb8c5e3e01f0fc30518a99ffbb7945007fbac3140b4ed462fbf5",
+    "datos/procesados/representaciones/N0_1-1_filtrado_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-1_filtrado_binaria/train.npz": "bf322e09ae5916cd0311661872a9b2bc25f8f9f316d7e43e435161a06cd51b53",
+    "datos/procesados/representaciones/N0_1-1_filtrado_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N0_1-1_filtrado_frecuencia/dev.npz": "60453bb396b54bf9d922d92e824282c5ad6dd78e0bcb92d2ad8dc819002efb0f",
+    "datos/procesados/representaciones/N0_1-1_filtrado_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-1_filtrado_frecuencia/features.tsv": "795d0947a3aed4c5db770eaa6f516c34e21d3cbd94cdb02c29b75930b58598b4",
+    "datos/procesados/representaciones/N0_1-1_filtrado_frecuencia/test.npz": "9587d7c971b120c97f9c33f4b77ef45ccc971c9ef247412ac2d0cd4e9cd767c1",
+    "datos/procesados/representaciones/N0_1-1_filtrado_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-1_filtrado_frecuencia/train.npz": "d6d8b0ee5430c3015f324ac38b5e752b6b17c1ff0923394e43fb22a19b0d1c17",
+    "datos/procesados/representaciones/N0_1-1_filtrado_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N0_1-1_filtrado_tfidf/dev.npz": "1e68afdeaf4d9703c4103d40fbfe724b44ff85a75f30e1b0bd169cf324bb9ad3",
+    "datos/procesados/representaciones/N0_1-1_filtrado_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-1_filtrado_tfidf/features.tsv": "795d0947a3aed4c5db770eaa6f516c34e21d3cbd94cdb02c29b75930b58598b4",
+    "datos/procesados/representaciones/N0_1-1_filtrado_tfidf/test.npz": "ec760b4fd4d4243ce6a8e46a10a1814b65f18f65ac6c5d31b99fc11f93874ba2",
+    "datos/procesados/representaciones/N0_1-1_filtrado_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-1_filtrado_tfidf/train.npz": "9d364096fb47aa33774981044044e93c8db41bcb35ea14624f9977d0ed56b281",
+    "datos/procesados/representaciones/N0_1-1_filtrado_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N0_1-2_amplio_binaria/dev.npz": "f826c91a15d037431cad3104ed76621253a181918fc300482b27859de87b2398",
+    "datos/procesados/representaciones/N0_1-2_amplio_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-2_amplio_binaria/features.tsv": "de1c3af0fbe19d6c107a3a266fac7c040128eb3b8f999dcd45af073ba8fda744",
+    "datos/procesados/representaciones/N0_1-2_amplio_binaria/test.npz": "8444d5939d5a58759dae3a1265773cfb69e0cdad43e8026653bf759fe6bfe03d",
+    "datos/procesados/representaciones/N0_1-2_amplio_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-2_amplio_binaria/train.npz": "2c449972efefe94edce744e1cf246a83b2b3714e2227ebedd06a6d6718c9878e",
+    "datos/procesados/representaciones/N0_1-2_amplio_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N0_1-2_amplio_frecuencia/dev.npz": "c7f990d8c2f2cdb09ef9c16310bba6dd0eb718abbc2c795633daf9b08530b64f",
+    "datos/procesados/representaciones/N0_1-2_amplio_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-2_amplio_frecuencia/features.tsv": "de1c3af0fbe19d6c107a3a266fac7c040128eb3b8f999dcd45af073ba8fda744",
+    "datos/procesados/representaciones/N0_1-2_amplio_frecuencia/test.npz": "efb662a29e579e4ee5509169c8feb90283d3b21f857699ed25491b2a43977e84",
+    "datos/procesados/representaciones/N0_1-2_amplio_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-2_amplio_frecuencia/train.npz": "5d13fab044bd44de37ba3293686a2dd833d511a595d16d8a3b43188ea7f7c965",
+    "datos/procesados/representaciones/N0_1-2_amplio_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N0_1-2_amplio_tfidf/dev.npz": "69b90d4a8fca4797b94345532fda32ce80e23c6cbb11d72f617c2c4c0c08458b",
+    "datos/procesados/representaciones/N0_1-2_amplio_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-2_amplio_tfidf/features.tsv": "de1c3af0fbe19d6c107a3a266fac7c040128eb3b8f999dcd45af073ba8fda744",
+    "datos/procesados/representaciones/N0_1-2_amplio_tfidf/test.npz": "d125512f0033810f403b78af98f00fc0bf638a46bf0716ed9e8c8629aed13942",
+    "datos/procesados/representaciones/N0_1-2_amplio_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-2_amplio_tfidf/train.npz": "038aff3625c92cf91735caa62a1ec7a78da7687f168c8e5112f18f6162711cf5",
+    "datos/procesados/representaciones/N0_1-2_amplio_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N0_1-2_filtrado_binaria/dev.npz": "7f8c5c645f92d3f728aaf9e5355a4759cf95ceea6817a8223248cc171c3cf2c8",
+    "datos/procesados/representaciones/N0_1-2_filtrado_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-2_filtrado_binaria/features.tsv": "bfc82ef895170901f2be0103f3f4e317712e058c9ae4e7f3e67bb7e09562647b",
+    "datos/procesados/representaciones/N0_1-2_filtrado_binaria/test.npz": "6e8a5bdf6de49fde605041d8274ad37737a3b6ea2046f2698c88db0b2bc0aed3",
+    "datos/procesados/representaciones/N0_1-2_filtrado_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-2_filtrado_binaria/train.npz": "0d7183c7a559f80a06820947ec68e7da9a2c48937ae295a182b40f0a05694f30",
+    "datos/procesados/representaciones/N0_1-2_filtrado_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N0_1-2_filtrado_frecuencia/dev.npz": "b58ce82ece5aec55f9d3609f58794f39381af7c1c7bc94c14babd568952a332e",
+    "datos/procesados/representaciones/N0_1-2_filtrado_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-2_filtrado_frecuencia/features.tsv": "bfc82ef895170901f2be0103f3f4e317712e058c9ae4e7f3e67bb7e09562647b",
+    "datos/procesados/representaciones/N0_1-2_filtrado_frecuencia/test.npz": "5a0d7c6411f41ce7ebf221eb0c7c4ab649fcc7774e1e3f0653084c75645210b2",
+    "datos/procesados/representaciones/N0_1-2_filtrado_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-2_filtrado_frecuencia/train.npz": "0e66b2908de865f4628ee8084ee1657fd6f3286e69a333c687fa33edf9160d1f",
+    "datos/procesados/representaciones/N0_1-2_filtrado_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N0_1-2_filtrado_tfidf/dev.npz": "6f1d1042b088abedb9d11e3ed3504e652ed7dce4248649157801129606de6b6f",
+    "datos/procesados/representaciones/N0_1-2_filtrado_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N0_1-2_filtrado_tfidf/features.tsv": "bfc82ef895170901f2be0103f3f4e317712e058c9ae4e7f3e67bb7e09562647b",
+    "datos/procesados/representaciones/N0_1-2_filtrado_tfidf/test.npz": "a04fb99ece52239606a1e5c76a7eb1dbed7e80824b0fb1d84364c0e24065a718",
+    "datos/procesados/representaciones/N0_1-2_filtrado_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N0_1-2_filtrado_tfidf/train.npz": "5af617ccfc51ea3b181937fa93a1e6800c4b82310c444cfb41eff9700423182a",
+    "datos/procesados/representaciones/N0_1-2_filtrado_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-1_amplio_binaria/dev.npz": "d28dfd34be00a281078a809c7bb28d0a94b6a2b7399a7416c68faa4b8ae537e1",
+    "datos/procesados/representaciones/N1_1-1_amplio_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-1_amplio_binaria/features.tsv": "c7d601b1dd77b3adb61c51fbf5e957a9fbc663cad47842e6abbd45a2312ce565",
+    "datos/procesados/representaciones/N1_1-1_amplio_binaria/test.npz": "bb8c02d96c050706c12143ba44548c0d6fbd161ae24e7e1c0104764a23186250",
+    "datos/procesados/representaciones/N1_1-1_amplio_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-1_amplio_binaria/train.npz": "37adb38b6de30da3a1f2fb796bdedf3a2681263e8ac4346de5e206c809240774",
+    "datos/procesados/representaciones/N1_1-1_amplio_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-1_amplio_frecuencia/dev.npz": "4bd9e50b078a34b2006c6203eda2b72c39ef30947f059ac19edf930a5f41bfb4",
+    "datos/procesados/representaciones/N1_1-1_amplio_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-1_amplio_frecuencia/features.tsv": "c7d601b1dd77b3adb61c51fbf5e957a9fbc663cad47842e6abbd45a2312ce565",
+    "datos/procesados/representaciones/N1_1-1_amplio_frecuencia/test.npz": "1eeff238ad287fe6f6876af225a4a3a991c659ade7fc3b432279bfa7f45201a4",
+    "datos/procesados/representaciones/N1_1-1_amplio_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-1_amplio_frecuencia/train.npz": "82bcde3039e82ee4480323ee7ba2569cfd0cede9d10f173f1234ddd7c0101c99",
+    "datos/procesados/representaciones/N1_1-1_amplio_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-1_amplio_tfidf/dev.npz": "a9cd90d7e9c50b1bed42bae5b882bf18eebd18a9e99eb5b011d24d6ed766b888",
+    "datos/procesados/representaciones/N1_1-1_amplio_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-1_amplio_tfidf/features.tsv": "c7d601b1dd77b3adb61c51fbf5e957a9fbc663cad47842e6abbd45a2312ce565",
+    "datos/procesados/representaciones/N1_1-1_amplio_tfidf/test.npz": "995e8e0549296241a39189eb9105e5ff11c26af58a80c9bef5c67136b1279c97",
+    "datos/procesados/representaciones/N1_1-1_amplio_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-1_amplio_tfidf/train.npz": "1c7ff65b516e423030d15f396c1002e4ce63d796afb442fd8301973e9c4ae09b",
+    "datos/procesados/representaciones/N1_1-1_amplio_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-1_filtrado_binaria/dev.npz": "aa78d22fe01cc5016a584a90bcea6721367057df8e12e05e8cf2ef759c20f383",
+    "datos/procesados/representaciones/N1_1-1_filtrado_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-1_filtrado_binaria/features.tsv": "2a8dcfd78680628e4b1c446d9d60a8cbc4bfe4b127424cfc2e1ec80e427f43ef",
+    "datos/procesados/representaciones/N1_1-1_filtrado_binaria/test.npz": "c92c99087aa33129ddeede0447802414e4dfef2d4c92ed237e8eeac04bdbc30d",
+    "datos/procesados/representaciones/N1_1-1_filtrado_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-1_filtrado_binaria/train.npz": "214e778152fed78225c49f9abb749533e58377c9ed803486d657a62335b83f03",
+    "datos/procesados/representaciones/N1_1-1_filtrado_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-1_filtrado_frecuencia/dev.npz": "9af5e2e2ba47f54be8691ea5e7f3c3a6c8679fb03c3868ecb3005fb3d0b96332",
+    "datos/procesados/representaciones/N1_1-1_filtrado_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-1_filtrado_frecuencia/features.tsv": "2a8dcfd78680628e4b1c446d9d60a8cbc4bfe4b127424cfc2e1ec80e427f43ef",
+    "datos/procesados/representaciones/N1_1-1_filtrado_frecuencia/test.npz": "c3926a0cf6b966893633183bd38db60081f02e0b40e720c1927f00a37f58b75b",
+    "datos/procesados/representaciones/N1_1-1_filtrado_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-1_filtrado_frecuencia/train.npz": "150ad9d947a1734cee1ded7cfa994867a09db7695159b74ac3ed27a5fb87775d",
+    "datos/procesados/representaciones/N1_1-1_filtrado_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-1_filtrado_tfidf/dev.npz": "d25a7946ff8c9f8b6ef195c1293c6949fa39ad707773c0ae479d0c59c3564806",
+    "datos/procesados/representaciones/N1_1-1_filtrado_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-1_filtrado_tfidf/features.tsv": "2a8dcfd78680628e4b1c446d9d60a8cbc4bfe4b127424cfc2e1ec80e427f43ef",
+    "datos/procesados/representaciones/N1_1-1_filtrado_tfidf/test.npz": "e91c3637464c5c3489c2ed81a681acf5e219afe47b71b424a90f60658fbd6ec1",
+    "datos/procesados/representaciones/N1_1-1_filtrado_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-1_filtrado_tfidf/train.npz": "f41f60de5d2a2db9acbe43f0def5c3c0388f7644747829c0ca09051c0bf943b4",
+    "datos/procesados/representaciones/N1_1-1_filtrado_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-2_amplio_binaria/dev.npz": "1fa3ad750a43b86b6acc31b5fb01d7e8356f7c71de748eeaedf8bab23cb45751",
+    "datos/procesados/representaciones/N1_1-2_amplio_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-2_amplio_binaria/features.tsv": "ece3a0cbec2c53622917df3df6a26787a813715d6ec1c183847d2d1d2b88a921",
+    "datos/procesados/representaciones/N1_1-2_amplio_binaria/test.npz": "69e65a40353a8f04eda2a0d380f358f220c5099c0675428423a6d344459d9f63",
+    "datos/procesados/representaciones/N1_1-2_amplio_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-2_amplio_binaria/train.npz": "724c7b6dd1457728275fbacea953d6fa3b2caf4d28ff5ee9b6e6237137566b63",
+    "datos/procesados/representaciones/N1_1-2_amplio_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-2_amplio_frecuencia/dev.npz": "d7b07c500e53b92c7003bb5486068d5c147c2ed09ed0600975132c11ec7b412d",
+    "datos/procesados/representaciones/N1_1-2_amplio_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-2_amplio_frecuencia/features.tsv": "ece3a0cbec2c53622917df3df6a26787a813715d6ec1c183847d2d1d2b88a921",
+    "datos/procesados/representaciones/N1_1-2_amplio_frecuencia/test.npz": "f7f5cbaf304af7c46a0603a6ed32bcc06c1d0a6b841628b6f9216243f3272768",
+    "datos/procesados/representaciones/N1_1-2_amplio_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-2_amplio_frecuencia/train.npz": "528233575eb733fd23cd16e562cbc8262b543b0ffaf4ba617f725f65fb2575e2",
+    "datos/procesados/representaciones/N1_1-2_amplio_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-2_amplio_tfidf/dev.npz": "13a230c064a7106d86b4207a5138183792a7e76c2880133abb3570fec1830de9",
+    "datos/procesados/representaciones/N1_1-2_amplio_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-2_amplio_tfidf/features.tsv": "ece3a0cbec2c53622917df3df6a26787a813715d6ec1c183847d2d1d2b88a921",
+    "datos/procesados/representaciones/N1_1-2_amplio_tfidf/test.npz": "d8a410a0ec1699e653be490f867cca7889c5cbd66645791fa1c3e20eb96d17bb",
+    "datos/procesados/representaciones/N1_1-2_amplio_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-2_amplio_tfidf/train.npz": "3baed73a149d746da8b3c6bce214afd64e07545049967e5d2ccd9eac87160479",
+    "datos/procesados/representaciones/N1_1-2_amplio_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-2_filtrado_binaria/dev.npz": "0cd6975e7f7f7b293c42bc744bbfcdf4059fb87c1a1ee86edb9bc69fc30f5c93",
+    "datos/procesados/representaciones/N1_1-2_filtrado_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-2_filtrado_binaria/features.tsv": "34a0fc59e0b5c9d9550f2ac78fe30c162b86ad38b31b364772adcafde7840319",
+    "datos/procesados/representaciones/N1_1-2_filtrado_binaria/test.npz": "802015c23e9c39e29df8279f8e2314d5140e8a5d769921df032fad0f2d3384a0",
+    "datos/procesados/representaciones/N1_1-2_filtrado_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-2_filtrado_binaria/train.npz": "4b56f0b0103c6cd8c025da2815ac3b65ba3a7b84e1ad9e14ef7cb81779e45f41",
+    "datos/procesados/representaciones/N1_1-2_filtrado_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-2_filtrado_frecuencia/dev.npz": "5aed1d9668c676b7fc991fc3404b38762588e094a9134b9747355a72c9b86339",
+    "datos/procesados/representaciones/N1_1-2_filtrado_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-2_filtrado_frecuencia/features.tsv": "34a0fc59e0b5c9d9550f2ac78fe30c162b86ad38b31b364772adcafde7840319",
+    "datos/procesados/representaciones/N1_1-2_filtrado_frecuencia/test.npz": "27bd7b2d1c75d7bc379fa0f6d32d7f694f23cfbd2577afeb0929fa2295bfb8c2",
+    "datos/procesados/representaciones/N1_1-2_filtrado_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-2_filtrado_frecuencia/train.npz": "a3e96890ab1266af665fda51fcc38d7f0eb21d70d42631589c1c324d338c7112",
+    "datos/procesados/representaciones/N1_1-2_filtrado_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N1_1-2_filtrado_tfidf/dev.npz": "babb1b1221fdd19038b5d7f0bab7436d953aa3bdb14baef25420708285e698c0",
+    "datos/procesados/representaciones/N1_1-2_filtrado_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N1_1-2_filtrado_tfidf/features.tsv": "34a0fc59e0b5c9d9550f2ac78fe30c162b86ad38b31b364772adcafde7840319",
+    "datos/procesados/representaciones/N1_1-2_filtrado_tfidf/test.npz": "af8c70c95b903de78f24e7bdbaddaf07a482d6fbce564de1e5a4cfe5bae5e0d2",
+    "datos/procesados/representaciones/N1_1-2_filtrado_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N1_1-2_filtrado_tfidf/train.npz": "59f175e6d4a43cb3f7ead4ca27ab2509696ff72b7d82e47f92e4423740ddf25d",
+    "datos/procesados/representaciones/N1_1-2_filtrado_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-1_amplio_binaria/dev.npz": "1b7da1d08757fc1b43a49bfcbbc8d9ef0b521ff7aaaad4fc798656b5d4634883",
+    "datos/procesados/representaciones/N2_1-1_amplio_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-1_amplio_binaria/features.tsv": "b6ccbc7a62d194637765874b410147ab783df7dbd0bfcf7042e2ec1f41a2cbc2",
+    "datos/procesados/representaciones/N2_1-1_amplio_binaria/test.npz": "6e650f8de782f96e7fc04cb22e7104a7b9159796d26bc6bcd447ba700466c9ba",
+    "datos/procesados/representaciones/N2_1-1_amplio_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-1_amplio_binaria/train.npz": "492faa0d37ea3f41923f5fdb69957b632e745a434d0567e51af2d3c37c061361",
+    "datos/procesados/representaciones/N2_1-1_amplio_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-1_amplio_frecuencia/dev.npz": "db7274eb2d78e589820bb8f8c362c2961b1497dc5a4bdf6ff37dd77dd0f01a7e",
+    "datos/procesados/representaciones/N2_1-1_amplio_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-1_amplio_frecuencia/features.tsv": "b6ccbc7a62d194637765874b410147ab783df7dbd0bfcf7042e2ec1f41a2cbc2",
+    "datos/procesados/representaciones/N2_1-1_amplio_frecuencia/test.npz": "fecef90199915cf29b673f86d8fff91a17f577a1cb219a4be9d47d0bb8f3ae05",
+    "datos/procesados/representaciones/N2_1-1_amplio_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-1_amplio_frecuencia/train.npz": "8ca544076d7661ae5ee821c77373d2e64d9076b333f0e52d7f6490192b5096cb",
+    "datos/procesados/representaciones/N2_1-1_amplio_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-1_amplio_tfidf/dev.npz": "1abf78889f9128353e6bd5d33b61915ff6c792a05b388508af46810dc2b0d4f1",
+    "datos/procesados/representaciones/N2_1-1_amplio_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-1_amplio_tfidf/features.tsv": "b6ccbc7a62d194637765874b410147ab783df7dbd0bfcf7042e2ec1f41a2cbc2",
+    "datos/procesados/representaciones/N2_1-1_amplio_tfidf/test.npz": "f05ac8fde38546211f77e6a7045f0a53b6fb6d4f650f79fd2db9652ca094fd91",
+    "datos/procesados/representaciones/N2_1-1_amplio_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-1_amplio_tfidf/train.npz": "1e990492cbbef667b313340d7abdcc54c33d81b0f8635de92734e42474b145f0",
+    "datos/procesados/representaciones/N2_1-1_amplio_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-1_filtrado_binaria/dev.npz": "2076f683c4b9ad93cdf6f7705318b40463ace73ea26274cf0ea96069e9917e7c",
+    "datos/procesados/representaciones/N2_1-1_filtrado_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-1_filtrado_binaria/features.tsv": "150487e6082cf390313f6e9094433a3ae418d96a728130a48cba8f7e6f60f6be",
+    "datos/procesados/representaciones/N2_1-1_filtrado_binaria/test.npz": "0a7bf7c04741ff1faa50bcb0ebc3ceceea817bea0410150040c3b0eb9704e1d1",
+    "datos/procesados/representaciones/N2_1-1_filtrado_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-1_filtrado_binaria/train.npz": "e9d4c02004339d0e965cf801f6fe26af49dc8c067261fb89fefb1389bfe2842b",
+    "datos/procesados/representaciones/N2_1-1_filtrado_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-1_filtrado_frecuencia/dev.npz": "98f95d73332e352cc74a91e38c2af0c0b4ef745ef6d24932d2ea3ec9e3798e53",
+    "datos/procesados/representaciones/N2_1-1_filtrado_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-1_filtrado_frecuencia/features.tsv": "150487e6082cf390313f6e9094433a3ae418d96a728130a48cba8f7e6f60f6be",
+    "datos/procesados/representaciones/N2_1-1_filtrado_frecuencia/test.npz": "47e001c7075e62a4ddbcbc661b2ab360b4b8a82c071d46c580c6b00c426b4978",
+    "datos/procesados/representaciones/N2_1-1_filtrado_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-1_filtrado_frecuencia/train.npz": "00d57fc16d28ae0ef24f57be842fe5c0fe63c7495746d57ae06b23d374fcdade",
+    "datos/procesados/representaciones/N2_1-1_filtrado_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-1_filtrado_tfidf/dev.npz": "c1da6f28a8fa6b678c2b1dee8424bb87b1259c839bbf9e14a240e7d4340eb189",
+    "datos/procesados/representaciones/N2_1-1_filtrado_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-1_filtrado_tfidf/features.tsv": "150487e6082cf390313f6e9094433a3ae418d96a728130a48cba8f7e6f60f6be",
+    "datos/procesados/representaciones/N2_1-1_filtrado_tfidf/test.npz": "6f86cf41b72ee9810498a344487a396437af4afeab0ae58862d7c9ce6d385f91",
+    "datos/procesados/representaciones/N2_1-1_filtrado_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-1_filtrado_tfidf/train.npz": "ea6719d29bda89a7305bde8c9e9472acdffdc322226d16f657984dda0f955fe3",
+    "datos/procesados/representaciones/N2_1-1_filtrado_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-2_amplio_binaria/dev.npz": "79e106a2d2089e9a6304b7a7df16208c33581eb491cc378e36e11dc0270eb9f2",
+    "datos/procesados/representaciones/N2_1-2_amplio_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-2_amplio_binaria/features.tsv": "a651c3873e07840cf880a2697172ba87daaecd24f9a4070794582d35a4aa201c",
+    "datos/procesados/representaciones/N2_1-2_amplio_binaria/test.npz": "a7a0ca3eb6dd6756697bb6a40e45cd3599dbf68332dfff05aa72a230be76b6b7",
+    "datos/procesados/representaciones/N2_1-2_amplio_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-2_amplio_binaria/train.npz": "f0afa67594871f9ab4b1a90fb876507e5a73379f9705ca1486723b09ac56b235",
+    "datos/procesados/representaciones/N2_1-2_amplio_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-2_amplio_frecuencia/dev.npz": "2406e65ddcac4b1ec1fb8a6256535e8803c3f4cd7e59fbac3dbabc1ddd737c42",
+    "datos/procesados/representaciones/N2_1-2_amplio_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-2_amplio_frecuencia/features.tsv": "a651c3873e07840cf880a2697172ba87daaecd24f9a4070794582d35a4aa201c",
+    "datos/procesados/representaciones/N2_1-2_amplio_frecuencia/test.npz": "970dc2df46711759cd028d93fd5594ae05539cb48457cbff590d7b0f7c363474",
+    "datos/procesados/representaciones/N2_1-2_amplio_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-2_amplio_frecuencia/train.npz": "6a5a4bd0f06cbec3f4812675c000048b4438888d41bc44cace865686cbf67a9c",
+    "datos/procesados/representaciones/N2_1-2_amplio_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-2_amplio_tfidf/dev.npz": "4f3b346b631006694d780ad74da434f8add2c1ae9aa8b09fce4dee4f7ad56edf",
+    "datos/procesados/representaciones/N2_1-2_amplio_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-2_amplio_tfidf/features.tsv": "a651c3873e07840cf880a2697172ba87daaecd24f9a4070794582d35a4aa201c",
+    "datos/procesados/representaciones/N2_1-2_amplio_tfidf/test.npz": "ff32ffebd55a52d8ffa24ee42a901036c6c5f7a063eef30b9d8bb314e4a234dd",
+    "datos/procesados/representaciones/N2_1-2_amplio_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-2_amplio_tfidf/train.npz": "53c0f1f407cbbc1e2ede94a99d9c75905dd50b0482864dbbc48d67f4aa351314",
+    "datos/procesados/representaciones/N2_1-2_amplio_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-2_filtrado_binaria/dev.npz": "481469f40e73a7b41a93c7badc42c5cbca944fd50ac616c8696f5ff5bbd6a56c",
+    "datos/procesados/representaciones/N2_1-2_filtrado_binaria/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-2_filtrado_binaria/features.tsv": "d237798c25bdd9db3f6f531c9126426c900449719d6501c861ebe8a7a8afdfe5",
+    "datos/procesados/representaciones/N2_1-2_filtrado_binaria/test.npz": "0ee4940df769b30727ee65c6ac56cca503a0a80c91af636d7b08add87c7d6d75",
+    "datos/procesados/representaciones/N2_1-2_filtrado_binaria/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-2_filtrado_binaria/train.npz": "74e5ca1320a27e45819ceadd4af016448eb8312dfe1d5feaa7234bb05ca0ab53",
+    "datos/procesados/representaciones/N2_1-2_filtrado_binaria/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-2_filtrado_frecuencia/dev.npz": "2befea9db955d61654d504eb76648500223ca88369c9c7d395d545c6732cd7ec",
+    "datos/procesados/representaciones/N2_1-2_filtrado_frecuencia/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-2_filtrado_frecuencia/features.tsv": "d237798c25bdd9db3f6f531c9126426c900449719d6501c861ebe8a7a8afdfe5",
+    "datos/procesados/representaciones/N2_1-2_filtrado_frecuencia/test.npz": "12ead3681cb8ce28586bacfe185a4b50af86df0ae2fc5f9d5d760d422a4f4b46",
+    "datos/procesados/representaciones/N2_1-2_filtrado_frecuencia/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-2_filtrado_frecuencia/train.npz": "1a3afc221c2c3d8e02814385325b77c7ea364caf7e99c51184ee0d422192825f",
+    "datos/procesados/representaciones/N2_1-2_filtrado_frecuencia/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "datos/procesados/representaciones/N2_1-2_filtrado_tfidf/dev.npz": "0395ab497c06b62ce79be1f871277f9b6dc4c49b1972e34ca0b87c220a0fb7f6",
+    "datos/procesados/representaciones/N2_1-2_filtrado_tfidf/dev_ids.tsv": "88d73a47a168562a4e305c259a23bafcf46ee7bebc62844b6e45c1ab33dcce05",
+    "datos/procesados/representaciones/N2_1-2_filtrado_tfidf/features.tsv": "d237798c25bdd9db3f6f531c9126426c900449719d6501c861ebe8a7a8afdfe5",
+    "datos/procesados/representaciones/N2_1-2_filtrado_tfidf/test.npz": "237924840a6c7bba7917e8917dc979e21fb087af638ab9875dfcf5b81f407cd7",
+    "datos/procesados/representaciones/N2_1-2_filtrado_tfidf/test_ids.tsv": "11686091f28dacf166da77933627897bdff4a527f001bae86b7ec5af5bb048a9",
+    "datos/procesados/representaciones/N2_1-2_filtrado_tfidf/train.npz": "09ba0eb48b852b29ed5119f881c6a86963bdf836c2101bd9ec106118c9007526",
+    "datos/procesados/representaciones/N2_1-2_filtrado_tfidf/train_ids.tsv": "879e6479a9a92ba7014ec3a05a545e6fb8cf942eee672cdf234809a81ba56bbe",
+    "modelos/representaciones/N0_1-1_amplio_binaria.joblib": "f0ecdb409ddc66dd2371318ce417c4eebf05eaf34eacf74c30da212140d5e909",
+    "modelos/representaciones/N0_1-1_amplio_frecuencia.joblib": "70ddf604fbd6626dfc2f53f30a9665fbff8520b2975ec2fcd77c168e5448df22",
+    "modelos/representaciones/N0_1-1_amplio_tfidf.joblib": "4cb6d50465fb9a089916fe74381f6f2d41d4b4265bfc1df957548b47ecbce3c3",
+    "modelos/representaciones/N0_1-1_filtrado_binaria.joblib": "5b0cafb85e87f973072005e14575c668246f36b38487b5d15962bf26d76c837e",
+    "modelos/representaciones/N0_1-1_filtrado_frecuencia.joblib": "8835b22bf9f2138e31219c094d7439e15e3de4fe1d3f77c324fb530d02276cc8",
+    "modelos/representaciones/N0_1-1_filtrado_tfidf.joblib": "7e3dec838bbdfe7ee09cf121ba039708f3a9d61b013177c05dab3e5a3d00f058",
+    "modelos/representaciones/N0_1-2_amplio_binaria.joblib": "88aa03608ae8a00b4ff4c409819014f880e75d4d028b4e9af7b0d63e23c7dfad",
+    "modelos/representaciones/N0_1-2_amplio_frecuencia.joblib": "fa73c00659aaf3abff4ec1d570b6dbe7b76b27a6ec459f9e7f822733946c0c28",
+    "modelos/representaciones/N0_1-2_amplio_tfidf.joblib": "5dfef56d95a8987ed871431c6f19de9803d6686a8ae27b869a0890449cb5256d",
+    "modelos/representaciones/N0_1-2_filtrado_binaria.joblib": "220223d3ca21505ec73f503b37ad7cbcdc2aeab400c9fbdb6833fb52b802e034",
+    "modelos/representaciones/N0_1-2_filtrado_frecuencia.joblib": "1b6973451c8c0d280e74eadc64f9703ffcbf0c4f5e15993b5e37f3cc2ee9549f",
+    "modelos/representaciones/N0_1-2_filtrado_tfidf.joblib": "3a24947f5395d118ef2006906344fc3651fe1a5bbb1bf87a9ff57965d0651eb6",
+    "modelos/representaciones/N1_1-1_amplio_binaria.joblib": "27a027b6c7a049582cc985e248a45a8303365e1d3ec1c8124ddc20ac78ba4bd3",
+    "modelos/representaciones/N1_1-1_amplio_frecuencia.joblib": "8d8aaff070cea6f4802d6d68ca840231f2272aa9b406087bd8998bab0587d74e",
+    "modelos/representaciones/N1_1-1_amplio_tfidf.joblib": "d21d7a333ab5d3a5297c08645883bc0b25ebf1e8051972c3fec3b8a3a6a5f19b",
+    "modelos/representaciones/N1_1-1_filtrado_binaria.joblib": "849e4ce6464441fdb8bde47d7d8a054aec2c00f78d9344ffdea2a30eb4623856",
+    "modelos/representaciones/N1_1-1_filtrado_frecuencia.joblib": "954d0a24592d99776f55bbbd14e558baab397b2f82c53b1ddcb73ea0474d0501",
+    "modelos/representaciones/N1_1-1_filtrado_tfidf.joblib": "1f75950447a1feb902a54e1adbd26bdce6cbdaa979e3868e0c8a0e1f3d2f2617",
+    "modelos/representaciones/N1_1-2_amplio_binaria.joblib": "222916460a9dd7e5cf69236a035453e7310dd15500d69b85f070ce9a15feaaf9",
+    "modelos/representaciones/N1_1-2_amplio_frecuencia.joblib": "6b445929a4feced5d32af7b02ab14f546b3984891bccb60d4123f8fb98d4bfc5",
+    "modelos/representaciones/N1_1-2_amplio_tfidf.joblib": "05e52e465a12a194b52ebb8cfaf4c0d0c6a3b4b119341c446008969713633492",
+    "modelos/representaciones/N1_1-2_filtrado_binaria.joblib": "bfa9bc01345439e8abee459ca0705aee3895f6bf6c4c3f9ac68fffc47bf7523e",
+    "modelos/representaciones/N1_1-2_filtrado_frecuencia.joblib": "d823ddcc0696d19e850ffb947845dec66161cfecb2fdc301e38cef1634af704a",
+    "modelos/representaciones/N1_1-2_filtrado_tfidf.joblib": "2bcdea47e45c141e0c574339abd3ebd14da43cf1be3297071ce1f94370ca0c04",
+    "modelos/representaciones/N2_1-1_amplio_binaria.joblib": "5b01854486e1490713f7223ebeb5c144352e3d9847d4a54644fdf710d7f71549",
+    "modelos/representaciones/N2_1-1_amplio_frecuencia.joblib": "f8c9eeb0e7aa138c7dcaaa68c6137155ec5639d4dc980d7b7943ab6c7ea27107",
+    "modelos/representaciones/N2_1-1_amplio_tfidf.joblib": "a7b14199887904314f776f98a185768c1d03ba6ab9bc0328ae8eaf77cd741125",
+    "modelos/representaciones/N2_1-1_filtrado_binaria.joblib": "f4e7cb4edc46df161737ccf0bfa3141eb0d5e40abc18f8329a5474994637c37d",
+    "modelos/representaciones/N2_1-1_filtrado_frecuencia.joblib": "1d8aa77cdea6e823634b358597b34389da9e3601fcf83980513bfb2fe54bca4f",
+    "modelos/representaciones/N2_1-1_filtrado_tfidf.joblib": "50a45bf99505cbc070e5a88e9fb06c749b8b31d8b6cd6821427be2a725b3dcaf",
+    "modelos/representaciones/N2_1-2_amplio_binaria.joblib": "63954d0bf8b8af1c60c5ab85d83cfdaa0803e8b1520e96e19570ef31645b13c9",
+    "modelos/representaciones/N2_1-2_amplio_frecuencia.joblib": "1f4fa421ea075b45c96207391a7bb6b6d27947afd865998782344d850a8a6edd",
+    "modelos/representaciones/N2_1-2_amplio_tfidf.joblib": "010159667dc318f132abdf8179853ff63de5cd8832e75b8f02f6b467209f2dcf",
+    "modelos/representaciones/N2_1-2_filtrado_binaria.joblib": "a36752f7aa4673a129d03d91f200f3d2fcadcd12b249b4bdd7edd39d55129b3e",
+    "modelos/representaciones/N2_1-2_filtrado_frecuencia.joblib": "0d1a8315877a718afd8f4d08419c11684a3c6a7279627d2c96f0f478d68142fb",
+    "modelos/representaciones/N2_1-2_filtrado_tfidf.joblib": "0c780b525a33b3e1ab573c01cd200e0e6508e652f22f116485ae40a8561ebf1a"
+  },
+  "validaciones": {
+    "vocabularios_contrastados_con_df_train": true,
+    "idf_contrastado_con_formula_train": true,
+    "transform_no_modifica_vocabulario_ni_idf": true,
+    "carga_joblib_verificada": true,
+    "matrices_finitas_no_negativas": true,
+    "tokens_sin_filtrado_implicito": true
+  }
+}
