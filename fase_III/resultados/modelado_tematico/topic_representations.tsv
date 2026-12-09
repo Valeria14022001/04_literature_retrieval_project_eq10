@@ -1,0 +1,28 @@
+model	topic_id	keywords	topic_name
+LDA	0	dar | puerta | sentir | parecer | ojo | mano | pensar | volver | mirar | hombre	Acción perceptiva e interioridad general (Fase II · T013)
+LDA	1	señor | querer | día | deber | hombre | dar | bien | casa | parecer | creer	Interacción social y vida cotidiana general (Fase II · T013)
+NMF	0	me | mi | yo | usted | ella | » | ya | mí | cuando | mis	Narración en primera persona y pronombres (Fase II · T002)
+NMF	1	— | ... | usted | te | dijo | Raskolnikoff | No | Heathcliff | señora | él	Diálogo dramático y puntuación narrativa (Fase II · T002)
+NMF	2	á | Vd. | Silver | ó | — | páramo | me | Holmes | Capitán | sir	Ortografía arcaica y aventura/misterio británico (Fase II · T002)
+NMF	3	D'Artagnan | -dijo | señor | Athos | os | Milady | cardenal | vos | Porthos | Tréville	Universo narrativo de Los tres mosqueteros (Fase II · T002)
+BT01	0	pensó | sentía | niños | señora | mamá | john | mente | libro | señor | mejor	Vida familiar e interioridad doméstica
+BT01	1	planeta | mundo | harry | estrellas | flor | música | muerte | hombres | vida | mozart	Reflexión existencial, fantasía y música
+BT01	2	artagnan | rosa | milady | cardenal | monseñor | señor | bonacieux | rey | hostelero | espada	Aventura caballeresca e intriga cortesana (Dumas)
+BT01	3	tía | trot | dije | querido | contestó | annie | querida | corazón | realmente | podido	Narrativa autobiográfica victoriana (David Copperfield)
+BT01	4	michael | sir | páramo | londres | amigo | piano | tío | doctor | caso | hechos	Misterio detectivesco e intriga británica
+BT01	5	conde | alberto | franz | abate | señor | edmundo | queréis | saint | ministro | fernando	Venganza, aristocracia y drama histórico (Montecristo)
+BT01	6	emma | charles | vinteuil | bola | sebo | volvió | farmacéutico | mujeres | grandes | cena	Costumbrismo burgués francés y sátira social
+BT01	7	corregidor | tío | doña | alguacil | molino | señoría | palo | ponte | picos | candil	Costumbrismo español urbano y popular
+BT01	8	pedro | joven | seguida | ayer | madre | repente | basta | vas | palabras | presencia	Tormento psicológico y conflicto moral (Crimen y castigo)
+BT01	9	maría | niña | rosario | princesa | ojos | sombra | salón | señoras | manos | pálida	Esteticismo modernista, sensualidad y nobleza
+BT01	10	primitivo | don | señorito | gallo | marqués | jinete | pedro | cazador | escopeta | san	Mundo rural gallego, cacería y vida señorial
+BT01	11	catherine | respondí | joseph | ellen | edgar | granja | amo | cumbres | papá | postigo	Pasión gótica y conflicto familiar rural (Cumbres Borrascosas)
+BT01	12	lucy | mina | seward | profesor | diario | harker | doctor | debemos | debe | pueda	Terror gótico epistolar y diarios (Drácula)
+BT01	13	luis | vicario | alma | dios | amor | padre | pecado | pecados | hijo | santa	Conflicto religioso, culpa y amor místico
+BT01	14	abuelo | amiga | persona | amigos | día | cosa | gustaba | nombre | social | abuelos	Memoria, sociedad y celos (Por el camino de Swann)
+BT02	0	dios | niña | señor | conde | ojos | señora | maría | padre | don | alma	Drama moral, religión y sociedad hispánica e histórica
+BT02	1	emma | mundo | vida | charles | noche | música | día | flor | hombres | embargo	Interioridad existencial, arte y desencanto burgués
+BT02	2	catherine | sir | señor | doctor | hombre | amigo | john | capitán | londres | hermano	Aventura, misterio gótico y narrativa británica
+BT02	3	pensó | sentía | señora | niños | john | señor | mamá | mente | casa | mejor	Vida familiar e interioridad doméstica
+BT02	4	artagnan | rosa | milady | cardenal | señor | monseñor | rey | bonacieux | espada | hostelero	Aventura caballeresca e intriga cortesana (Dumas)
+BT02	5	tía | trot | querido | dije | corazón | contestó | querida | noche | momento | podido	Narrativa autobiográfica victoriana (David Copperfield)

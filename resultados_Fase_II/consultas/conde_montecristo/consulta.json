@@ -1,0 +1,832 @@
+{
+  "query_id": "Q01",
+  "consulta": "conde montecristo",
+  "consulta_normalizada": "condir montecristo",
+  "contenido": "titulo",
+  "ngrama": 1,
+  "representacion": "tfidf",
+  "documentos_similitud_positiva": 20,
+  "caracteristicas_fuera_vocabulario": [
+    "condir"
+  ],
+  "avisos": [
+    "Algunas características de la consulta no están en el vocabulario."
+  ],
+  "resultados": [
+    {
+      "query_id": "Q01",
+      "document_id": "F0090",
+      "rank": 1,
+      "score": 0.7071067811865476,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "Capítulo tercero: (parte 4/4) | v2: bloques EPUB 950-1055",
+      "text": "Caderousse llevó el vaso a sus labios con mano temblorosa, y lo apuró de un sorbo. Fernando tomó el suyo y lo arrojó con furia al suelo.\n\n-¡Vaya! -exclamó Caderousse-. ¿Qué es lo que\n\nveo allá abajo en dirección a los Catalanes? Mira, Fernando, tú tienes mejores ojos que yo: me\n\nparece que empiezo a ver demasiado, y bien\n\nsabes que el vino engaña mucho... Diríase que\n\nse trata de dos amantes que van agarrados de la\n\nmano. . ¡Dios me perdone! ¡No presumen que\n\nles estamos viendo, y mira cómo se abrazan!\n\nDanglars no dejaba de observar a Fernando,\n\ncuyo rostro se contraía horriblemente.\n\n-¡Calle! ¿Los conocéis, señor Fernando? -dijo.\n\n-Sí -respondió éste con voz sorda-. ¡Son Edmundo y Mercedes!\n\n-¡Digo! -exclamó Caderousse-. ¡Y yo no los\n\nconocía! ¡Dantés! ¡Muchacha! Venid aquí, y\n\ndecidnos cuándo es la boda, porque el testarudo de Fernando no nos lo quiere decir.\n\n-¿Quieres callarte? --dijo Danglars, fingiendo\n\ndetener a Caderousse, que tenaz como todos los\n\nque han bebido mucho se disponía a interrumpirles-. Haz por tenerte en pie, y deja tranquilos\n\na los enamorados. Mira, mira a Fernando, y\n\ntoma ejemplo de él.\n\nAcaso éste, incitado por Danglars, como el toro por los toreros, iba al fin a arrojarse sobre su\n\nrival, pues ya de pie tomaba una actitud siniestra, cuando Mercedes, risueña y gozosa, levantó su linda cabeza y clavó en Fernando su\n\nbrillante mirada. Entonces el catalán se acordó\n\nde que le había prometido morir si Edmundo\n\nmoría, y volvió a caer desesperado sobre su\n\nasiento.\n\nDanglars miró sucesivamente a los dos hombres, el uno embrutecido por la embriaguez y el\n\notro dominado por los celos.\n\n-¡Oh! Ningún partido sacaré de estos dos\n\nhombres -murmuró-, y casi tengo miedo de\n\nestar en su compañía. Este bellaco se embriaga\n\nde vino, cuando sólo debía embriagarse de\n\nodio; el otro es un imbécil que le acaban de quitar la novia en sus mismas narices, y se contenta solamente con llorar y quejarse como un chiquillo. Sin embargo, tiene la mirada torva como\n\nlos españoles, los sicilianos y los calabreses que\n\nsaben vengarse muy bien; tiene unos puños\n\ncapaces de estrujar la cabeza de un buey tan\n\npronto como la cuchilla del carnicero... Decididamente el destino le favorece; se casará con\n\nMercedes, será capitán y se burlará de nosotros\n\ncomo no... (una sonrisa siniestra apareció en los\n\nlabios de Danglars), como no tercie yo en el\n\nasunto.\n\n-¡Hola! -seguía llamando Caderousse a medio\n\nlevantar de su asiento-. ¡Hola!, Edmundo, ¿no\n\nves a los amigos, o lo has vuelto ya tan orgulloso que no quieres siquiera dirigirles la palabra?\n\n-No, mi querido Caderousse -respondió\n\nDantés-; no soy orgulloso, sino feliz, y la felicidad ciega algunas veces más que el orgullo.\n\n-Enhorabuena, ya eso es decir algo -replicó\n\nCaderousse-. ¡Buenos días, señora Dantés!\n\nMercedes saludó gravemente.\n\n-Todavía no es ése mi apellido -dijo-, y en mi\n\npaís es de mal agüero algunas veces el llamar a\n\nlas muchachas con el nombre de su prometido\n\nantes que se casen. Llamadme Mercedes.\n\n-Es menester perdonar a este buen vecino\n\n-añadió Dantés-. Falta tan poco tiempo...\n\n-¿Conque, es decir, que la boda se efectuará\n\npronto, señor Dantés? -dijo Danglars saludando\n\na los dos jóvenes.\n\n-Lo más pronto que se pueda, señor Danglars:\n\nnos toman hoy los dichos en casa de mi padre,\n\ny mañana o pasado mañana a más tardar será\n\nla comida de boda, aquí, en La Reserva; los amigos asistirán a ella; lo que quiere decir que estáis invitados desde ahora, señor Danglars, y tú\n\ntambién, Caderousse.\n\n-¿Y Fernando? -dijo Caderousse sonriendo\n\ncon malicia-; ¿Fernando lo está también?\n\n-El hermano de mi mujer lo es también mío\n\n-respondió Edmundo-, y con muchísima pena\n\nle veríamos lejos de nosotros en semejante\n\nmomento.\n\nFernando abrió la boca para contestar; pero la\n\nvoz se apagó en sus labios y no pudo articular\n\nuna sola palabra.\n\n-¡Hoy los dichos, mañana o pasado la boda!...\n\n¡Diablo!, mucha prisa os dais, capitán.\n\n-Danglars -repuso Edmundo sonriendo-, dígo\n\nlo que Mercedes decía hace poco a Caderousse:\n\nno me deis ese título que aún no poseo, que\n\npodría ser de mal agüero para mí.\n\n-Dispensadme -respondió Danglars-. Decía,\n\npues, que os dais demasiada prisa. ¡Qué diablo!, tiempo sobra: El Faraón no se volverá a dar\n\na la mar hasta dentro de tres meses.\n\n-Siempre tiene uno prisa por ser feliz, señor\n\nDanglars; porque quien ha sufrido mucho,\n\napenas puede creer en la dicha. Pero no es sólo\n\nel egoísmo el que me hace obrar de esta manera; tengo que ir a París.\n\n-¡Ah! ¿A París? ¿Y es la primera vez que vais\n\nallí, Dantés?\n\n-Sí.\n\n-Algún negocio, ¿no es así?\n\n-No mío; es una comisión de nuestro pobre\n\ncapitán Leclerc. Ya comprenderéis que esto es\n\nsagrado. Sin embargo, tranquilizaos, no gastaré\n\nmás tiempo que el de ida y vuelta.\n\n-Sí, sí, ya entiendo -dijo Danglars. Y después\n\nañadió en voz sumamente baja-: A París... Sin\n\nduda, para llevar alguna carta que el capitán le\n\nha entregado. ¡Ah!, ¡diantre! Esa carta me acaba\n\nde sugerir una idea... una excelente idea. ¡Ah!\n\n¡Dantés!, amigo mío, aún no tienes el número 1\n\nen el registro de El Faraón. -Y volviéndose en\n\nseguida hacia Edmundo, que se alejaba:- ¡Buen\n\nviaje! -le gritó.\n\n-Gracias -respondió Edmundo volviendo la\n\ncabeza, y acompañando este movimiento con\n\ncierto ademán amistoso. Y los dos enamorados\n\nprosiguieron su camino, tranquilos y alborozados como dos ángeles que se elevan al cielo.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 0,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.18184185095900257,
+                "row_normalized_weight": 0.18184185095900257
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.8181581490409974,
+                "row_normalized_weight": 0.8181581490409974
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.09982144233719753,
+                "row_normalized_weight": 0.3661648792860211
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.0187554526341249,
+                "row_normalized_weight": 0.06879872589428501
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.005190747958330637,
+                "row_normalized_weight": 0.01904069461494879
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.1488457287619131,
+                "row_normalized_weight": 0.5459957002047451
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0091",
+      "rank": 2,
+      "score": 0.7071067811865476,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "Capítulo diez: (parte 4/5) | v2: bloques EPUB 3668-3795",
+      "text": "-¡No lo sabéis! ¿No os habéis informado de\n\nesta circunstancia? En verdad que no es importante -añadió el rey con una sonrisa irónica.\n\n-No pude informarme, señor. El despacho\n\nanunciaba solamente el desembarco y el camino que trae el usurpador.\n\n-¿Por qué medio habéis recibido ese despacho?\n\nEl ministro bajó la cabeza, y el bochorno se\n\npintaba en su semblante.\n\n-Por el telégrafo, señor -dijo Dandré.\n\nLuis XVIII dio un paso hacia atrás cruzándose\n\nde brazos, como Napoleón hubiera hecho, y\n\ndijo pálido de cólera:\n\n-¡Conque una coalición de siete ejércitos ha\n\nderrocado a ese hombre, conque un milagro de\n\nDios me ha restituido el trono de mis padres\n\ntras veintitrés años de exilio, conque he estudiado, sondeado y analizado en ese destierro\n\nlos hombres y las cosas de esta Francia, mi tierra de promisión, para que, al llegar al goce de\n\nmis anhelos, el mismo poder de que dispongo\n\nse escape de mis manos para aniquilarme!\n\n-Señor, es la fatalidad... -murmuró el ministro, aplastado por aquellas abrumadoras palabras.\n\n-¿De modo que es verdad lo que murmuraban nuestros enemigos? ¿Nada hemos aprendido? ¿Nada hemos olvidado? Si me vendiesen\n\ncomo a él le vendieron, me consolaría; pero\n\nestar rodeado de personas encumbradas por\n\nmí, que deben velar por mí, con más cuidado\n\nque por ellas mismas, porque mi fortuna es su\n\nfortuna, porque no eran nada antes que yo subiese al trono, porque nada serán si yo caigo, y\n\ncaer, y por torpeza, y por incapacidad. ¡Ah!\n\n¡Cuánta razón tenéis, señor mío, la fatalidad... !\n\nEl ministro se inclinaba bajo el peso de tan terrible anatema; Blacas se limpiaba la frente cubierta de sudor, y Villefort, viendo crecer su\n\nimportancia, estaba satisfecho en su fuero interno.\n\n-¡Caer...! -prosiguió Luis XVIII, que de una sola mirada sondeó el abismo que amenazaba\n\ntragar su trono-. ¡Caer! ¡Y saber por el telégrafo\n\nla noticia! ¡Oh!, mejor quisiera subir al cadalso\n\nde mi hermano Luis XVI, que bajar así las escaleras de las Tullerías, expuesto de ese modo al\n\nridículo... ¿Sabéis, caballero, lo que el ridículo\n\npuede en Francia? No lo sabéis, aunque debíais\n\nde saberlo.\n\n-Señor, ¡señor! -murmuró el ministro-, ¡por\n\npiedad!\n\n-Acercaos, señor de Villefort -continuó el rey\n\nencarándose con el joven, que de pie y un tanto\n\nretirado observaba el desarrollo de esta conversación, en que se trataba el destino de un reino-,\n\nacercaos y decid a este caballero que pudo saber antes lo que no supo.\n\n-Señor, era materialmente imposible adivinar\n\nproyectos que el usurpador ocultaba a todo el\n\nmundo.\n\n-¡Materialmente imposible! ¡Gran palabra!\n\nDesgraciadamente hay palabras tan grandes\n\ncomo grandes hombres: ya conozco a ellas y a\n\nellos. ¡Imposible a un ministro que cuenta con\n\nuna administración, con oficinas, con agentes,\n\ncon gendarmes, con espías, con un millón y\n\nquinientos mil francos de fondos secretos, imposible saber lo que pasa a sesenta leguas de las\n\ncostas de Francia! Pues oíd: este caballero no\n\ncontaba con ninguno de tales recursos; este\n\ncaballero, simple magistrado, sabía más que\n\nvos con toda vuestra policía, y hubiese salvado\n\nmi corona a tener como vos el derecho de dirigir un telégrafo.\n\nEl ministro miró con una expresión de despecho a Villefort, que inclinó la cabeza con la modestia del triunfo.\n\nNo lo digo por vos, Blacas -continuó Luis\n\nXVIII-, pues si bien nada habéis descubierto,\n\ntuvisteis al menos la cordura de sospechar, y\n\nsospechar con perseverancia. Otro hombre,\n\nacaso hubiera tenido por intrascendente la revelación del señor Villefort, o por hija de una\n\ninnoble ambición.\n\nEstas palabras aludían a las que el ministro\n\nde policía pronunció tan sobre seguro una hora\n\nantes.\n\nVillefort comprendió perfectamente al rey.\n\nOtro en su lugar acaso se desvaneciera con el\n\nhumo de la alabanza; pero temió, crearse un\n\nenemigo mortal en el ministro de policía, aunque lo tuviese por hombre perdido sin remedio.\n\nEn efecto, aquel ministro que en la plenitud de\n\nsu poder no supo adivinar el secreto de Napoleón, podía en sus últimos instantes de vida\n\npolítica descubrir el de Villefort, solamente con\n\ninterrogar a Dantés. Por esto, en vez de cebarse\n\nen el caído le alargó la mano.\n\n-Señor -dijo--, la rapidez de este suceso debe\n\nprobar a Vuestra Majestad que sólo Dios podía\n\nimpedirlo. Lo que Vuestra Majestad achaca en\n\nmí a una perspicacia notable, es hijo del acaso\n\npura y simplemente. Lo he aprovechado como\n\nun servidor fiel, y nada más. No me concedáis\n\nmérito mayor que el que tengo, para no veros\n\nobligado a recobrar la primera opinión que\n\nformasteis de mí.\n\nEl ministro de policía, agradecido, dirigió al\n\njoven una elocuente mirada, con lo que conoció\n\nVillefort que había logrado su deseo, es decir,\n\nque sin perder la gratitud del rey, acababa de\n\nganar un amigo con quien podía contar siempre.\n\n-Está bien -dijo Luis XVIII.\n\nY añadió luego, volviéndose al ministro de\n\npolicía y al señor de Blacas:\n\n-Podéis retiraros, señores. Lo que hay que\n\nhacer ahora atañe al ministro de la Guerra.\n\n-Afortunadamente -dijo el señor de Blacas-,\n\npodemos contar con la marina, Vuestra Majestad sabe cuán adicta es a su gobierno, según\n\ntodos los informes.\n\n-No me habléis, conde, de informes, que ya sé\n\nla confianza que puedo poner en ellos. Y a\n\npropósito de informes, señor barón, ¿habéis\n\nsabido algo nuevo sobre el asunto de la calle de\n\nSantiago?\n\n-¡El asunto de la calle de Santiago! -exclamó el\n\nsustituto sin poder reprimir una exclamación.\n\nPero en seguida repuso:\n\n-Perdón, señor, si mi adhesión a Vuestra Majestad hace que me olvide, no del respeto que le\n\ndebo, que ése está grabado profundamente, en\n\nmi corazón, sino de la etiqueta de palacio.\n\n-Decid y haced lo que queráis, caballero\n\n-respondió el rey Luis XVIII-; en esta ocasión\n\nhabéis adquirido el derecho de interrogar.\n\n-Señor -respondió el ministro de policía-, venía justamente ahora a comunicar a Vuestra Majestad las últimas noticias que he adquirido\n\nsobre el asunto que nos ocupa. La muerte del\n\ngeneral Quesnel nos va a dar el hilo de un gran\n\ncomplot.\n\nEl nombre del general Quesnel hizo estremecer a Villefort.\n\n-En efecto, señor -prosiguió el ministro de policía-, todo induce a creer que esta muerte no ha\n\nsido suicidio, como al principio creía todo el\n\nmundo, sino asesinato. Cuando desapareció,\n\nsalía, al parecer, el general Quesnel de un club\n\nbonapartista. Un hombre desconocido le fue a\n\nbuscar aquella misma mañana, citándole en la\n\ncalle de Santiago: desgraciadamente el ayuda\n\nde cámara del general, que le estaba peinando\n\nal entrar el desconocido en el gabinete, aunque\n\nrecuerda bien que la calle era la de Santiago, no\n\nse acuerda del número de la casa.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.07659362170084562,
+                "row_normalized_weight": 0.07659362170084562
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.9234063782991544,
+                "row_normalized_weight": 0.9234063782991544
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.06296218323290663,
+                "row_normalized_weight": 0.27111344949847066
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.00881415921435713,
+                "row_normalized_weight": 0.0379535299815361
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.006382546089249054,
+                "row_normalized_weight": 0.027483069963414316
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.15407666949050347,
+                "row_normalized_weight": 0.663449950556579
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0092",
+      "rank": 3,
+      "score": 0.7071067811865476,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "Capítulo dieciséis: (parte 2/3) | v2: bloques EPUB 5746-5877",
+      "text": "Dantés seguía con la vista a aquel hombre\n\nque olvidaba un momento su propio destino\n\npara ocuparse de tal del mundo.\n\n-Sí, sí -prosiguió-, lo mismo que en Inglaterra.\n\nDespués de Carlos I, Cromwell; después de\n\nCromwell, Carlos II, y quizá después de Jacobo\n\nII, algún pariente, algún príncipe de Orange,\n\nalgún Statuder que se corone rey, y con él nuevas concesiones al pueblo, y ¡constitución y\n\nlibertad! Vos lo veréis, joven -dijo volviéndose\n\nhacia Dantés, y mirándole con ojos brillantes y\n\nprofundos, como debían de tenerlos los profetas. Vos lo veréis, puesto que todavía tenéis\n\nedad para verlo.\n\n-¡Ay!, si salgo de aquí.\n\n-Justamente -respondió el abate Faria-. Estamos presos aunque hay momentos en que lo\n\nolvido y que me creo libre, atravesando mi vista por entre los muros que me encierran.\n\n-Pero ¿por qué estáis preso?\n\n-Por haber soñado en 1807 lo que Napoleón\n\nquiso realizar en 1811; porque como él, quise\n\nformar con todos esos principados que hacen\n\nde Italia un nido de reyezuelos tiránicos y débiles, un imperio compacto y fortísimo; porque\n\ncreí hallar mi César Borgia en un bobo coronado que aparentó comprenderme para engañarme mejor. Mi proyecto era el de Alejandro\n\nVI y el de Clemente VII; siempre fracasará,\n\npuesto que ellos lo emprendieron inútilmente,\n\ny Napoleón no pudo acabar de realizarlo. No\n\nhay duda: ¡Italia está maldita!\n\nEl anciano inclinó la cabeza... Dantés no comprendía cómo un hombre puede arriesgar su\n\nexistencia por semejantes intereses; bien que a\n\ndecir verdad, si conocía a Napoleón por haberle\n\nvisto y haberle hablado, en cambio, ignoraba\n\ncompletamente quiénes fuesen Clemente VII y\n\nAlejandro VI. Con lo cual fue contagiándose de\n\nla creencia de su carcelero, creencia general en\n\nel castillo de If, y dijo al anciano:\n\n-¿No sois vos el eclesiástico a quien se cree...\n\nenfermo?\n\n-A quien se cree loco, queréis decir, ¿no es\n\nverdad?\n\n-No me atrevía -dijo sonriendo Dantés.\n\n-Sí, sí -prosiguió el abate con amarga sonrisayo soy el que pasa por loco, soy el que divierte\n\nhace tanto tiempo a los huéspedes de este castillo, y el que divertiría a los niños, si los hubiera\n\nen esta mansión del duelo sin esperanza.\n\nQuedóse Dantés un momento inmóvil y mudo.\n\n-¿Conque renunciáis a huir? -dijo al cabo.\n\n-Lo reconozco imposible. Es volverse contra\n\nDios intentar lo que Dios no quiere.\n\n-¿Por qué os desanimáis? También es pedir\n\nmucho a la Providencia querer a la primera\n\ntentativa, de manera que ¿no podéis volver a la\n\nexcavación por otro lado?\n\n-Pero ¿así habláis de volver? ¿No sabéis lo\n\nque ya he hecho? ¿Ignoráis que he necesitado\n\ncuatro años pare construir las herramientas que\n\nposeo? ¿No sabéis que hace diez años que pico\n\ny cavo una tierra tan dura como el granito?\n\n¿Sabéis que he necesitado desencajar piedras\n\nque en otro tiempo hubiera yo creído imposible\n\nmover; que he pasado días enteros en esa empresa titánica, creyéndome dichoso por la noche con haber minado una pulgada en cuadro\n\nde ese vetusto cimiento, que hoy está ya tan\n\nduro como la misma piedra? ¿Ignoráis acaso\n\nque pare ocultar los escombros que sacaba, he\n\nnecesitado horadar la bóveda de una escalera, y\n\nque en ella los he ido depositando hasta el punto de que hoy no puede ya contener un puñado\n\nde polvo más? ¿No sabéis, por último, que ya\n\ncreía tocar al fin de mi trabajo, que no me quedaban más fuerzas que las precisas pare esto,\n\ncuando Dios no solamente lo aleja sino que lo\n\nalarga indefinidamente? Así, os repito lo que os\n\ndije: nada haré desde ahora pare alcanzar mi\n\nlibertad, puesto que Dios quiere que por siempre la haya perdido.\n\nEdmundo bajó la cabeza pare no reveler a\n\naquel hombre que la alegría de tener un compañero le impedía compartir como debiera el\n\ndolor que experimentaba el preso, de no haber\n\npodido salvarse. El abate se dejó caer sobre la\n\ncama de Edmundo, que permaneció de pie.\n\nJamás había pensado en la fuga el joven. Tienen\n\nalgunas cosas tal aire de imposibles, que no se\n\nnos ocurre la idea de intentarlas, y hasta las\n\nevitamos instintivamente. Efectuar una mina de\n\ncincuenta pies, empleando tres años pare salir\n\npor todo triunfo a un precipicio que cae al mar;\n\narrojarse desde cincuenta, sesenta, setenta o\n\nacaso cien pies de altura, pare hacerse pedazos\n\nen una roca, si antes la bala del centinela no ha\n\nhecho su oficio; verse obligado, si se escape de\n\ntantos peligros, nada menos que a nadar una\n\nlegua, era lo bastante pare que cualquiera se\n\nresignara, y ya hemos visto que a Dantés le\n\nfaltó poco pare llevar esta resignación hasta el\n\nsuicidio.\n\nPero ahora que el joven había visto a un anciano agarrarse a su vide con tanta energía,\n\ndándole ejemplo de resoluciones desesperadas,\n\nse puso a reflexionar y hacer cuentas con su\n\nvalor. Otro hombre había intentado lo que él no\n\nse imaginó siquiera; otro, menos joven, menos\n\nfuerte, menos atrevido que él, a fuerza de astucia y de paciencia, se había procurado cuantas\n\nherramientas necesitaba pare esta operación\n\nincreíble, que sólo pudo fracasar por una línea\n\nmal trazada; todo esto lo había hecho otro\n\nhombre, conque nada era imposible a Dantés;\n\nFaria había minado cincuenta pies; él minaría\n\nciento; Faria, con cincuenta años de edad, había\n\nconsagrado tres a su obra; él, que sólo tenía la\n\nmitad de los años de Faria, consagraría seis;\n\nFaria, hombre de iglesia, abate y sabio, no había\n\ntemido aventurarse a ir nadando desde el castillo de If a la isla de Daume, de Ratonneau, o de\n\nLamaire; ¿cómo él, Edmundo el marino, el\n\nhábil nadador que tantas veces había bajado al\n\nfondo del mar a coger una rama de coral, vacilaría para pasar una legua a nado? ¿Una hora\n\nsolamente, cuando él había estado horas enteras en el mar sin hacer pie ni descanso alguno?\n\nNo, no, Dantés no tenía necesidad más que de\n\nser estimulado por un ejemplo. Todo lo que\n\npudiese hacer otro hombre lo haría él. Se quedó\n\npensativo diciendo al cabo al anciano:\n\n-Ya encontré lo que buscabais.\n\nFaria se conmovió.\n\n-¿Vos? -exclamó levantando la cabeza, como\n\nsi diera a entender a Edmundo que a decir verdad, su desaliento no sería de gran duración-.\n\nVeamos, ¿qué encontrasteis?\n\n-El túnel que hicisteis para llegar hasta aquí\n\ntiene la misma dirección que la galería exterior,\n\n¿no es verdad?\n\n-Sí.\n\n-¿Debe de estar a una distancia de cincuenta\n\npasos?\n\n-A lo sumo.\n\n-Pues bien, hacia la mitad del túnel abrimos\n\notro que forme como los brazos de una cruz.\n\nEsta vez tomáis mejor vuestras medidas; salimos a la galería exterior, matamos al centinela\n\ny nos escapamos. Sólo dos cosas se necesitan\n\npara llevar adelante este plan: ánimo, vos le\n\ntenéis; fuerzas, no me faltan a mí. No hablo de\n\npaciencia, vos me habéis probado ya la vuestra,\n\ny yo os probaré la mía.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 0,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.27594976627071993,
+                "row_normalized_weight": 0.27594976627071993
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.72405023372928,
+                "row_normalized_weight": 0.72405023372928
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.10673110081728607,
+                "row_normalized_weight": 0.40398643331351314
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.006497373029812376,
+                "row_normalized_weight": 0.024593117995801633
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.008997157420394388,
+                "row_normalized_weight": 0.034055017782002116
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.14196913374447365,
+                "row_normalized_weight": 0.5373654309086832
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0093",
+      "rank": 4,
+      "score": 0.7071067811865476,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "Capítulo veintiuno: (parte 3/4) | v2: bloques EPUB 8080-8205",
+      "text": "Al decir estas palabras, Dantés volvió los ojos\n\nhacia el sitio en que la barca se había hecho\n\npedazos, y se estremeció. En la punta de una\n\nroca se había quedado agarrado el gorro frigio\n\nde uno de los marineros, y flotando cerca de allí\n\nlos restos de la carena, tablas insignificantes\n\nque el mar arrojaba contra el cimiento granítico\n\nde la isla.\n\nDantés se determinó al instante a volver a\n\necharse al mar, nadó hacia el gorro, se lo puso,\n\ny cogiendo una de las tablas, preparóse a salir\n\nal paso a la tartana.\n\n-¡Ya me he salvado! -murmuró.\n\nY esta esperanza le infundió nuevas fuerzas.\n\nEl barco se dejó ver muy pronto, iba contra\n\nviento, entre el castillo de If y la torre de Planier. Dantés llegó a sospechar y temer que en\n\nvez de seguir costeando entrase de lleno en alta\n\nmar, como de seguro lo hubiese hecho si navegara con rumbo a Córcega o Cerdeña, mas luego dedujo el nadador, de sus maniobras, que\n\niba a pasar entre las islas de Jaros y Calaseraigne, como suelen todos los barcos que van a Italia.\n\nEntretanto, nadador y buque se aproximaban\n\nuno a otro insensiblemente. En una de sus bordadas, el barco llegó a estar un cuarto de legua\n\nde Dantés, que sacó entonces el cuerpo fuera\n\ndel agua, agitando su gorro en señal de apuro,\n\npero sin duda no lo vio ningún marinero, puesto que el buque viró de bordo. Dantés pensó\n\ndar gritos, pero calculando la distancia, comprendió que su voz no llegaría hasta el buque,\n\nperdida y ahogada por las brisas marinas y el\n\nrumor de las olas.\n\nEntonces comprendió lo útil que le había sido\n\ncoger una de las muchas tablas que arrojó el\n\nmar pertenecientes al barco que naufragó y se\n\nfelicitó a sí mismo por su precaución de extenderse sobre una de ellas. Débil como estaba ya,\n\nacaso no hubiese podido sostenerse a flor de\n\nagua hasta que la tartana pasase, y de seguro\n\nque si ésta pasaba sin verle, cosa muy posible,\n\nno podría volver a la isla.\n\nAunque estuviese casi cierto del camino que\n\nseguía, los ojos de Edmundo acompañaban a la\n\ntartana con cierta ansiedad, hasta que la vio\n\namainar y volverse hacia él. Entonces siguió\n\navanzando hacia su encuentro, pero antes de\n\nllegar empezó el barco a virar de bordo. En\n\naquel momento, Dantés, por un esfuerzo supremo, se puso casi de pie sobre el agua, tremolando su gorro y lanzando uno de esos gritos\n\nlastimeros que solamente lanzan los marineros\n\ncuando están en peligro, gritos que parecen el\n\nlamento de algún genio del mar. Esta vez le\n\nvieron y le oyeron. Interrumpió la tartana su\n\nmaniobra, torciendo el rumbo hacia él, y hasta\n\ndistinguió Edmundo al propio tiempo que se\n\npreparaban a echar una lancha al agua.\n\nUn instante después, la lancha con dos hombres se dirigió a su encuentro, cortando con sus\n\ndos remos el agua. Abandonó entonces Dantés\n\nla tabla, que ya no creía necesitar, y nadó con\n\ntoda su fuerza por ahorrar al barco la mitad del\n\ncamino.\n\nSin embargo el nadador contaba con fuerzas\n\nya casi nulas, y conoció entonces cuán útil le\n\nera aquella tabla que flotaba ahora a cien Pasos\n\nde allí. Empezaron a agarrotarse sus brazos,\n\nperdieron la flexibilidad sus piernas, sus movimientos eran forzados y vanos, y dificultosa\n\nsu respiración. A un segundo alarido que lanzó,\n\nlos remeros redoblaron sus esfuerzos y uno de\n\nellos le gritó:\n\n-¡Anímo!\n\nEsta palabra llegó a su oído en el momento en\n\nque una oleada pasaba par encima de su cabeza, cubriéndole de espuma.\n\nCuando volvió a salir a la superficie, Dantés\n\nazotaba el agua con esos ademanes desesperados del hombre que se ahoga. Después exhaló\n\notro grito, y se sintió atraído hacia el fondo del\n\nmar coma si aún llevara a los pies la bala mortal. A través del agua, que pasaba par encima\n\nde su cabeza, veía un cielo lívido con manchas\n\nnegruzcas. Otro esfuerzo violento volvió a llevarle a la superficie.\n\nParecióle aquella vez que le agarraban por los\n\ncabellos, y luego perdió la vista y el oído. Se\n\nhabía desmayado. Al abrir de nuevo los ojos,\n\nhallóse Dantés en el puente de la tartana, que\n\nseguía su camino, y su primera mirada fue para\n\nver cuál seguía; iba alejándose del castillo de If.\n\nTan debilitado estaba Dantés, que la exclamación de júbilo que hizo pareció un suspiro de\n\ndolor.\n\nComo dejamos dicho, estaba acostado en el\n\npuente; un marinero le frotaba los miembros\n\ncon una manta; otro, en quien reconoció al que\n\nle había gritado « ¡Ánimo! », le acercaba a los\n\nlabios una cantimplora, y otro, en fin, marinero\n\nviejo, que era a la par piloto y patrón, le miraba\n\ncon ese sentimiento de piedad egoísta que inspira generalmente a los hombres un desastre\n\ndel que se han librado la víspera, y que puede\n\nsobrevenirles al día siguiente.\n\nAlgunas gotas de ron que contenía la cantimplora reanimaron el desfallecido corazón del\n\njoven, al paso que las friegas que seguía dándole el marinero, de rodillas, contribuían a que\n\nsus miembros recobrasen la elasticidad.\n\n-¿Quién sois? -le preguntó en mal francés el\n\npatrón.\n\n-Soy -respondió Edmundo en mal italiano-,\n\nun marinero maltés. Veníamos de Siracusa con\n\ncargamento de vino, cuando la tormenta de\n\nesta noche nos sorprendió en el cabo Morgión,\n\nestrellándonos en esas rocas que veis allá abajo.\n\n-¿De dónde venís?\n\n-De aquellas rocas, donde tuve la fortuna de\n\nagarrarme, mientras nuestro pobre capitán se\n\nhacía pedazos, los otros tres compañeros se\n\nahogaron y creo que soy el único que me salvé.\n\nVislumbré vuestro barco, y temeroso de tener\n\nque esperar mucho tiempo en esta isla desierta,\n\nme atreví a saliros al encuentro en una tabla,\n\nresto del naufragio. Gracias, gracias -prosiguió\n\nDantés-, me habéis salvado la vida. Si uno de\n\nestos camaradas no me coge par los cabellos,\n\nera ya hombre muerto.\n\n-Yo fui -dijo un marinero de rostro franca y\n\nabierto, sombreado por grandes patillas negras-. Yo fui el que os saqué, y a tiempo, que ya\n\nos ibais al fondo.\n\n-Sí, amigo mío, sí; os doy las gracias por segunda vez -dijo Edmundo tendiéndole la mano.\n\n-A fe mía que anduve perplejo y dudoso -dijo\n\nel marino-, porque con vuestra barba de seis\n\npulgadas de largo y vuestros cabellos de un\n\npie, más bien parecíais un bandido que no un\n\nhombre honrado.\n\nEsto hizo recordar a Dantés que, en efecto,\n\ndesde su entrada en el castillo de If, ni se había\n\ncortado el pelo ni afeitado tampoco.\n\n-Esto -dijo-, es un voto que hice en un momento de grave peligro, a nuestra Señora del\n\nPie de la Grotta, de estar diez años sin afeitarme ni cortarme el pelo. Hoy justamente cumple\n\nel voto, y por cierto que a poco más me ahogo\n\nen el aniversario.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 0,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.5869393021477608,
+                "row_normalized_weight": 0.5869393021477608
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.41306069785223914,
+                "row_normalized_weight": 0.41306069785223914
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.09833847354670473,
+                "row_normalized_weight": 0.4656739203524243
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.0005929590308013351,
+                "row_normalized_weight": 0.002807909727727154
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.01671398360580582,
+                "row_normalized_weight": 0.0791477230600409
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.09552911871931202,
+                "row_normalized_weight": 0.4523704468598076
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0094",
+      "rank": 5,
+      "score": 0.7071067811865476,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "Capítulo cuarto: (parte 4/4) | v2: bloques EPUB 10419-10549",
+      "text": "-Seguid, que me parece un sueño todo lo que\n\noigo --dijo el abate-. Pero he visto yo también\n\ncosas tan extraordinarias, que ya no me asombran tanto las que me referís.\n\n-Mercedes se desesperó por la pérdida de\n\nEdmundo. Ya os he contado sus instancias a\n\nVillefort, y su afecto al padre de Dantés. En esto\n\nvino a herirla un nuevo dolor, la ausencia de\n\nFernando, de Fernando, cuyo crimen ignoraba,\n\ny a quien miraba como a su hermano.\n\n»Con esta ausencia quedó Mercedes completamente sola.\n\n-Sí -respondió Caderousse-, del niño Alberto.\n\n-Pero, ¿tenía ella educación para dársela a su\n\nhijo? -prosiguió el abate-. Creo que le oí decir a\n\nEdmundo que era hija de un simple pescador,\n\nhermosa, pero ignorante.\n\n-¡Oh! ¡Tan mal conocía a su propia novia!\n\n-dijo Caderousse-. Si la corona hubiera de\n\nadornar sólo las cabezas más lindas a inteligentes, Mercedes habría podido ser reina. A\n\nmedida que su fortuna crecía, iba creciendo ella\n\nmoralmente. El dibujo, la música, todo lo\n\naprendía. Creo además (aquí para entre nosotros) que esto lo hacía por distraerse, para olvidar, y que solamente llenaba su cabeza con tantas cosas por combatir el vacío de su corazón.\n\nSin embargo, ahora -continuó Caderousse-, será\n\nsin duda otra mujer. La fortuna y los honores la\n\nhabrán consolado. Ahora es rica, es condesa, y\n\nsin embargo...\n\nEl posadero se contuvo.\n\n-Sin embargo, ¿qué? -le preguntó el abate.\n\n-Estoy seguro de que no es feliz -dijo Caderousse.\n\n-¿Y por qué lo creéis así?\n\n-Escuchad: cuando más hostigado me vi por\n\nla miseria, ocurrióseme que no dejarían de\n\nayudarme un tanto mis antiguos amigos, y me\n\npresenté a Danglars, que no quiso recibirme, y\n\na Fernando que me entregó cien francos por\n\nmediación de su ayuda de cámara.\n\n-¿Luego no visteis ni a uno ni a otro?\n\n-No, pero la señora de Morrel sí que me vio.\n\n-¿Cómo?\n\n-Al salir de su casa cayó a mis pies una bolsa\n\nque contenía veinticinco luises. Levanté en seguida la cabeza, y pude ver a Mercedes, que\n\ncerraba la ventana.\n\n-¿Y el señor de Villefort? -inquirió el abate.\n\n-Ni había sido mi amigo, ni yo le conocía tan\n\nsiquiera, por lo cual nada tenía que pedirle.\n\n-Pero ¿no sabéis qué ha sido de él, ni sabéis la\n\nparte que tomó en la desgracia de Edmundo?\n\n-No. Sólo sé que algún tiempo después de la\n\nprisión del pobre chico se casó con la señorita\n\nde Saint-Meran, y luego se marcharon de Marsella. Sin duda, la fortuna les habrá sonreído\n\ncomo a los otros; sin duda Villefort es rico como Danglars y considerado como Fernando. Yo\n\nsólo permanezco pobre y olvidado de Dios,\n\ncomo veis.\n\n-Os equivocáis, amigo -dijo el abate-. Dios tal\n\nvez mientras prepara los rayos de su justicia,\n\naparente olvidar, pero llega un día en que recuerda y así os lo prueba.\n\nEsto diciendo el abate sacó de su bolsillo la\n\nsortija.\n\n-Tomad, amigo mío -dijo a Caderousse. Tomad este diamante, que es vuestro.\n\n-¡Cómo! ¡Mío! ¡Mío solo! -exclamó Caderousse-. ¡Ah, señor!, ¿no os burláis?\n\n-El precio de este diamante había de repartirse entre sus amigos; de manera que teniendo\n\nEdmundo uno solo, es imposible la repartición.\n\nTomad este diamante y vendedlo. Os repito\n\nque vale cincuenta mil francos. Con semejante\n\ncantidad saldréis de la miseria.\n\n-¡Oh, señor! -dijo Caderousse alargando la\n\nmano tímidamente y enjugándose con la otra el\n\nsudor que le bañaba el rostro-. ¡Oh, señor, no\n\ntoméis a chanza la felicidad o la desesperación\n\nde un hombre!\n\n-Bien sé lo que es felicidad y lo que es desesperación, para que en esto nunca me chancee.\n\nTomad, pues, el diamante, pero en cambio...\n\nCaderousse retiró su mano, que tocaba ya la\n\nsortija.\n\nEl abate se sonrió.\n\n-En cambio -repuso-, podéis darme ese bolsillo de seda encarnada que dejó el señor Morrel\n\nsobre la chimenea del anciano Dantés, y que\n\nvos poseéis, según me habéis dicho.\n\nCada vez más sorprendido Caderousse, se dirigió a un armario de encina, lo abrió y entregó\n\nal abate un bolsillo largo de torzal encarnado,\n\nque adornaban dos anillos de cobre, dorados en\n\notro tiempo.\n\nCogiólo el abate, y en su lugar entregó al posadero el diamante.\n\n-¡Oh, señor! Sois un hombre bajado del cielo\n\n-exclamó Caderousse-. Nadie sabía que Edmundo os dio este diamante, y hubierais podido quedaros con él.\n\n-¡Vaya! -dijo para sí el abate-. Según eso tú lo\n\nhubieras hecho.\n\nY cogió su sombrero y sus guantes y se levantó.\n\n-¡Ah! -dijo de repente-, ¿eso que me habéis\n\ncontado es la pura verdad? ¿Puedo creerlo al\n\npie de la letra?\n\n-Esperad, señor abate -respondió Caderousse-, en este rincón hay un Santo Cristo de madera, bendito, y sobre aquel baúl el devocionario de mi mujer. Abridlo y colocando una\n\nmano sobre él y la otra extendida hacia el crucifijo, os juraré por la salvación de mi alma y por\n\nmi fe de cristiano, que os he contado todo tal\n\ncomo pasó, y como el ángel de los hombres lo\n\nrepetirá al oído de Dios el día del juicio final.\n\n-Bien -repuso el abate, convencido por su\n\nacento de que decía Caderousse verdad-. Está\n\nbien. Adiós. Me voy lejos de los hombres, que\n\ntanto mal se hacen unos a otros.\n\nY librándose a duras penas de los transportes\n\nde entusiasmo de Caderousse, quitó el abate\n\npor sí mismo la tranca a la puerta, volvió a\n\nmontar a caballo, saludó por última vez al posadero, que le despedía con ruidosas señales de\n\nagradecimiento, y partió en la misma dirección\n\nque había seguido a la ida.\n\nCuando Caderousse se volvió vio detrás de él\n\na la Carconte, más pálida y más temblorosa que\n\nnunca.\n\n-¿Es cierto lo que he oído? -le dijo.\n\n-¿Qué? ¿Que nos daba el diamante para nosotros solos? -respondió Caderousse loco de júbilo.\n\n-Sí.\n\n-Ciertísimo, y si no, míralo.\n\nLa mujer lo contempló un instante y luego dijo, con voz sorda:\n\n-¡Si fuera falso...!\n\nCaderousse palideció y estuvo a punto de caerse.\n\n-¡Falso. . ! -murmuró-. ¡Falso! ¿Y por qué ese\n\nhombre me había de dar un diamante falso?\n\n-Por hacerte hablar sin pagarte, imbécil.\n\nAl peso de esta suposición, Caderousse se\n\nquedó como aturdido.\n\n-¡Oh! -dijo después de un instante, cogiendo\n\nsu sombrero, que se puso sobre el pañuelo encarnado que tenía a la cabeza-, pronto lo sabremos.\n\n-¿Cómo?\n\n-Hoy es la feria de Beaucaire, habrá plateros\n\nde París, voy a mostrárselo. Guarda tú la casa,\n\nmujer, que dentro de dos horas estoy de vuelta.\n\nY salió Caderousse precipitadamente de la\n\nposada, tomando el camino opuesto al que seguía el desconocido.\n\n-¡Cincuenta mil francos! -murmuró la\n\nCarconte al verse sola-, es dinero..., pero no\n\nes ningún tesoro.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.23786300195244445,
+                "row_normalized_weight": 0.23786300195244445
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.7621369980475555,
+                "row_normalized_weight": 0.7621369980475555
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.10510380362533937,
+                "row_normalized_weight": 0.3073074037846098
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.010155113733955723,
+                "row_normalized_weight": 0.0296919952378107
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.0038599069435493356,
+                "row_normalized_weight": 0.01128577597344308
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.22289637718903407,
+                "row_normalized_weight": 0.6517148250041366
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0095",
+      "rank": 6,
+      "score": 0.7071067811865476,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "Capítulo diez: (parte 7/12) | v2: bloques EPUB 13822-13935",
+      "text": "»Entonces todos conocieron la causa de la\n\ngran palidez de la joven y del bandido, porque\n\nRita tenía un cuchillo clavado hasta la empuñadura en el corazón.\n\n»Todas las miradas se fijaron en Carlini; la\n\nvaina que colgaba de su faja estaba vacía.\n\n»-¡Ya! -dijo el capitán-, ¡ya!, ahora comprendo\n\npor qué se quedó atrás Carlini.\n\n»Por salvaje que sea todo carácter, se inclina\n\nante una acción sublime, y aunque es probable\n\nque ninguno de los bandidos hubiese hecho lo\n\nque Carlini, todos apreciaron el valor de aquella acción.\n\n»-¿Y ahora -dijo Carlini levantándose a su vez\n\ncon la mano apoyada en el gatillo de una de sus\n\npistolas-, y ahora, se atreverá alguien a disputarme esta mujer?\n\n»-No-dijo el jefe- Es tuya.\n\n»Entonces Carlini la tomó en sus brazos y la\n\ncondujo fuera del círculo de luz que proyectaba\n\nla llama de la hoguera.\n\n»Distribuyó Cucumetto los centinelas como\n\nde costumbre, y los bandidos se tendieron en\n\nsus capas alrededor de la hoguera.\n\n»A medianoche el centinela dio la señal de\n\nalarma y en seguida el capitán y sus compañeros estuvieron en pie. Era el padre de Rita que\n\nvenía en persona a traer el rescate de su hija.\n\n»-Toma -dijo a Cucumetto, presentándole un\n\nsaco lleno de dinero-, aquí tienes trescientos\n\ndoblones; devuélveme a mi hija.\n\n»El jefe, sin pronunciar siquiera una palabra y\n\nsin tomar el dinero, le hizo señas de que le siguiese.\n\n»El anciano obedeció. Los dos se alejaron y\n\nperdieron entre los árboles, a través de cuyas\n\nramas penetraban los débiles rayos de la luna.\n\nCucumetto se detuvo finalmente, tendió la mano, y mostrando al anciano dos personas agrupadas al pie de un árbol, le dijo:\n\n»-Mira, pide lo hija a Carlini, que él más que\n\nnadie puede darte cuenta.\n\n»Y sin decir una sola palabra más, volvió la\n\nespalda, encaminándose al sitio donde se hallaban sus compañeros.\n\n»El anciano permaneció inmóvil y con los\n\nojos fijos. Sentía que pesaba sobre su cabeza\n\nalguna desgracia desconocida, inmensa, pero\n\ntomando de pronto una resolución, dio algunos\n\npasos hacia el grupo.\n\nCon el ruido que hizo, Carlini levantó la cabeza, y las formas de dos personas comenzaron\n\na aparecer más distintas a los ojos del anciano.\n\nVio a una mujer tendida en tierra, con la cabeza\n\napoyada sobre las rodillas de un hombre sentado a inclinado hacia ella. Al levantarse este\n\nhombre, fue cuando pudo descubrir el rostro de\n\nla mujer que apretaba contra su corazón. El\n\nanciano reconoció a su hija y Carlini reconoció\n\nal anciano.\n\n»-Te esperaba -dijo el bandido al padre de Rita.\n\n»-¡Miserable! -contestó éste-. ¿Qué has hecho?\n\n»Y miraba con terror a Rita, inmóvil, pálida,\n\nensangrentada, con un cuchillo hundido en el\n\npecho. Un rayo de luna la iluminaba con su\n\nblanquecina luz.\n\n»-Cucumetto había violado a lo hija -dijo el\n\nbandido-, y como yo la amaba más que a mí\n\nmismo, la he matado, porque después de él iba\n\na servir de juguete a toda la compañía.\n\n»Los labios del anciano no se entreabrieron\n\npara murmurar la más mínima palabra, pero su\n\nrostro volvióse tan pálido como el de un cadáver.\n\n»-Ahora -prosiguió Carlini-, si he hecho mal,\n\nvéngala.\n\n»Y arrancó el cuchillo del seno de la joven,\n\nque presentó con una mano al anciano, mientras que con la otra apartaba su camisa y le presentaba su pecho desnudo.\n\n»-Has hecho bien -le dijo el anciano con voz\n\nsorda-. ¡Abrázame, hijo mío!\n\n»Carlini se arrojó llorando en los brazos del\n\npadre de su amada. Eran aquellas las primeras\n\nlágrimas que vertían los ojos de aquel hombre.\n\n»Y ya que todo acabó -dijo con tristeza el anciano a Carlini-, ayúdame a enterrar a mi hija.\n\n»Carlini fue a buscar dos azadones y el padre\n\ny el amante se pusieron a cavar al pie de una\n\nencina cuyas espesas ramas debían cubrir la\n\ntumba de la joven. Así-que hubieron abierto\n\nuna fosa suficiente, el padre fue el primero en\n\nabrazar el cadáver, el amante después, y en\n\nseguida levantándolo el uno por los pies y el\n\notro por los brazos, lo colocaron en el hoyo.\n\nLuego se arrodillaron a ambos lados y rezaron\n\nlas oraciones de difuntos. Cuando concluyeron,\n\ncubrieron el cadáver con la tierra que habían\n\nsacado hasta tanto que la fosa estuvo llena. Entonces, presentándole la mano, dijo el anciano a\n\nCarlini:\n\n»-Ahora déjame solo. Gracias, hijo mío.\n\n»-Pero... -replicó éste.\n\n»-Déjame solo..., lo lo mando.\n\n»Carlini obedeció. Fue a reunirse con sus\n\ncompañeros, se envolvió en su capa, y pronto\n\npareció tan profundamente dormido como los\n\ndemás. Como el día anterior se había decidido\n\nque iban a cambiar de campamento, cosa de\n\nuna hora antes de amanecer, Cucumetto despertó a sus camaradas y se dio la orden de partir, pero Carlini no quiso abandonar el bosque\n\nsin saber lo que había sido del padre de Rita.\n\nDirigióse hacia el lugar donde le había dejado y\n\nencontró al anciano ahorcado de una de las\n\nramas de la encina que daba sombra a la tumba\n\nde su hija. Hizo entonces sobre el cadáver del\n\nuno y la tumba de la otra, el juramento de vengarlos, mas este juramento no pudo realizarse,\n\nporque dos días después, en un encuentro con\n\nlos carabineros romanos, Carlini fue muerto.\n\nAunque lo que a todos llenó de asombro fue\n\nque haciendo frente al enemigo hubiese recibido la bala por la espalda. Cesó, sin embargo,\n\neste asombro cuando uno de los bandidos hizo\n\nnotar a sus compañeros que Cucumetto estaba\n\ncolocado diez pasos detrás de Carlini cuando\n\néste cayó.\n\n» En la madrugada del día en que partieron\n\ndel bosque de Frosinone, había seguido a Carlini en la oscuridad y escuchado el juramento\n\nque hiciera, por lo que a fuer de hombre cauto\n\ny previsor había tratado de evitar el resultado,\n\nque para él podía ser muy desagradable.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 0,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 0,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.5382678943241181,
+                "row_normalized_weight": 0.5382678943241181
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.46173210567588185,
+                "row_normalized_weight": 0.46173210567588185
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.0960809927928049,
+                "row_normalized_weight": 0.5709855281963445
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.004309736790778369,
+                "row_normalized_weight": 0.025611697655710364
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.010957421912622663,
+                "row_normalized_weight": 0.06511724282388531
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.05692405164755848,
+                "row_normalized_weight": 0.3382855313240599
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0096",
+      "rank": 7,
+      "score": 0.7071067811865476,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "Capítulo doce: (parte 11/14) | v2: bloques EPUB 15558-15689",
+      "text": "Me batiría por una fruslería, por un insulto, por\n\nuna palabra, por una bofetada, y eso con tanto\n\nmás desprecio cuanto que, gracias a la habilidad que he adquirido en todos los ejercicios de\n\narmas y en la costumbre que tengo del peligro,\n\nestaría casi seguro de matar a mi contrario.\n\n¡Oh!, sí, por todo esto me batiría en duelo; pero\n\npor un dolor lento, profundo, infinito, eterno,\n\ndevolvería, si era posible, un dolor semejante al\n\nque me habrían hecho: ojo por ojo, diente por\n\ndiente, como dicen los orientales, nuestros maestros en todo, esos elegidos de la creación que\n\nhan sabido formarse una vida de sueños y un\n\nparaíso de realidades.\n\n-Pero -dijo Franz. al conde-, con esa teoría que\n\nos constituye juez y verdugo en vuestra propia\n\ncausa, es difícil que vos mismo escapéis del\n\npoder de la ley. El odio y la cólera ofuscan la mente, y el que toma la venganza por su mano\n\nse expone a beber un amargo brebaje.\n\n-Sí, si se es pobre y torpe; no, si es millonario\n\ny hábil. Por otra parte, lo peor sería ese último\n\nsuplicio de que hablábamos hace poco, el que la\n\nfilantrópica revolución francesa ha sustituido al\n\ndescuartizamiento y a la rueda. ¡Y bien! ¿Qué\n\nes el suplicio si se está vengado? En realidad\n\ncasi lamento que ese miserable Pepino no sea\n\ndecapitado, como ellos dicen; veríais el tiempo\n\nque dura y si merece la pena de hablarse de\n\nello. Pero, en verdad, señores, que tenemos una\n\nconversación un poco singular para un día de\n\ncarnaval. ¿Cómo hemos venido a parar a este\n\ntema? ¡Ah!, ya recuerdo. Me habíais pedido un\n\nsitio\n\nen mi balcón. Pues bien, lo tendréis. Pero\n\nprimero sentémonos a la mesa, pues justamente\n\nnos vienen a anunciar que ya está servido el almuerzo.\n\nEn efecto, un criado abrió una de las cuatro\n\npuertas del salón y pronunció las palabras sacramentales de:\n\n- Al suo commodo!\n\nLos dos jóvenes se levantaron y pasaron al\n\ncomedor. Durante el almuerzo, que era excelente, y servido con un esmero delicado, Franz\n\nbuscó con los ojos las miradas de Alberto, a fin\n\nde leer en ellas la impresión que no dudaba\n\nhabrían producido en él las palabras de su\n\nhuésped, pero ya sea que en medio de su\n\ndesdén habitual no les hubiese prestado grande\n\natención, ya sea que lo que el conde de Monte-\n\nCristo le había dicho con relación al duelo le\n\nhubiese agradado, sea, en fin, que los antecedentes que hemos referido, conocidos sólo de\n\nFranz, hubiesen aumentado para él el efecto de\n\nla teorías del conde, no se dio cuenta de que su\n\ncompañero estuviese tan preocupado. Hacía los\n\nhonores a la comida como hombre condenado\n\ndesde cuatro a cinco años a la cocina italiana, es\n\ndecir, a una de las peores del mundo. Respecto\n\nal conde, poseído de una viva preocupación\n\nque parecía inspirarle la persona de Alberto,\n\napenas probó un bocado de cada plato; hubiérase dicho que al sentarse a la mesa con sus\n\nconvidados cumplía un sencillo deber de política, y que esperaba su partida para hacerse servir algún plato extraño o particular. Esto le recordaba a Franz el terror que el conde había\n\ninspirado a la condesa G..., y la convicción en\n\nque le había dejado de que el conde, el hombre\n\nque él le mostrara en el palco de enfrente, era\n\nun vampiro.\n\nTerminado el almuerzo, Franz sacó su reloj.\n\n-¡Y bien! -le dijo el conde-, ¿qué hacéis?\n\n-Dispensadnos, señor conde -respondió\n\nFranz-, pero tenemos mil cosas que hacer.\n\n-¿De qué se trata?\n\n-Nos hallamos sin disfraces, y hoy éstos son\n\nde rigor.\n\n-No os preocupéis. Tenemos, según creo, en\n\nla plaza del Popolo, un cuarto particular; haré\n\nllevar a él los trajes que me indiquéis, y nos\n\ndisfrazaremos en seguida.\n\n-¿Después de la ejecución? -exclamó Franz.\n\n-Sin duda; después, durante o antes, como\n\ngustéis.\n\n-¿Enfrente del patíbulo?\n\n-¿Y por qué no? El patíbulo forma parte de la\n\nfiesta.\n\n-Pues bien, señor conde; he reflexionado -dijo\n\nFranz--, mucho os agradezco vuestros ofrecimientos, pero me contentaré con aceptar un\n\nasiento en vuestro carruaje y un sitio en el palacio Rospoli, dejándoos en libertad de disponer\n\ndel lugar del balcón de la piazza del Popolo.\n\n-Pues os advierto que perdéis un espectáculo\n\ncurioso -respondió el conde.\n\n-Ya me lo contaréis -replicó Franz-, y en vuestra boca me impresionará tanto como si lo viese. Por otra parte, más de una vez quise asistir a\n\nuna ejecución, y nunca me he podido decidir.\n\n¿Y vos, Alberto?\n\n-Yo -respondió el vizconde-, he visto ejecutar\n\na Casteins, pero creo que estaba un poquitín\n\nalegre aquel día, pues era el de mi salida del\n\ncolegio.\n\n-Sin embargo -repuso el conde-, el que no\n\nhayáis hecho una cosa en París no es razón para\n\nque dejéis de hacerla en el extranjero; cuando se\n\nviaja es por instruirse, cuando se cambia de\n\nlugares es para ver. Pensad qué papel haríais\n\ncuando os preguntasen cómo ejecutan en Roma\n\ny que respondieseis: No lo sé. Dicen además\n\nque el condenado es un tunante, un pícaro que\n\nha matado a fuerza de golpes con un caballete\n\nde chimenea a un buen canónigo que le había\n\neducado como si fuese su hijo. Si viajarais por\n\nEspaña, iríais a ver las corridas de toros, ¿verdad? ¡Pues bien!, suponed que vamos a ver un\n\ncombate, acordaos de los antiguos romanos en\n\nel circo, de las cazas en que se mataban trescientos leones y un centenar de hombres. Recordad aquellos ochenta mil espectadores que\n\naplaudían, aquellas matronas que conducían\n\nallí a sus hijas, y aquellas vestales de blancas\n\nmanos que hacían con el dedo una encantadora\n\nseñal que quería decir: «¡Vamos, no haya pereza, acabad con ese hombre que ya está moribundo! »\n\n-¿Iréis, Alberto? -preguntó Franz.\n\n-Desde luego que sí, querido. Vacilaba como\n\nvos, pero la elocuencia del conde me decide.\n\n-Vamos, puesto que así lo queréis -dijo\n\nFranz-, pero al dirigirme a la plaza del Popolo,\n\ndeseo pasar por la calle del Corso. ¿Es posible,\n\nseñor conde?\n\n-A pie, sí; en carruaje, no.\n\n-Entonces iré a pie.\n\n-¿Es indispensable que paséis por la calle del\n\nCorso?\n\n-Sí, tengo que ver cierta cosa.\n\n-¡Pues bien!, pasemos por esa calle; enviaremos el coche a que nos espere en la plaza del\n\nPopolo por la entrada del Babuino; y además,\n\nahora que recuerdo, tampoco me vendrá mal\n\npasar por la calle del Corso para ver si han\n\ncumplido algunas órdenes que he dado.\n\n-Excelencia -dijo el criado abriendo la puerta-,\n\nun hombre vestido de penitente pregunta si\n\npuede hablar con vos unos instantes.\n\n-¡Ah!, sí -dijo el conde-, ya sé lo que es. Señores, si queréis pasar al salón, allí encontraréis excelentes cigarros de la Habana, y os suplico\n\nos sirváis disculparme por los breves instantes\n\nque tardaré en reunirme con vosotros.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.2876612525969007,
+                "row_normalized_weight": 0.2876612525969007
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.7123387474030993,
+                "row_normalized_weight": 0.7123387474030993
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.08420946828018833,
+                "row_normalized_weight": 0.32439387174897627
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.0036524901156338024,
+                "row_normalized_weight": 0.01407021602598184
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.005623548022623164,
+                "row_normalized_weight": 0.02166317580768066
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.16610468813785517,
+                "row_normalized_weight": 0.6398727364173613
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0097",
+      "rank": 8,
+      "score": 0.7071067811865476,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "TERCERA PARTE - EXTRAÑAS COINCIDENCIAS - Capítulo primero: El almuerzo (parte 4/8) | v2: bloques EPUB 18456-18576",
+      "text": "-Siempre será -añadió Chateau Renaud- vuestro conde de Montecristo un hombre galante en\n\nsus ratos de ocio, prescindiendo de esos pequeños arreglos con los bandidos italianos.\n\n-¡Ya no hay bandidos italianos! -dijo Debray.\n\n-¡Ni vampiros! -añadió Beauchamp.\n\n-Ni conde de Montecristo -respondió Debray-. Aguardad, querido Alberto, que son las\n\ndiez y media.\n\n-Confesad que habéis tenido una pesadilla, y\n\nvamos a almorzar -dijo Beauchamp.\n\nPero aún no se había extinguido la vibración\n\ndel reloj, cuando se abrió la puerta y Germán\n\nanunció:\n\n-¡Su excelencia, el conde de Montecristo!\n\nTodos los presentes, a pesar suyo, hicieron un\n\ngesto que denotaba la preocupación que la relación de Morcef había dejado en sus almas. Alberto mismo no pudo contener una emoción\n\nsúbita. No se había oído ni carruaje en la calle,\n\nni pasos en la antesala. La puerta misma se\n\nhabía abierto sin hacer ruido.\n\nEl conde apareció en el dintel, vestido con la\n\nmayor sencillez, pero el elegante más exquisito\n\nno hubiese encontrado nada que reprender en\n\nsu traje. Todo era de un gusto delicado, todo\n\nsalía de las manos de los más elegantes proveedores; vestidos, sombrero y ropa blanca.\n\nApenas aparentaba treinta y cinco años de\n\nedad, y lo que admiró a todos fue su extrema\n\nsemejanza con el retrato que de él había trazado Debray.\n\nEl conde se adelantó sonriendo y se dirigió en\n\nderechura a Alberto, quien saliéndole al encuentro, le ofreció la mano con prontitud.\n\n-La puntualidad -dijo el conde de Montecristo- es la política de los reyes, según ha dicho,\n\ncreo, uno de vuestros soberanos. Pero cualquiera que sea su buena voluntad, no es siempre la\n\nde los viajeros. Sin embargo, espero, mi querido\n\nvizconde, que me disculparéis en favor de mis\n\nbuenos deseos, los dos o tres segundos que he\n\ntardado a la cita. Quinientas leguas no se recorren sin algún contratiempo, particularmente\n\nen Francia, donde está prohibido, según parece,\n\ndar prisa a los postillones.\n\n-Señor conde -respondió Alberto-, estaba\n\nanunciando vuestra visita a algunos amigos\n\nmíos, que he reunido hoy contando con la\n\npromesa que tuvisteis a bien hacerme, y que\n\ntengo el honor de presentaros. Son los señores,\n\nConde de Chateau Renaud, cuya nobleza proviene de los Doce Pares, y cuyos antepasados\n\nocuparon un puesto en la Mesa Redonda; el\n\nseñor Luciano Debray, secretario particular del\n\nMinistro del Interior; Beauchamp, enérgico\n\nperiodista, terror del gobierno francés. No\n\nhabréis jamás oído hablar de él en Italia, donde\n\nno permiten la entrada de su periódico; en fin,\n\nel señor Maximiliano Morrel, capitán de spahis.\n\nAl oír este nombre, el conde, que hasta entonces había saludado cortésmente, pero con una\n\nfrialdad y una impasibilidad inglesa, dio, a pesar suyo, un paso hacia adelante, y un leve tabor tiñó por breves instantes sus pálidas mejillas.\n\n-¿El señor lleva el uniforme de los nuevos\n\nvencedores franceses? -dijo él-; es un bonito\n\nuniforme.\n\nNo habría podido decirse cuál era el sentimiento que daba a la voz del conde una vibración tan profunda, y que hacía brillar, a pesar\n\nsuyo, su mirada tan expresiva cuando no había\n\nmotivo para ello.\n\n-¿No habéis visto jamás a nuestros africanos,\n\ncaballero? -dijo Alberto.\n\n-Nunca -replicó el conde, repuesto ya por\n\ncompleto de su sorpresa.\n\n-Pues bien, bajo ese uniforme late un corazón\n\nde los más valientes y nobles del ejército.\n\n-¡Oh! , señor conde -interrumpió Morrel.\n\n-Dejadme hablar, capitán... Además -continuó\n\nAlberto-, acabamos de enterarnos de una acción\n\ntan heroica que, aunque lo haya visto hoy por\n\nla primera vez, reclamo de él el favor de presentárosle como amigo mío.\n\nAún se hubiera podido notar en estas palabras en el conde de Montecristo, esa mirada\n\nfija, ese tabor fugitivo, y el ligero temblor del\n\npárpado que denotaba la emoción que sentía.\n\n-¡Ah!, el señor tiene un corazón noble -dijo el\n\nconde-, ¡tanto mejor!\n\nEsta especie de exclamación, que respondía al\n\npensamiento del conde, más bien que a lo que\n\nacababa de decir Alberto, sorprendió a todo el\n\nmundo, y sobre todo a Morrel, que miró a Montecristo con admiración. Pero al mismo tiempo,\n\nel acento era tan suave, que por extraña que\n\nfuese esta exclamación, no había medio de incomodarse por ella.\n\n-¿Por qué había de dudar? -dijo Beauchamp a\n\nChateau Renaud.\n\n-En verdad -respondió éste, quien con su trato de mundo y su mirada aristocrática había\n\npenetrado en Montecristo todo lo que se podía\n\npenetrar en él-, en verdad, que Alberto no nos\n\nha engañado, y que es un personaje singular el\n\nconde, ¿qué decís vos, Morrel?\n\n-Por mi vida -dijo éste-, tiene la mirada franca\n\ny la voz simpática, de manera que me agrada a\n\npesar de la extraña reflexión que acaba de\n\nhacerme.\n\n-Señores -dijo Alberto-, Germán me anuncia\n\nque estamos servidos. Mi querido conde, permitidme indicaros el camino.\n\nPasaron silenciosamente al comedor. Cada\n\nuno ocupó su sitio.\n\n-Señores -dijo el conde sentándose-, permitidme que os haga una confesión, que será mi\n\ndisculpa por todas las faltas que pueda cometer: soy extranjero, pero hasta tal extremo, que\n\nes la vez prímera que vengo a París. Las costumbres francesas me son particularmente desconocidas, y no he practicado bastante hasta\n\nahora, sino las costumbres orientales, las más\n\ncontrarias a las buenas tradiciones parisienses.\n\nOs suplico, pues, que me excuséis si encontráis\n\nen mí algo de turco, de napolitano o de árabe.\n\nDicho esto, señores, almorcemos.\n\n-Por lo que ha dicho -murmuró Beauchamp-;\n\nes, desde luego, un gran señor.\n\n-Un gran señor extranjero -añadió Debray.\n\n-Un gran señor de todos los países, señor Debray -dijo Chateau Renaud.\n\nComo hemos dicho, el conde era un convidado bastante sobrio. Alberto se lo hizo observar,\n\natestiguando el temor que desde el principio\n\ntuvo de que la vida parisiense no agradase al\n\nviajero en su parte más material, pero al mismo\n\ntiempo más necesaria.\n\n-Querido conde -dijo-, temo que la cocina de\n\nla calle de Helder no os agrade tanto como la\n\nde la plaza de España. Hubiera debido preguntaros vuestro gusto, y haceros preparar algunos\n\nplatos que os agradasen.\n\n-Si me conocieseis mejor -respondió sonriéndose el conde-, no os preocuparíais por un cuidado casi humillante para un viajero como yo,\n\nque ha pasado sucesivamente con los macarrones en Nápoles, la polenta en Milán, la olla podrida en Valencia, el arroz cocido en Constantinopla, el karri en la India y los nidos de\n\ngolondrinas en China. No hay cocina para un\n\ncosmopolita como yo. Como de todo y en todas\n\npartes, únicamente que como poco, y hoy que\n\nos quejáis de mi sobriedad, estoy en uno de mis\n\ndías de apetito, porque desde ayer por la mañana no había comido.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.2171657771761634,
+                "row_normalized_weight": 0.2171657771761634
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.7828342228238366,
+                "row_normalized_weight": 0.7828342228238366
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.06539611671167439,
+                "row_normalized_weight": 0.2822650709034921
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.0011895507508636676,
+                "row_normalized_weight": 0.0051343817327290115
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.0,
+                "row_normalized_weight": 0.0
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.16509768075461936,
+                "row_normalized_weight": 0.7126005473637789
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0098",
+      "rank": 9,
+      "score": 0.7071067811865476,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "Capítulo cuarto: La casa de Auteuil (parte 2/2) | v2: bloques EPUB 19903-20037",
+      "text": "-Creo que os volvéis loco, maese Bertuccio\n\n-dijo fríamente el conde-; si es así, avisadme,\n\nporque os haré encerrar en una jaula antes de\n\nque suceda una desgracia.\n\n-¡Ay!, excelencia -dijo Bertuccio moviendo la\n\ncabeza y cruzando las manos con una actitud\n\nque hiciera reír al conde si reflexiones de mayor\n\nimportancia no le ocupasen en este momento y\n\nno le hubiesen hecho prestar atención a las menores palabras de su mayordomo-. ¡Ay, excelencia, la desgracia ha ocurrido...!\n\n-Señor Bertuccio -dijo el conde-, me agrada el\n\nver retorceros los brazos y abrir unos ojos de\n\ncondenado, y siempre he notado que sólo\n\nhacen tantas contorsiones los que tienen algún\n\nsecreto. Yo sabía que erais corso, sabía que erais\n\ntaciturno, y algunas veces hablabais entre dientes de alguna historia de venganxa, y esto ocurre solamente en Italia, porque estas cosas están\n\nde moda en aquel país, pero en Francia el asesinato es de muy mal gusto, hay gendarmes\n\nque se ocupan de él, jueces que lo condenan y\n\ncadalsos que se ocupan de vengarlo.\n\nBertuccio cruzó las manos, y como al ejecutar\n\nestas diferentes evoluciones no había dejado su\n\nlinterna, la luz iluminó su rostro desencajado.\n\nMontecristo le examinó con la misma mirada\n\ncon que había examinado en Roma el suplicio\n\nde Andrés; luego, con un tono que hizo estremecer al pobre mayordomo, dijo:\n\n-Luego mintió el abate Busoni, cuando después de su viaje a Francia en 1829 os envió a mí\n\ncon una carta en la que me recomendaba vuestras buenas prendas. ¡Y bien!, voy a escribir al\n\nabate, le haré responsable de su protegido y sin\n\nduda sabré toda la historia de su asesinato. Solamente os advierto, señor Bertuccio, que cuando habito en un país estoy acostumbrado a conformarme con sus leyes, y que no tengo ganas\n\nde andar con problemas y enredos con la justicia de Francia.\n\n-¡Oh!, no hagáis eso, excelencia; os he servido\n\nfielmente, ¿no es verdad? -exclamó Bertuccio\n\ndesesperado-, siempre he sido hombre honrado, y he hecho todo el bien que he podido.\n\n-No digo lo contrario -replicó el conde-, pero\n\n¿por qué diablos estáis tan agitado? Esa es mala\n\nseñal; una conciencia pura no gone las mejillas\n\ntan pálidas...\n\n-Pero, señor conde -dijo vacilando Bertuccio-,\n\n¿no me habéis dicho vos mismo que el abate\n\nBusoni, que oyó mi confesión en las prisiones\n\nde Nimes, os había advertido al enviarme a\n\nvuestra casa, que tenía una acción sola que reprenderme?\n\n-Sí, pero como os dirigía a mí diciéndome que\n\nseríais un mayordomo excelente, creí que vuestro único delito había sido el robo.\n\n-¡Oh!, señor conde --exclamó Bertuccio, con\n\ndesprecio.\n\n-Porque como erais corso no pudisteis resistir\n\na la tentación de hacer una piel, como suele decirse en nuestro país, cuando al contrario, se le\n\ndeshace una.\n\n-¡Pues bien!, sí, excelencia; sí, mi buen señor,\n\nes cierto -exclamó Bertuccio, arrojándose a los\n\npies del conde-; sí, es una venganza, lo juro,\n\nsólo una venganza.\n\n-Comprendo, pero lo que no comprendo es\n\nque esta casa sea justamente la que os galvanice\n\nhasta tal punto.\n\n-Pero, señor, es muy natural -replicó Bertuccio-, puesto que la venganza fue ejecutada en\n\nesta misma casa.\n\n-¡Cómo! ¿Esta casa?\n\n-¡Oh!, excelencia, aún no era vuestra...\n\n-¿Pero de quién era? El portero nos ha dicho\n\nque del marqués de Saint-Meran. ¿Pero por qué\n\ndiablos teníais que vengaros del marqués de\n\nSaint-Meran?\n\n-¡Oh!, no era de él, señor, era de otro.\n\n-Vaya un encuentro extraño --dijo Montecristo, pareciendo ceder a sus reflexiones-, que os\n\nhalléis por casualidad, sin preparación alguna,\n\nen una casa donde ha pasado lo que os causa\n\ntan espantosos remordimientos.\n\n-Señor -dijo el mayordomo-, todo esto es debido a la fatalidad, estoy seguro. Primeró\n\ncompráis una casa justamente en Auteuil, esta\n\ncasa es la misma donde yo cometí el asesinato.\n\nBajáis al jardín, justamente por una escalera por\n\ndonde él bajó. Os detenéis justamente en el lugar donde él recibió el golpe. A dos pasos, debajo de ese plátano, estaba la fosa donde acababa de enterrar al niño. Todo eso no es casualidad, esto es la Providencia.\n\n-Pues bien. Veamos, señor corso, supongamos\n\nque sea la Providencia, yo supongo siempre lo\n\nque quiero, además, a los espíritus débiles es\n\npreciso concederles todo lo que deseen. Vamos,\n\nreunid vuestras ideas y contadme eso.\n\n-Solamente lo he contado una vez, señor, y\n\nfue al abate Busoni. Tales cosas -añadió Bertuccio moviendo la cabeza-, no se dicen más que\n\nbajo el sello de la confesión.\n\n-Entonces, mi querido Bertuccio -dijo el conde-, os agradará que os envíe a vuestro confesor. Con él os haréis cartujo o bernardo, y\n\nhablaréis de vuestros secretos. Pero yo tengo\n\nmiedo de un hombre\n\nque se asusta de semejantes fantasmas, no me\n\ngusta que mis servidores tengan miedo de pasearse por la noche en mi jardín; después, lo\n\nconfieso, me haría muy poca gracia la visita de\n\nalgún comisario de policía, porque, sabedlo,\n\nmaese Bertuccio, en Italia no se paga la justicia\n\nsi no se calla, pero en Francia no se la paga, al\n\ncontrario, sino cuando habla. ¡Diantre!, os creía\n\nun poco más corso, un gran contrabandista, un\n\nhábil mayordomo, pero veo que tenéis otras\n\ncuerdas en vuestro arco. ¡Señor Bertuccio,\n\nquedáis despedido!\n\n-¡Oh! ¡Señor, señor! -exclamó el mayordomo\n\naterrado ante esta amenaza-. ¡Oh!, si no se necesita más que eso para quedar a vuestro servicio, hablaré, lo diré todo, y si me separo de vos,\n\nserá para ir al cadalso!\n\n-Eso es diferente -dijo Montecristo-, pero si\n\nqueréis mentir, reflexionadlo, más vale que no\n\nme digáis nada.\n\n-¡No, señor!, os lo juro por la salvación de mi\n\nalma, os lo diré todo, porque el abate Busoni no\n\nha sabido más que una parte de mi secreto,\n\npero primero, os lo suplico, apartaos de ese\n\nplátano; mirad,la luna va a salir, y ahí colocado\n\ncomo estáis, envuelto en esa capa que me oculta vuestro cuerpo que se asemeja al del señor\n\nVillefort...\n\n-¡Cómo! -exclamó Montecristo-, es al señor de\n\nVillefort...\n\n-¿Le conocía acaso vuestra excelencia?\n\n-¿El antiguo procurador de Nimes?\n\n-Sí.\n\n-¿Que se casó con la hija del marqués de\n\nSaint-Meran?\n\n-Eso es.\n\n-¡Y que tenía la reputación del magistrado\n\nmás honrado, más severo, más rígido...!\n\n-Pues bien, señor -exclamó Bertuccio-, ese\n\nhombre de una reputación tan sólida a intachable. ..\n\n-¡Continuad!\n\n-¡Era un infame!\n\n-¡Bah! -dijo Montecristo-, eso es imposible.\n\n-Es la pura verdad.\n\n-¿Sí...? -dijo Montecristo-, ¿y tenéis pruebas\n\nde ello?\n\n-Tenía una, por lo menos.\n\n-¿Y la habéis perdido? ¡Sois bien torpe!\n\n-Sí, pero buscándola bien, podremos encontrarla.\n\n-¡Bien! ¡Bien!, ahora contadme eso, señor Bertuccio, porque os digo que realmente me va\n\ninteresando todo este asunto.\n\nY el conde, tarareando un aria de Lucia, se fue\n\na sentar en un banco, mientras que Bertuccio le\n\nseguía, reuniendo sus ideas.\n\nBertuccio permaneció en pie delante del conde.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.2549895607823657,
+                "row_normalized_weight": 0.2549895607823657
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.7450104392176343,
+                "row_normalized_weight": 0.7450104392176343
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.05409172206624386,
+                "row_normalized_weight": 0.16306886923840036
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.005639558403174655,
+                "row_normalized_weight": 0.017001426034899937
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.0,
+                "row_normalized_weight": 0.0
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.2719796237569661,
+                "row_normalized_weight": 0.8199297047266997
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0099",
+      "rank": 10,
+      "score": 0.7071067811865476,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "Capítulo noveno: (parte 2/10) | v2: bloques EPUB 23341-23455",
+      "text": "-Querida Valentina -dijo el joven-, demasiado\n\nconocéis mi amor para que os hable de él, y sin\n\nembargo, siempre que os veo tengo necesidad\n\nde deciros que os adoro, a fin de que el eco de\n\nmis propias palabras me acaricie dulcemente el\n\ncorazón cuando dejo de veros. Ahora os doy\n\nmil gracias por vuestra dulce reconvención, la\n\ncual me prueba que pensabais en mí. ¿Queríais\n\nsaber la causa de mi tardanza y el motivo de mi\n\ndisfraz? Pues bien, voy a decírosla, y espero\n\nque me excusaréis. Me he establecido.\n\n-¿Establecido...? ¿Qué queréis decir, Maximiliano? ¿Y somos bastante dichosos para que\n\nhabléis de lo que nos concierne con ese tono de\n\nbroma?\n\n-¡Oh! Dios me libre --dijo el joven- de bromear\n\ncon lo que decidirá de mi suerte. Pero, fatigado\n\nde ser un corredor de campos, y un escalador\n\nde paredes, espantado de la idea que me hicisteis abrigar la otra tarde de que vuestro progenitor me haría juzgar un día como ladrón, lo\n\ncual comprometería el honor del ejército\n\nfrancés, no menos espantado de la posibilidad\n\nde que se asombren de ver eternamente rondar\n\nalrededor de este terreno, donde no hay la menor ciudadela que sitiar o el más pequeño bloqueo que defender, a un capitán de spahis, me\n\nhe hecho hortelano, y adoptado el traje de mi\n\nprofesión.\n\n-Bueno, ¡qué locura!\n\n-Al contrario, es la idea más feliz que he tenido en toda mi vida, porque al menos nos deja\n\nen toda seguridad.\n\n-Veamos, explicaos.\n\n-Pues bien. Fui a buscar al propietario de esta\n\nhuerta, el alquiler con los antiguos inquilinos\n\nhabía concluido, y yo se la alquilé de nuevo.\n\nToda esta alfalfa me pertenece, Valentina. Nada\n\nme prohíbe que yo haga construir una cabaña\n\naquí cerca, y viva de aquí en adelante a veinte\n\npasos de vos. ¡Oh!, no puedo contener mi alegría y mi felicidad. ¿Comprendéis, Valentina, que\n\nse puedan pagar estas cosas? Es imposible, ¿no\n\nes verdad? ¡Pues bien!, toda esta felicidad, toda\n\nesta dicha, toda esta alegría, por las que yo\n\nhubiera dado diez años de mi vida, me cuestan,\n\n¿no adivináis cuánto...? Así, pues, ya lo veis. De\n\naquí en adelante no hay que temer. Estoy aquí\n\nen mi casa, puedo poner una escala apoyada\n\ncontra mí tapia, y mirar por encima, y sin temor\n\nde que venga una patrulla a incomodarme,\n\ntengo derecho a deciros que os amo, mientras\n\nno se resienta vuestro orgullo de oír salir esa\n\npalabra de la boca de un pobre jornalero con\n\nuna gorra y una blusa.\n\nValentina dejó escapar un ligero grito de sorpresa, y luego, de repente, dijo con tristeza, y\n\ncomo si una nube hubiese velado el rayo de sol\n\nque iluminaba su corazón:\n\n-¡Ay!, Maximiliano, ahora seremos demasiado\n\nlibres. Nuestra felicidad nos hará tentar a Dios.\n\nAbusaremos de nuestra seguridad, y nuestra\n\nseguridad nos perderá.\n\n-¿Podéis decirme eso, amiga mía, a mí, que\n\ndesde que os conozco os doy pruebas de que he\n\nsubordinado mis pensamientos y mi vida a\n\nvuestra vida y vuestros pensamientos? ¿Quién\n\nos ha dado confianza en mí? Mi honor, ¿no es\n\nasí? Cuando me dijisteis que un vago instinto\n\nos aseguraba que corríais algún peligro, todo\n\nmi anhelo fue serviros, sin pedir otro galardón\n\nmás que la felicidad de serviros. ¿Desde este\n\ntiempo os he dado ocasión con una palabra, con\n\nuna seña, de arrepentiros por haberme preferido a los que hubieran sido felices en morir por\n\nvos? Me dijisteis, pobre niña, que estabais prometida al señor Franz d'Epinay, que vuestro\n\npadre había decidido esta alianza, es decir, que\n\nera segura, porque todo lo que quiere el señor\n\nde Villefort se realiza de un modo infalible.\n\nPues bien, he permanecido en la sombra, esperando, no de mi voluntad ni de la vuestra, sino\n\nde los sucesos de la providencia de Dios, y sin\n\nembargo, me amabais. Tuvisteis piedad de mí,\n\nValentina, y vos misma me lo habéis dicho.\n\nGracias por esa dulce palabra, que no os pido\n\nsino que me la repitáis de vez en cuando, y que\n\nhará que me olvide de todo lo demás.\n\n-Y eso es lo que os ha animado, Maximiliano,\n\ny eso mismo me proporciona una vida dulce y\n\ndesgraciada hasta tal punto que me pregunto a\n\nveces qué es lo que vale más para mí, sí el pesar\n\nque me causaba antes el rigor de mi madrastra\n\ny su ciega preferencia a su hijo, o la felicidad\n\nllena de peligros que experimento al veros.\n\n-¡De peligros! -exclamó Maximiliano-, ¿sois\n\ncapaz de decir una palabra tan dura y tan injusta? ¿Habéis visto nunca un esclavo más sumiso\n\nque yo? Me habéis permitido algunas veces la\n\npalabra, Valentina, pero me habéis prohibido\n\nseguiros. He obedecido. Desde que encontré un\n\nmedio para penetrar en esta huerta, para hablaros a través de esta puerta, de estar, en fin, tan\n\ncerca de vos sin veros, ¿os he pedido alguna\n\nvez que me deis vuestra mano a través de esta\n\nvalla? ¿He intentado siquiera saltar esta tapia,\n\nridículo obstáculo para mi juventud y mi fuerza? Nunca me he quejado de vuestro rigor,\n\nnunca os he manifestado en voz alta un deseo.\n\nHe sido fiel a mi palabra, como un caballero de\n\nlos tiempos pasados. Confesad eso al menos\n\npara que no os crea injusta.\n\n-Tenéis razón -dijo Valentina pasando por entre dos tablas el extremo de los lindos dedos,\n\nsobre los cuales aplicó los labios Maximiliano-.\n\nEs verdad que sois un amigo honrado. Pero, en\n\nfin, vos no habéis obrado sino por vuestro propio interés, mi querido Maximiliano. Bien sabíais que el día en que el esclavo fuese exigente\n\nlo perdería todo. Me prometisteis la amistad de\n\nun hermano, a mí, a quien mi padre olvida, a\n\nquien mi madrastra persigue, y que no tengo\n\npor consuelo más que un anciano, inmóvil,\n\nmudo, helado, cuya mano no puede estrechar\n\nla mía, cuya mirada sola puede hablarme, y\n\ncuyo corazón late sin duda por mí con un resto\n\nde calor. Amarga ironía de la suerte que me\n\nhace enemiga o víctima de todos los que son\n\nmás fuertes que yo, y que me da un cadáver\n\npor único sostén y amigo. ¡Oh! ¡Maximiliano,\n\nMaximiliano, soy muy desgraciada, y hacéis\n\nbien en amarme por mí y no por vos!",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 0,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.30889540099183616,
+                "row_normalized_weight": 0.30889540099183616
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.6911045990081638,
+                "row_normalized_weight": 0.6911045990081638
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.13675428357282346,
+                "row_normalized_weight": 0.44806711200154004
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.0,
+                "row_normalized_weight": 0.0
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.00046316403137469094,
+                "row_normalized_weight": 0.0015175288444294818
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.16799192820099024,
+                "row_normalized_weight": 0.5504153591540305
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sha256_corpus": "b741c1a513e9a15b7ca7b4f81d0df34bff2265276bb9011acd496c609fbc1fed",
+  "sha256_normalizador": "88415ea44047f29c5a024bd7e613116c529847e066421750bd31bcede6822d56",
+  "modelo": "core_news_sm",
+  "modelo_version": "3.8.0",
+  "spacy": "3.8.16"
+}

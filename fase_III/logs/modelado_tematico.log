@@ -1,0 +1,26 @@
+2026-12-09 06:56:16,074 | INFO | Embeddings reutilizados de Tarea A: shape=(300, 384), checkpoint=intfloat/multilingual-e5-small.
+2026-12-09 06:56:16,164 | INFO | Vocabulario de referencia común: 27686 tipos únicos, 303200 tokens totales en 300 documentos.
+2026-12-09 06:56:16,175 | INFO | Gensim no disponible en el entorno; usando implementación exacta Röder et al. (2015) / Palmetto.
+2026-12-09 06:56:17,075 | INFO | Coherencia calculada (implementación Röder et al. 2015): c_v=0.2383, c_npmi=-0.2481.
+2026-12-09 06:56:26,607 | INFO | BT01 completado en 0.58s | min_cluster_size=10, min_samples=5 | temas=15, outliers=59 (19.67%).
+2026-12-09 06:56:26,635 | INFO | Gensim no disponible en el entorno; usando implementación exacta Röder et al. (2015) / Palmetto.
+2026-12-09 06:56:28,014 | INFO | Coherencia calculada (implementación Röder et al. 2015): c_v=0.4809, c_npmi=-0.1980.
+2026-12-09 06:56:28,535 | INFO | BT02 completado en 0.52s | min_cluster_size=20, min_samples=5 | temas=6, outliers=77 (25.67%).
+2026-12-09 06:56:28,559 | INFO | Gensim no disponible en el entorno; usando implementación exacta Röder et al. (2015) / Palmetto.
+2026-12-09 06:56:29,669 | INFO | Coherencia calculada (implementación Röder et al. 2015): c_v=0.3865, c_npmi=-0.1224.
+2026-12-09 06:57:00,732 | INFO | Embeddings reutilizados de Tarea A: shape=(300, 384), checkpoint=intfloat/multilingual-e5-small.
+2026-12-09 06:57:00,813 | INFO | Vocabulario de referencia común: 27686 tipos únicos, 303200 tokens totales en 300 documentos.
+2026-12-09 06:57:00,818 | INFO | Gensim no disponible en el entorno; usando implementación exacta Röder et al. (2015) / Palmetto.
+2026-12-09 06:57:01,733 | INFO | Coherencia calculada (implementación Röder et al. 2015): c_v=0.2383, c_npmi=-0.2481.
+2026-12-09 06:57:10,079 | INFO | BT01 completado en 0.56s | min_cluster_size=10, min_samples=5 | temas=15, outliers=59 (19.67%).
+2026-12-09 06:57:10,106 | INFO | Gensim no disponible en el entorno; usando implementación exacta Röder et al. (2015) / Palmetto.
+2026-12-09 06:57:11,470 | INFO | Coherencia calculada (implementación Röder et al. 2015): c_v=0.4809, c_npmi=-0.1980.
+2026-12-09 06:57:12,015 | INFO | BT02 completado en 0.54s | min_cluster_size=20, min_samples=5 | temas=6, outliers=77 (25.67%).
+2026-12-09 06:57:12,034 | INFO | Gensim no disponible en el entorno; usando implementación exacta Röder et al. (2015) / Palmetto.
+2026-12-09 06:57:13,174 | INFO | Coherencia calculada (implementación Röder et al. 2015): c_v=0.3865, c_npmi=-0.1224.
+2026-12-09 06:57:13,188 | INFO | === TABLA COMPARATIVA DE MODELADO TEMÁTICO ===
+2026-12-09 06:57:13,188 | INFO | LDA    | topics=2  | eligible=2  | C_v=0.2383   | NPMI=-0.2481  | div=0.8500   | outliers=N/A
+2026-12-09 06:57:13,188 | INFO | NMF    | topics=4  | eligible=0  | C_v=N/A      | NPMI=N/A      | div=N/A      | outliers=N/A
+2026-12-09 06:57:13,188 | INFO | BT01   | topics=15 | eligible=15 | C_v=0.4809   | NPMI=-0.1980  | div=0.9667   | outliers=0.1967
+2026-12-09 06:57:13,188 | INFO | BT02   | topics=6  | eligible=6  | C_v=0.3865   | NPMI=-0.1224  | div=0.9000   | outliers=0.2567
+2026-12-09 06:57:13,188 | INFO | Ejecución completada en 12.47s.

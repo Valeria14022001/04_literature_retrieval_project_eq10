@@ -1,0 +1,301 @@
+document_id	title	author	umap_x	umap_y	BT01_topic	BT02_topic
+F0001	Al faro	Virginia Woolf	-1.445013	2.333601	0	3
+F0002	Al faro	Virginia Woolf	-1.420324	2.475200	0	3
+F0003	Al faro	Virginia Woolf	-1.104598	2.551617	0	3
+F0004	Al faro	Virginia Woolf	-1.431238	2.294926	0	3
+F0005	Al faro	Virginia Woolf	-1.357748	2.481959	0	3
+F0006	Al faro	Virginia Woolf	-1.406548	2.484136	0	3
+F0007	Al faro	Virginia Woolf	-1.437300	2.490815	0	3
+F0008	Al faro	Virginia Woolf	-1.501916	2.524782	0	3
+F0009	Bola de sebo	Guy de Maupassant	-0.604683	3.428195	6	1
+F0010	Bola de sebo	Guy de Maupassant	-0.716827	3.800440	6	1
+F0011	Bola de sebo	Guy de Maupassant	-0.809041	3.738663	6	1
+F0012	Bola de sebo	Guy de Maupassant	-0.731472	3.810429	6	1
+F0013	Candido o el optimismo	Voltaire	1.748755	8.213762	-1	-1
+F0014	Candido o el optimismo	Voltaire	1.744250	8.276910	-1	-1
+F0015	Candido o el optimismo	Voltaire	1.769320	8.236567	-1	-1
+F0016	Candido o el optimismo	Voltaire	1.659088	8.328228	-1	-1
+F0017	Candido o el optimismo	Voltaire	1.628753	8.207555	-1	-1
+F0018	Candido o el optimismo	Voltaire	1.690425	8.305653	-1	-1
+F0019	Candido o el optimismo	Voltaire	1.638547	8.339217	-1	-1
+F0020	Candido o el optimismo	Voltaire	1.756270	8.246125	-1	-1
+F0021	El crimen y el castigo	Fiódor Dostoyevski	8.068310	-2.851301	8	-1
+F0022	El crimen y el castigo	Fiódor Dostoyevski	8.316129	-2.889199	8	-1
+F0023	El crimen y el castigo	Fiódor Dostoyevski	8.157621	-2.845085	8	-1
+F0024	El crimen y el castigo	Fiódor Dostoyevski	8.184897	-2.748511	8	-1
+F0025	El crimen y el castigo	Fiódor Dostoyevski	8.407077	-2.955819	8	-1
+F0026	El crimen y el castigo	Fiódor Dostoyevski	7.935106	-2.729451	8	-1
+F0027	El crimen y el castigo	Fiódor Dostoyevski	8.259573	-2.896965	8	-1
+F0028	El crimen y el castigo	Fiódor Dostoyevski	8.259838	-2.765251	8	-1
+F0029	El crimen y el castigo	Fiódor Dostoyevski	8.220828	-2.966994	8	-1
+F0030	El crimen y el castigo	Fiódor Dostoyevski	8.268421	-2.834991	8	-1
+F0031	El crimen y el castigo	Fiódor Dostoyevski	8.026859	-2.945355	8	-1
+F0032	El crimen y el castigo	Fiódor Dostoyevski	8.106314	-2.844520	8	-1
+F0033	El crimen y el castigo	Fiódor Dostoyevski	8.193702	-2.685764	8	-1
+F0034	El crimen y el castigo	Fiódor Dostoyevski	8.139464	-2.950086	8	-1
+F0035	El crimen y el castigo	Fiódor Dostoyevski	8.295259	-2.851696	8	-1
+F0036	Cumbres Borrascosas	Emily Brontë	-1.348672	-0.464235	11	2
+F0037	Cumbres Borrascosas	Emily Brontë	-1.375602	-0.405611	11	2
+F0038	Cumbres Borrascosas	Emily Brontë	-1.269037	-0.068443	11	2
+F0039	Cumbres Borrascosas	Emily Brontë	-1.444835	-0.548705	11	2
+F0040	Cumbres Borrascosas	Emily Brontë	-1.294441	-0.451162	11	2
+F0041	Cumbres Borrascosas	Emily Brontë	-1.405565	-0.433757	11	2
+F0042	Cumbres Borrascosas	Emily Brontë	-1.490255	-0.568677	11	2
+F0043	Cumbres Borrascosas	Emily Brontë	-1.466724	-0.543203	11	2
+F0044	Cumbres Borrascosas	Emily Brontë	-1.443863	-0.576820	11	2
+F0045	Cumbres Borrascosas	Emily Brontë	-1.485024	-0.517432	11	2
+F0046	David Copperfield	Charles Dickens	-2.333580	0.740772	3	5
+F0047	David Copperfield	Charles Dickens	-2.392046	0.731394	3	5
+F0048	David Copperfield	Charles Dickens	-2.409193	0.683856	3	5
+F0049	David Copperfield	Charles Dickens	-2.053929	0.630584	3	5
+F0050	David Copperfield	Charles Dickens	-2.268929	0.965899	3	5
+F0051	David Copperfield	Charles Dickens	-1.982107	0.992199	3	5
+F0052	David Copperfield	Charles Dickens	-1.996443	0.672205	3	5
+F0053	David Copperfield	Charles Dickens	-2.310248	0.619841	3	5
+F0054	David Copperfield	Charles Dickens	-2.007953	0.752205	3	5
+F0055	David Copperfield	Charles Dickens	-1.766055	0.510749	3	5
+F0056	David Copperfield	Charles Dickens	-1.952085	0.647319	3	5
+F0057	David Copperfield	Charles Dickens	-2.481832	1.282790	3	5
+F0058	David Copperfield	Charles Dickens	-2.237818	0.924312	3	5
+F0059	David Copperfield	Charles Dickens	-2.412637	0.711560	3	5
+F0060	David Copperfield	Charles Dickens	-1.684403	0.809155	3	5
+F0061	David Copperfield	Charles Dickens	-2.159761	1.004153	3	5
+F0062	David Copperfield	Charles Dickens	-1.867551	0.630311	3	5
+F0063	David Copperfield	Charles Dickens	-1.844954	0.578852	3	5
+F0064	David Copperfield	Charles Dickens	-2.425794	1.229898	3	5
+F0065	David Copperfield	Charles Dickens	-2.515128	1.120014	3	5
+F0066	De la Tierra a la Luna	Julio Verne	1.258763	1.652837	-1	-1
+F0067	De la Tierra a la Luna	Julio Verne	1.144141	1.751113	-1	-1
+F0068	De la Tierra a la Luna	Julio Verne	1.259587	1.395313	-1	-1
+F0069	De la Tierra a la Luna	Julio Verne	1.239808	1.580768	-1	-1
+F0070	De la Tierra a la Luna	Julio Verne	1.212175	1.408000	-1	-1
+F0071	De la Tierra a la Luna	Julio Verne	1.146813	1.717611	-1	-1
+F0072	De la Tierra a la Luna	Julio Verne	1.265740	1.501784	-1	-1
+F0073	De la Tierra a la Luna	Julio Verne	1.216214	1.525304	-1	-1
+F0074	Drácula	Bram Stoker	-0.363350	2.863866	1	1
+F0075	Drácula	Bram Stoker	-0.384688	2.815017	1	1
+F0076	Drácula	Bram Stoker	-0.782150	0.305269	4	2
+F0077	Drácula	Bram Stoker	-2.821357	-0.286059	12	-1
+F0078	Drácula	Bram Stoker	-3.043976	-0.631714	12	-1
+F0079	Drácula	Bram Stoker	-3.002910	-0.590100	12	-1
+F0080	Drácula	Bram Stoker	-2.923534	-0.498122	12	-1
+F0081	Drácula	Bram Stoker	-2.921024	-0.727111	12	-1
+F0082	Drácula	Bram Stoker	-2.928931	-0.525053	12	-1
+F0083	Drácula	Bram Stoker	-2.826078	-0.400563	12	-1
+F0084	Drácula	Bram Stoker	-2.996325	-0.602258	12	-1
+F0085	Drácula	Bram Stoker	-0.088076	2.175614	1	1
+F0086	Drácula	Bram Stoker	-3.065677	-0.659890	12	-1
+F0087	Drácula	Bram Stoker	-3.052453	-0.547212	12	-1
+F0088	El caballero Carmelo	Abraham Valdelomar	1.516805	4.741746	10	0
+F0089	El caballero Carmelo	Abraham Valdelomar	1.499163	4.763022	10	0
+F0090	El conde de Montecristo	Alejandro Dumas	0.027512	5.957639	5	0
+F0091	El conde de Montecristo	Alejandro Dumas	0.022699	6.459174	5	0
+F0092	El conde de Montecristo	Alejandro Dumas	0.716310	5.557647	-1	0
+F0093	El conde de Montecristo	Alejandro Dumas	0.774099	5.342023	-1	0
+F0094	El conde de Montecristo	Alejandro Dumas	-0.183662	5.978081	5	0
+F0095	El conde de Montecristo	Alejandro Dumas	1.719240	4.328617	-1	0
+F0096	El conde de Montecristo	Alejandro Dumas	0.480632	6.095503	5	0
+F0097	El conde de Montecristo	Alejandro Dumas	0.055576	6.220200	5	0
+F0098	El conde de Montecristo	Alejandro Dumas	-0.120010	6.275190	5	0
+F0099	El conde de Montecristo	Alejandro Dumas	0.141285	6.703414	5	0
+F0100	El conde de Montecristo	Alejandro Dumas	0.138925	6.632196	5	0
+F0101	El conde de Montecristo	Alejandro Dumas	0.146624	6.616797	5	0
+F0102	El conde de Montecristo	Alejandro Dumas	0.153569	6.633768	5	0
+F0103	El conde de Montecristo	Alejandro Dumas	0.136181	6.536158	5	0
+F0104	El conde de Montecristo	Alejandro Dumas	0.093476	6.319303	5	0
+F0105	El conde de Montecristo	Alejandro Dumas	0.181044	6.262940	5	0
+F0106	El conde de Montecristo	Alejandro Dumas	-0.070674	6.484590	5	0
+F0107	El conde de Montecristo	Alejandro Dumas	0.200657	6.745605	5	0
+F0108	El conde de Montecristo	Alejandro Dumas	-0.035179	6.461307	5	0
+F0109	El conde de Montecristo	Alejandro Dumas	-0.011382	6.685833	5	0
+F0110	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson	-0.902671	-1.481970	-1	-1
+F0111	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson	-0.963672	-1.472011	-1	-1
+F0112	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson	-1.016352	-1.577239	-1	-1
+F0113	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson	-0.845839	-1.618326	-1	-1
+F0114	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson	-1.124353	-1.400753	-1	-1
+F0115	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson	-0.852520	-1.525119	-1	-1
+F0116	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson	-0.698199	-1.370211	-1	-1
+F0117	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson	-0.788895	-1.582625	-1	-1
+F0118	El Horla	Guy de Maupassant	0.274017	3.122699	1	1
+F0119	El Horla	Guy de Maupassant	0.138528	2.718159	1	1
+F0120	Hermann Hesse - El lobo estepario	Hermann Hesse	0.329777	3.336114	1	1
+F0121	Hermann Hesse - El lobo estepario	Hermann Hesse	-0.004876	2.661765	1	1
+F0122	Hermann Hesse - El lobo estepario	Hermann Hesse	-0.200708	2.920018	1	1
+F0123	Hermann Hesse - El lobo estepario	Hermann Hesse	0.032497	2.848375	1	1
+F0124	Hermann Hesse - El lobo estepario	Hermann Hesse	0.164131	3.109084	1	1
+F0125	Hermann Hesse - El lobo estepario	Hermann Hesse	0.190564	3.363853	1	1
+F0126	Hermann Hesse - El lobo estepario	Hermann Hesse	-0.188054	3.007164	1	1
+F0127	Hermann Hesse - El lobo estepario	Hermann Hesse	0.234501	3.116020	1	1
+F0128	El principito	Antoine de Saint-Exupéry	0.315394	2.522738	1	1
+F0129	El principito	Antoine de Saint-Exupéry	0.320172	2.500887	1	1
+F0130	El principito	Antoine de Saint-Exupéry	0.292576	2.400345	1	1
+F0131	El principito	Antoine de Saint-Exupéry	0.271739	2.572704	1	1
+F0132	El proceso	Franz Kafka	3.353401	-0.729870	-1	-1
+F0133	El proceso	Franz Kafka	3.269737	-0.648426	-1	-1
+F0134	El proceso	Franz Kafka	3.363659	-0.741257	-1	-1
+F0135	El proceso	Franz Kafka	3.233928	-0.599179	-1	-1
+F0136	El proceso	Franz Kafka	3.205507	-0.576729	-1	-1
+F0137	El proceso	Franz Kafka	3.269363	-0.648428	-1	-1
+F0138	El proceso	Franz Kafka	3.312580	-0.690295	-1	-1
+F0139	El proceso	Franz Kafka	3.202175	-0.580541	-1	-1
+F0140	El sabueso de los Baskerville	Arthur Conan Doyle	-0.641963	-0.149388	4	2
+F0141	El sabueso de los Baskerville	Arthur Conan Doyle	-0.554121	-0.155276	4	2
+F0142	El sabueso de los Baskerville	Arthur Conan Doyle	-0.523315	-0.159548	4	2
+F0143	El sabueso de los Baskerville	Arthur Conan Doyle	-0.671932	0.027490	4	2
+F0144	El sabueso de los Baskerville	Arthur Conan Doyle	-0.564827	-0.055036	4	2
+F0145	El sabueso de los Baskerville	Arthur Conan Doyle	-0.551834	0.114808	4	2
+F0146	El sabueso de los Baskerville	Arthur Conan Doyle	-0.442122	-0.012000	4	2
+F0147	El sabueso de los Baskerville	Arthur Conan Doyle	-0.442793	-0.198742	4	2
+F0148	El Sombrero de Tres Picos	Pedro Antonio de Alarcón	1.012013	5.359300	-1	0
+F0149	El Sombrero de Tres Picos	Pedro Antonio de Alarcón	1.464145	5.606207	7	0
+F0150	El Sombrero de Tres Picos	Pedro Antonio de Alarcón	1.345758	5.821571	7	0
+F0151	El Sombrero de Tres Picos	Pedro Antonio de Alarcón	1.198530	5.761147	7	0
+F0152	El Sombrero de Tres Picos	Pedro Antonio de Alarcón	1.368886	5.676287	7	0
+F0153	El Sombrero de Tres Picos	Pedro Antonio de Alarcón	1.290776	5.772540	7	0
+F0154	El Sombrero de Tres Picos	Pedro Antonio de Alarcón	1.219804	5.831362	7	0
+F0155	El Sombrero de Tres Picos	Pedro Antonio de Alarcón	1.311341	5.721004	7	0
+F0156	El tulipán negro	Alejandro Dumas	-1.457377	6.006252	2	4
+F0157	El tulipán negro	Alejandro Dumas	-1.397292	5.274307	2	4
+F0158	El tulipán negro	Alejandro Dumas	-1.417634	5.274683	2	4
+F0159	El tulipán negro	Alejandro Dumas	-1.470464	5.298966	2	4
+F0160	El tulipán negro	Alejandro Dumas	-1.455495	5.264140	2	4
+F0161	El tulipán negro	Alejandro Dumas	-1.403624	5.292890	2	4
+F0162	El tulipán negro	Alejandro Dumas	-1.416559	5.318487	2	4
+F0163	El tulipán negro	Alejandro Dumas	-1.471889	5.509233	2	4
+F0164	Frankenstein	Mary Shelley	0.041822	2.378183	1	1
+F0165	Frankenstein	Mary Shelley	-0.227559	1.820200	1	1
+F0166	Frankenstein	Mary Shelley	-0.184146	1.987203	1	1
+F0167	Frankenstein	Mary Shelley	-0.431036	2.362771	1	1
+F0168	Frankenstein	Mary Shelley	-0.144610	2.279498	1	1
+F0169	Frankenstein	Mary Shelley	-0.239087	2.266337	1	1
+F0170	Frankenstein	Mary Shelley	-0.266734	1.774234	1	1
+F0171	Frankenstein	Mary Shelley	-0.053031	2.042387	1	1
+F0172	La corza blanca	Gustavo Adolfo Bécquer	1.573410	5.270967	10	0
+F0173	La corza blanca	Gustavo Adolfo Bécquer	1.220381	4.859451	10	0
+F0174	La isla del tesoro	Robert Louis Stevenson	0.227373	0.818594	-1	2
+F0175	La isla del tesoro	Robert Louis Stevenson	0.228253	0.959785	-1	2
+F0176	La isla del tesoro	Robert Louis Stevenson	0.383842	1.041120	-1	2
+F0177	La isla del tesoro	Robert Louis Stevenson	0.423753	0.790277	-1	2
+F0178	La isla del tesoro	Robert Louis Stevenson	0.374987	0.833344	-1	2
+F0179	La isla del tesoro	Robert Louis Stevenson	0.312447	0.859320	-1	2
+F0180	La isla del tesoro	Robert Louis Stevenson	0.328555	0.853958	-1	2
+F0181	La isla del tesoro	Robert Louis Stevenson	0.269964	0.958438	-1	2
+F0182	La metamorfosis	Franz Kafka	7.073402	4.778046	-1	-1
+F0183	La metamorfosis	Franz Kafka	6.981833	4.679495	-1	-1
+F0184	La metamorfosis	Franz Kafka	7.079481	4.821954	-1	-1
+F0185	La metamorfosis	Franz Kafka	7.099735	4.797623	-1	-1
+F0186	La metamorfosis	Franz Kafka	7.107868	4.814150	-1	-1
+F0187	La metamorfosis	Franz Kafka	7.095091	4.802062	-1	-1
+F0188	La metamorfosis	Franz Kafka	7.029713	4.734060	-1	-1
+F0189	Las aventuras de un cadaver	Robert Louis Stevenson	-0.643982	0.687098	4	2
+F0190	Las aventuras de un cadaver	Robert Louis Stevenson	-0.803177	0.795112	4	2
+F0191	Las aventuras de un cadaver	Robert Louis Stevenson	-0.867820	0.705461	4	2
+F0192	Las aventuras de un cadaver	Robert Louis Stevenson	-0.918539	0.597671	4	2
+F0193	Las aventuras de un cadaver	Robert Louis Stevenson	-0.990652	0.584916	4	2
+F0194	Las aventuras de un cadaver	Robert Louis Stevenson	-0.681696	0.647769	4	2
+F0195	Las aventuras de un cadaver	Robert Louis Stevenson	-0.631624	0.736047	4	2
+F0196	Las aventuras de un cadaver	Robert Louis Stevenson	-0.660235	0.750907	4	2
+F0301	Los pazos de Ulloa	Emilia Pardo Bazán	1.623492	5.072281	10	0
+F0302	Los pazos de Ulloa	Emilia Pardo Bazán	1.767459	5.101489	10	0
+F0199	Los pazos de Ulloa	Emilia Pardo Bazán	1.852514	5.179074	10	0
+F0200	Los pazos de Ulloa	Emilia Pardo Bazán	1.834727	5.208721	10	0
+F0201	Los pazos de Ulloa	Emilia Pardo Bazán	1.973830	5.074345	10	0
+F0202	Los pazos de Ulloa	Emilia Pardo Bazán	2.026421	4.974289	10	0
+F0203	Los pazos de Ulloa	Emilia Pardo Bazán	1.838019	4.865020	10	0
+F0204	Los pazos de Ulloa	Emilia Pardo Bazán	1.956697	4.936943	10	0
+F0205	Los pazos de Ulloa	Emilia Pardo Bazán	1.967935	5.034115	10	0
+F0206	Los tres mosqueteros	Alejandro Dumas	-1.777391	6.802716	2	4
+F0207	Los tres mosqueteros	Alejandro Dumas	-1.631420	6.993109	2	4
+F0208	Los tres mosqueteros	Alejandro Dumas	-2.042393	6.977837	2	4
+F0209	Los tres mosqueteros	Alejandro Dumas	1.181891	3.603627	9	0
+F0210	Los tres mosqueteros	Alejandro Dumas	-1.721579	7.051204	2	4
+F0211	Los tres mosqueteros	Alejandro Dumas	-1.874539	6.758199	2	4
+F0212	Los tres mosqueteros	Alejandro Dumas	-1.733050	6.683763	2	4
+F0213	Los tres mosqueteros	Alejandro Dumas	-1.695918	6.843734	2	4
+F0214	Los tres mosqueteros	Alejandro Dumas	-1.852689	6.835447	2	4
+F0215	Los tres mosqueteros	Alejandro Dumas	-2.004166	6.921317	2	4
+F0216	Los tres mosqueteros	Alejandro Dumas	-1.933647	6.570385	2	4
+F0217	Los tres mosqueteros	Alejandro Dumas	-1.907353	6.867843	2	4
+F0218	Los tres mosqueteros	Alejandro Dumas	-1.926532	6.852130	2	4
+F0219	Los tres mosqueteros	Alejandro Dumas	-1.996102	6.707598	2	4
+F0220	Los tres mosqueteros	Alejandro Dumas	-1.069016	1.969038	-1	-1
+F0221	Los tres mosqueteros	Alejandro Dumas	-0.755106	2.078827	-1	1
+F0222	Los tres mosqueteros	Alejandro Dumas	-1.990086	6.663920	2	4
+F0223	Los tres mosqueteros	Alejandro Dumas	-1.908956	6.922950	2	4
+F0224	Madame Bovary	Gustave Flaubert	-0.411874	4.093561	6	1
+F0225	Madame Bovary	Gustave Flaubert	-0.372278	4.176815	6	1
+F0226	Madame Bovary	Gustave Flaubert	-0.454073	4.197732	6	1
+F0227	Madame Bovary	Gustave Flaubert	-0.515256	4.325937	6	1
+F0228	Madame Bovary	Gustave Flaubert	-0.449842	4.244179	6	1
+F0229	Madame Bovary	Gustave Flaubert	-0.663338	4.253897	6	1
+F0230	Madame Bovary	Gustave Flaubert	-0.194820	4.287682	6	1
+F0231	Madame Bovary	Gustave Flaubert	-0.575157	4.316192	6	1
+F0232	Madame Bovary	Gustave Flaubert	-0.521109	4.279394	6	1
+F0233	Madame Bovary	Gustave Flaubert	-0.650633	4.429924	6	1
+F0234	Misericordia	Benito Pérez Galdós	1.860020	5.979626	7	0
+F0235	Misericordia	Benito Pérez Galdós	1.896590	5.870206	7	0
+F0236	Misericordia	Benito Pérez Galdós	1.723619	6.034342	7	0
+F0237	Misericordia	Benito Pérez Galdós	1.761205	6.009276	7	0
+F0238	Misericordia	Benito Pérez Galdós	1.963071	6.078118	7	0
+F0239	Misericordia	Benito Pérez Galdós	1.880474	5.813087	7	0
+F0240	Misericordia	Benito Pérez Galdós	1.748695	5.903432	7	0
+F0241	Misericordia	Benito Pérez Galdós	1.893376	6.052989	7	0
+F0242	Mujercitas	Louisa May Alcott	-3.003991	1.557397	0	3
+F0243	Mujercitas	Louisa May Alcott	-2.866170	1.610249	0	3
+F0244	Mujercitas	Louisa May Alcott	-2.931569	1.657623	0	3
+F0245	Mujercitas	Louisa May Alcott	-1.842090	2.066601	0	3
+F0246	Mujercitas	Louisa May Alcott	-2.762965	2.001034	0	3
+F0247	Mujercitas	Louisa May Alcott	-3.198956	1.655658	0	3
+F0248	Mujercitas	Louisa May Alcott	-2.938478	1.935386	0	3
+F0249	Mujercitas	Louisa May Alcott	-3.160840	1.840269	0	3
+F0250	Mujercitas	Louisa May Alcott	-3.147235	1.724867	0	3
+F0251	Mujercitas	Louisa May Alcott	-2.776583	1.641728	0	3
+F0252	Mujercitas	Louisa May Alcott	-3.152334	1.852700	0	3
+F0253	Mujercitas	Louisa May Alcott	-2.887391	1.974072	0	3
+F0254	Mujercitas	Louisa May Alcott	-3.139872	1.672971	0	3
+F0255	Mujercitas	Louisa May Alcott	-3.059972	2.002917	0	3
+F0256	Mujercitas	Louisa May Alcott	-3.058129	1.843104	0	3
+F0257	Mujercitas	Louisa May Alcott	-2.921555	1.516408	0	3
+F0258	Pepita Jiménez	Juan Valera	2.512777	5.934993	13	0
+F0259	Pepita Jiménez	Juan Valera	2.627714	5.825850	13	0
+F0260	Pepita Jiménez	Juan Valera	2.694522	5.619942	13	0
+F0261	Pepita Jiménez	Juan Valera	2.572680	5.757550	13	0
+F0262	Pepita Jiménez	Juan Valera	2.759033	5.781971	13	0
+F0263	Pepita Jiménez	Juan Valera	2.688573	5.818665	13	0
+F0264	Pepita Jiménez	Juan Valera	2.716649	5.636701	13	0
+F0265	Pepita Jiménez	Juan Valera	2.738659	5.789379	13	0
+F0266	Por el Camino de Swann	Marcel Proust	-1.859605	3.806151	14	-1
+F0267	Por el Camino de Swann	Marcel Proust	0.127971	3.897999	-1	1
+F0268	Por el Camino de Swann	Marcel Proust	0.083148	3.451118	6	1
+F0269	Por el Camino de Swann	Marcel Proust	1.929466	4.837943	10	0
+F0270	Por el Camino de Swann	Marcel Proust	-1.697146	3.834522	14	-1
+F0271	Por el Camino de Swann	Marcel Proust	-0.122142	3.807130	6	1
+F0272	Por el Camino de Swann	Marcel Proust	-1.870318	3.839664	14	-1
+F0273	Por el Camino de Swann	Marcel Proust	-2.034603	3.713068	14	-1
+F0274	Por el Camino de Swann	Marcel Proust	-2.046213	3.691457	14	-1
+F0275	Por el Camino de Swann	Marcel Proust	-2.137107	3.618881	14	-1
+F0276	Por el Camino de Swann	Marcel Proust	-2.041133	3.712516	14	-1
+F0277	Por el Camino de Swann	Marcel Proust	-2.025757	3.645619	14	-1
+F0278	Por el Camino de Swann	Marcel Proust	-2.087570	3.662989	14	-1
+F0279	Por el Camino de Swann	Marcel Proust	-1.857842	3.825363	14	-1
+F0280	Retrato del artista adolescente	James Joyce	-1.118747	1.481833	-1	2
+F0281	Retrato del artista adolescente	James Joyce	-1.176772	1.555003	-1	2
+F0282	Retrato del artista adolescente	James Joyce	-1.049043	1.592197	0	3
+F0283	Retrato del artista adolescente	James Joyce	2.391044	5.668120	13	0
+F0284	Retrato del artista adolescente	James Joyce	2.342252	5.458357	13	0
+F0285	Retrato del artista adolescente	James Joyce	-0.224000	3.435608	-1	1
+F0286	Retrato del artista adolescente	James Joyce	-1.112701	1.487812	-1	-1
+F0287	Retrato del artista adolescente	James Joyce	-1.231150	1.588616	-1	-1
+F0288	Sonata de estío	Ramón María del Valle Inclán	1.076779	4.083463	9	0
+F0289	Sonata de estío	Ramón María del Valle Inclán	1.123472	4.239187	9	0
+F0290	Sonata de estío	Ramón María del Valle Inclán	1.221971	4.317327	9	0
+F0291	Sonata de estío	Ramón María del Valle Inclán	1.193236	4.198826	9	0
+F0292	Sonata de estío	Ramón María del Valle Inclán	1.074049	4.381308	9	0
+F0293	Sonata de estío	Ramón María del Valle Inclán	1.221287	4.264945	9	0
+F0294	Sonata de estío	Ramón María del Valle Inclán	1.313292	4.314789	9	0
+F0295	Sonata de primavera	Ramon María del Valle Inclán	1.550041	3.855942	9	0
+F0296	Sonata de primavera	Ramon María del Valle Inclán	1.545578	3.838653	9	0
+F0297	Sonata de primavera	Ramon María del Valle Inclán	1.440474	3.780465	9	0
+F0298	Sonata de primavera	Ramon María del Valle Inclán	1.483382	3.812113	9	0
+F0299	Sonata de primavera	Ramon María del Valle Inclán	1.609719	4.023315	9	0
+F0300	Sonata de primavera	Ramon María del Valle Inclán	1.559608	3.848406	9	0

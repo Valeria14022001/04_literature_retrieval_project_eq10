@@ -1,0 +1,164 @@
+
+proyecto/
+│
+├── auditoria/
+│   ├── LEEME.md
+│   ├── cambios.tsv
+│   ├── evaluaciones_narrativas.csv
+│   ├── incidencias_pendientes.tsv
+│   └── resumen_tecnico.json
+│
+├── benchmark/
+│   ├── juicios_evidencia.tsv
+│   ├── qrels.tsv
+│   └── queries.tsv
+│
+├── config_Fase_II/
+│   ├── clustering_plan.json
+│   ├── preprocesamiento.json
+│   ├── representaciones.json
+│   └── temas_plan.json
+│
+├── datos/
+│   ├── fuentes_epub/
+│   │   ├── [archivos .txt de las obras literarias]
+│   │   ├── procedencia.json
+│   │   ├── literature_normalized_corpus.tsv
+│   │   ├── literature_raw_corpus.tsv
+│   │   └── normalizacion.json
+│   │
+│   ├── datos_Fase_II/
+│   │   ├── originales/
+│   │   │   └── literature_raw_corpus.tsv
+│   │   └── procesados/
+│   │       ├── preprocesamiento/
+│   │       │   ├── N0.tsv
+│   │       │   ├── N1.tsv
+│   │       │   └── N2.tsv
+│   │       ├── representaciones/
+│   │       │   ├── [configuraciones N0, N1 y N2]
+│   │       │   └── documents.tsv
+│   │       └── [otros datos procesados]
+│
+├── documentacion_Fase_II/
+│   ├── CHECKLIST.md
+│   ├── CLUSTERING.md
+│   ├── COTEJO_EDITORIAL_TEST.md
+│   ├── INCIDENCIAS_HEREDADAS.md
+│   ├── INTERFAZ_FASE_II.md
+│   ├── PREPROCESAMIENTO.md
+│   ├── REPRESENTACIONES.md
+│   ├── SELECCION_DEV.md
+│   ├── TEMAS.md
+│   ├── VERIFICACION_CORPUS.md
+│   ├── ejemplos_preprocesamiento.json
+│   ├── entorno_vectorizacion.json
+│   ├── manifiesto_base.json
+│   ├── manifiesto_clustering.json
+│   ├── manifiesto_temas.json
+│   ├── metadatos_analisis_obras.json
+│   ├── metadatos_corregidos_por_obra.tsv
+│   ├── reporte_particiones.json
+│   ├── seleccion_dev.json
+│   └── verificacion_preprocesamiento.json
+│
+├── informes/
+│   └── Informe_PS1.pdf
+│
+├── informes_Fase_II/
+│   └── informe_proyecto_faseII.pdf
+│
+├── modelos_Fase_II/
+│   ├── clustering/
+│   │   ├── C005.joblib
+│   │   ├── C042.joblib
+│   │   └── C042_approx.joblib
+│   ├── representaciones/
+│   │   └── [modelos N0, N1 y N2]
+│   └── temas/
+│       ├── T002.joblib
+│       └── T013.joblib
+│
+├── referencias_Fase_II/
+│   ├── docente/
+│   │   ├── clustering_texto_pipeline_svd.py
+│   │   └── lda_pipeline.py
+│   └── fase_I/
+│       ├── auditoria/
+│       ├── benchmark/
+│       ├── datos/
+│       ├── informes/
+│       ├── resultados/
+│       ├── scripts/
+│       └── vectorizacion/
+│
+├── resultados/
+│   ├── [experimentos de recuperación léxica]
+│   ├── analisis_errores.json
+│   ├── comparacion_configuraciones.tsv
+│   ├── diagnostico_consultas.json
+│   ├── metricas_por_consulta.tsv
+│   ├── metricas_por_nivel.tsv
+│   └── resumen.json
+│
+├── resultados_Fase_II/
+│   ├── clustering/
+│   ├── evaluacion_test/
+│   ├── experimentos/
+│   ├── reproduccion_profesor/
+│   ├── revision_profesor/
+│   ├── sensibilidad_test_editorial/
+│   ├── temas/
+│   └── revision_docente/
+│
+├── scripts/
+│   ├── 00_generar_catalogo_libros.py
+│   ├── 01_extraer_epub.py
+│   ├── 02_limpiar_segmentar.py
+│   ├── 03_seleccionar_fragmentos.py
+│   ├── 04_auditar_corpus.py
+│   ├── 04b_auditar_coherencia.py
+│   ├── 05_normalizar_corpus.py
+│   ├── 07_vectorizar_corpus.py
+│   ├── 09_recuperar_fragmentos.py
+│   ├── 10_evaluar_benchmark.py
+│   ├── config_seleccion.py
+│   └── fuentes_estructuradas.py
+│
+├── scripts_Fase_II/
+│   ├── 02_preparar_documentos.py
+│   ├── 03_preprocesar.py
+│   ├── 04_vectorizar.py
+│   ├── 05_comparar_clustering.py
+│   ├── 05b_documentar_clustering.py
+│   ├── 06_comparar_temas.py
+│   ├── 06b_documentar_temas.py
+│   ├── 07_evaluar_test.py
+│   ├── 08_sensibilidad_test.py
+│   ├── 09_recuperacion_fase_ii.py
+│   ├── clustering_core.py
+│   └── representaciones.py
+│
+├── vectorizacion/
+│   ├── matrices/
+│   │   └── [matrices de unigramas y bigramas]
+│   ├── vectorizadores/
+│   │   └── [vectorizadores binarios, frecuencia y TF-IDF]
+│   ├── ids_documentos.tsv
+│   ├── manifiesto.json
+│   ├── .gitattributes
+│   ├── .gitignore
+│   ├── Guia_para_profesor.md
+│   ├── Guia_revision_profesor_Fase_II.md
+│   ├── Proyecto_04_Pasajes_Etapa_II.pdf
+│   ├── README.md
+│   ├── README_Fase_II.md
+│   ├── catalogo_libros.csv
+│   └── requirements.txt
+│
+├── .gitattributes
+├── .gitignore
+├── Guia_para_profesor.md
+├── README.md
+├── catalogo_libros.csv
+└── requirements.txt

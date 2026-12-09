@@ -1,0 +1,17 @@
+scope	model	n_queries	P_at_10	R_at_10	F1_at_10	MRR	nDCG_at_10
+ALL	Stage I best (texto_1_frecuencia)	15	0.153333	0.118022	0.133147	0.517778	0.176833
+ALL	Stage I baseline a-priori (texto_1_tfidf)	15	0.140000	0.107338	0.121289	0.372487	0.149681
+ALL	Embeddings (multilingual-e5-small)	15	0.120000	0.094432	0.105553	0.324153	0.126746
+ALL	Delta (Embeddings - Stage I best)	15	-0.033333	-0.023590	-0.027594	-0.193624	-0.050087
+1_facil	Stage I best (texto_1_frecuencia)	5	0.300000	0.220733	0.253987	0.800000	0.325835
+1_facil	Stage I baseline a-priori (texto_1_tfidf)	5	0.260000	0.191062	0.219929	0.600000	0.267637
+1_facil	Embeddings (multilingual-e5-small)	5	0.140000	0.102344	0.118174	0.275794	0.127106
+1_facil	Delta (Embeddings - Stage I best)	5	-0.160000	-0.118388	-0.135813	-0.524206	-0.198730
+2_media	Stage I best (texto_1_frecuencia)	5	0.100000	0.083333	0.090909	0.466667	0.138634
+2_media	Stage I baseline a-priori (texto_1_tfidf)	5	0.100000	0.080952	0.089394	0.422222	0.145178
+2_media	Embeddings (multilingual-e5-small)	5	0.120000	0.097619	0.107576	0.516667	0.172232
+2_media	Delta (Embeddings - Stage I best)	5	+0.020000	+0.014286	+0.016667	+0.050000	+0.033597
+3_dificil	Stage I best (texto_1_frecuencia)	5	0.060000	0.050000	0.054545	0.286667	0.066029
+3_dificil	Stage I baseline a-priori (texto_1_tfidf)	5	0.060000	0.050000	0.054545	0.095238	0.036229
+3_dificil	Embeddings (multilingual-e5-small)	5	0.100000	0.083333	0.090909	0.180000	0.080899
+3_dificil	Delta (Embeddings - Stage I best)	5	+0.040000	+0.033333	+0.036364	-0.106667	+0.014871

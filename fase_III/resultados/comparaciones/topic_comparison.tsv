@@ -1,0 +1,5 @@
+model	num_topics	eligible_topics	coherence_cv	npmi	diversity	outlier_rate
+LDA	2	2	0.2383	-0.2481	0.8500	N/A
+NMF	4	0	N/A	N/A	N/A	N/A
+BT01	15	15	0.4809	-0.1980	0.9667	0.1967
+BT02	6	6	0.3865	-0.1224	0.9000	0.2567

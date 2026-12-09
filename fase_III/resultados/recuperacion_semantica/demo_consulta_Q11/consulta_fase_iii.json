@@ -1,0 +1,291 @@
+{
+  "consulta": "La subsistencia de una persona depende de la ayuda material de otras",
+  "modo": "comparar",
+  "modelo_temas": "BT02",
+  "resultados": {
+    "Fase I Léxico (texto_1_frecuencia)": [
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0128",
+        "rank": 1,
+        "score": 0.06111265087983809,
+        "title": "El principito",
+        "author": "Antoine de Saint-Exupéry",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 1,
+          "name": "Interioridad existencial, arte y desencanto burgués",
+          "keywords": "emma | mundo | vida | charles | noche | música | día | flor | hombres | embargo"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0273",
+        "rank": 2,
+        "score": 0.04850027839239696,
+        "title": "Por el Camino de Swann",
+        "author": "Marcel Proust",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": -1,
+          "name": "Outlier / ruido (-1, sin tema asignado)",
+          "keywords": "N/A (pasaje clasificado como atípico por HDBSCAN)"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0270",
+        "rank": 3,
+        "score": 0.04778184825674966,
+        "title": "Por el Camino de Swann",
+        "author": "Marcel Proust",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": -1,
+          "name": "Outlier / ruido (-1, sin tema asignado)",
+          "keywords": "N/A (pasaje clasificado como atípico por HDBSCAN)"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0076",
+        "rank": 4,
+        "score": 0.043842363202141445,
+        "title": "Drácula",
+        "author": "Bram Stoker",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 2,
+          "name": "Aventura, misterio gótico y narrativa británica",
+          "keywords": "catherine | sir | señor | doctor | hombre | amigo | john | capitán | londres | hermano"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0149",
+        "rank": 5,
+        "score": 0.04298342771041789,
+        "title": "El Sombrero de Tres Picos",
+        "author": "Pedro Antonio de Alarcón",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 0,
+          "name": "Drama moral, religión y sociedad hispánica e histórica",
+          "keywords": "dios | niña | señor | conde | ojos | señora | maría | padre | don | alma"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0244",
+        "rank": 6,
+        "score": 0.041389154358371115,
+        "title": "Mujercitas",
+        "author": "Louisa May Alcott",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 3,
+          "name": "Vida familiar e interioridad doméstica",
+          "keywords": "pensó | sentía | señora | niños | john | señor | mamá | mente | casa | mejor"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0180",
+        "rank": 7,
+        "score": 0.03875567919966014,
+        "title": "La isla del tesoro",
+        "author": "Robert Louis Stevenson",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 2,
+          "name": "Aventura, misterio gótico y narrativa británica",
+          "keywords": "catherine | sir | señor | doctor | hombre | amigo | john | capitán | londres | hermano"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0008",
+        "rank": 8,
+        "score": 0.03824294512612177,
+        "title": "Al faro",
+        "author": "Virginia Woolf",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 3,
+          "name": "Vida familiar e interioridad doméstica",
+          "keywords": "pensó | sentía | señora | niños | john | señor | mamá | mente | casa | mejor"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0133",
+        "rank": 9,
+        "score": 0.03776193786912031,
+        "title": "El proceso",
+        "author": "Franz Kafka",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": -1,
+          "name": "Outlier / ruido (-1, sin tema asignado)",
+          "keywords": "N/A (pasaje clasificado como atípico por HDBSCAN)"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0106",
+        "rank": 10,
+        "score": 0.036107907233705945,
+        "title": "El conde de Montecristo",
+        "author": "Alejandro Dumas",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 0,
+          "name": "Drama moral, religión y sociedad hispánica e histórica",
+          "keywords": "dios | niña | señor | conde | ojos | señora | maría | padre | don | alma"
+        }
+      }
+    ],
+    "Fase III Semántico (intfloat/multilingual-e5-small)": [
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0254",
+        "rank": 1,
+        "score": 0.8585319519042969,
+        "title": "Mujercitas",
+        "author": "Louisa May Alcott",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 3,
+          "name": "Vida familiar e interioridad doméstica",
+          "keywords": "pensó | sentía | señora | niños | john | señor | mamá | mente | casa | mejor"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0258",
+        "rank": 2,
+        "score": 0.8575719594955444,
+        "title": "Pepita Jiménez",
+        "author": "Juan Valera",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 0,
+          "name": "Drama moral, religión y sociedad hispánica e histórica",
+          "keywords": "dios | niña | señor | conde | ojos | señora | maría | padre | don | alma"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0021",
+        "rank": 3,
+        "score": 0.8572604656219482,
+        "title": "El crimen y el castigo",
+        "author": "Fiódor Dostoyevski",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": -1,
+          "name": "Outlier / ruido (-1, sin tema asignado)",
+          "keywords": "N/A (pasaje clasificado como atípico por HDBSCAN)"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0085",
+        "rank": 4,
+        "score": 0.856593668460846,
+        "title": "Drácula",
+        "author": "Bram Stoker",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 1,
+          "name": "Interioridad existencial, arte y desencanto burgués",
+          "keywords": "emma | mundo | vida | charles | noche | música | día | flor | hombres | embargo"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0240",
+        "rank": 5,
+        "score": 0.8563579320907593,
+        "title": "Misericordia",
+        "author": "Benito Pérez Galdós",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 0,
+          "name": "Drama moral, religión y sociedad hispánica e histórica",
+          "keywords": "dios | niña | señor | conde | ojos | señora | maría | padre | don | alma"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0058",
+        "rank": 6,
+        "score": 0.8545445203781128,
+        "title": "David Copperfield",
+        "author": "Charles Dickens",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 5,
+          "name": "Narrativa autobiográfica victoriana (David Copperfield)",
+          "keywords": "tía | trot | querido | dije | corazón | contestó | querida | noche | momento | podido"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0049",
+        "rank": 7,
+        "score": 0.85389244556427,
+        "title": "David Copperfield",
+        "author": "Charles Dickens",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 5,
+          "name": "Narrativa autobiográfica victoriana (David Copperfield)",
+          "keywords": "tía | trot | querido | dije | corazón | contestó | querida | noche | momento | podido"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0126",
+        "rank": 8,
+        "score": 0.8537404537200928,
+        "title": "Hermann Hesse - El lobo estepario",
+        "author": "Hermann Hesse",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 1,
+          "name": "Interioridad existencial, arte y desencanto burgués",
+          "keywords": "emma | mundo | vida | charles | noche | música | día | flor | hombres | embargo"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0122",
+        "rank": 9,
+        "score": 0.8533839583396912,
+        "title": "Hermann Hesse - El lobo estepario",
+        "author": "Hermann Hesse",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": 1,
+          "name": "Interioridad existencial, arte y desencanto burgués",
+          "keywords": "emma | mundo | vida | charles | noche | música | día | flor | hombres | embargo"
+        }
+      },
+      {
+        "query_id": "Q_CUSTOM",
+        "document_id": "F0069",
+        "rank": 10,
+        "score": 0.8530347347259521,
+        "title": "De la Tierra a la Luna",
+        "author": "Julio Verne",
+        "tema_bertopic": {
+          "model": "BT02",
+          "topic_id": -1,
+          "name": "Outlier / ruido (-1, sin tema asignado)",
+          "keywords": "N/A (pasaje clasificado como atípico por HDBSCAN)"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "proyecto": "Recuperación y modelado temático semántico de pasajes literarios — Fase III (Equipo 10)",
+  "equipo": {
+    "numero": 10,
+    "integrantes": [
+      "Juárez Ramírez Roxana Jimena",
+      "Reynoso Ortega Valeria"
+    ],
+    "institucion": "Instituto Politécnico Nacional · Escuela Superior de Cómputo (ESCOM)",
+    "grupo": "6AM1"
+  },
+  "semilla_global": 42,
+  "rutas": {
+    "corpus_raw": "datos/literature_raw_corpus.tsv",
+    "benchmark_queries": "benchmark/queries.tsv",
+    "benchmark_qrels": "benchmark/qrels.tsv",
+    "fase_i_comparacion": "resultados/comparacion_configuraciones.tsv",
+    "fase_i_mejor_config": "texto_1_frecuencia",
+    "fase_i_baseline_apriori": "texto_1_tfidf",
+    "fase_i_mejor_metricas": "resultados/texto_1_frecuencia/metricas.tsv",
+    "fase_i_mejor_rankings": "resultados/texto_1_frecuencia/rankings.tsv",
+    "fase_i_tfidf_metricas": "resultados/texto_1_tfidf/metricas.tsv",
+    "fase_ii_topic_words": "resultados_Fase_II/temas/topic_words.tsv",
+    "fase_ii_topic_results": "resultados_Fase_II/topic_results.tsv",
+    "fase_ii_lda_id": "T013",
+    "fase_ii_nmf_id": "T002"
+  },
+  "embedding": {
+    "checkpoint": "intfloat/multilingual-e5-small",
+    "dimension": 384,
+    "max_seq_length": 512,
+    "query_prefix": "query: ",
+    "document_prefix": "passage: ",
+    "chunking": {
+      "enabled": true,
+      "strategy": "token_sliding_window_mean_l2",
+      "chunk_tokens": 450,
+      "overlap_tokens": 90,
+      "aggregation": "length_weighted_mean_then_l2_normalize",
+      "nota": "Cada pasaje tiene entre 731 y 1483 palabras (~1000-2200 tokens). Se divide en ventanas solapadas de 450 tokens de contenido (+ prefijo y tokens especiales <= 512), se codifica cada ventana con L2 normalizado y se promedia ponderando por número de tokens de la ventana, re-normalizando a norma L2 unitaria."
+    },
+    "batch_size": 16
+  },
+  "recuperacion": {
+    "top_k": 10,
+    "metrica_similitud": "cosine",
+    "desempate": "fragment_id_asc"
+  },
+  "bertopic": {
+    "umap": {
+      "n_neighbors": 15,
+      "n_components": 5,
+      "min_dist": 0.0,
+      "metric": "cosine",
+      "random_state": 42
+    },
+    "hdbscan": {
+      "metric": "euclidean",
+      "min_samples": 5,
+      "cluster_selection_method": "eom",
+      "prediction_data": true
+    },
+    "vectorizer": {
+      "ngram_range": [1, 1],
+      "token_pattern": "(?u)\\b[a-záéíóúüñ]{3,}\\b",
+      "min_df": 2,
+      "use_spanish_stopwords": true
+    },
+    "ctfidf": {
+      "bm25_weighting": false,
+      "reduce_frequent_words": true
+    },
+    "top_n_words": 10,
+    "experimentos": [
+      {
+        "experiment_id": "BT01",
+        "min_cluster_size": 10,
+        "min_samples": 5
+      },
+      {
+        "experiment_id": "BT02",
+        "min_cluster_size": 20,
+        "min_samples": 5
+      }
+    ]
+  },
+  "evaluacion_temas": {
+    "reference_token_pattern": "(?u)\\b[a-záéíóúüñ]+\\b",
+    "reference_min_token_len": 2,
+    "reference_lowercase": true,
+    "reference_remove_stopwords": false,
+    "window_size_cv": 110,
+    "window_size_npmi": 10,
+    "eligibility_min_valid_words": 10,
+    "top_n_words": 10
+  }
+}

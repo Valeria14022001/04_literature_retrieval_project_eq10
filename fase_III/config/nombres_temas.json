@@ -1,0 +1,37 @@
+{
+  "LDA": {
+    "0": "Acción perceptiva e interioridad general (Fase II · T013)",
+    "1": "Interacción social y vida cotidiana general (Fase II · T013)"
+  },
+  "NMF": {
+    "0": "Narración en primera persona y pronombres (Fase II · T002)",
+    "1": "Diálogo dramático y puntuación narrativa (Fase II · T002)",
+    "2": "Ortografía arcaica y aventura/misterio británico (Fase II · T002)",
+    "3": "Universo narrativo de Los tres mosqueteros (Fase II · T002)"
+  },
+  "BT01": {
+    "0": "Vida familiar e interioridad doméstica",
+    "1": "Reflexión existencial, fantasía y música",
+    "2": "Aventura caballeresca e intriga cortesana (Dumas)",
+    "3": "Narrativa autobiográfica victoriana (David Copperfield)",
+    "4": "Misterio detectivesco e intriga británica",
+    "5": "Venganza, aristocracia y drama histórico (Montecristo)",
+    "6": "Costumbrismo burgués francés y sátira social",
+    "7": "Costumbrismo español urbano y popular",
+    "8": "Tormento psicológico y conflicto moral (Crimen y castigo)",
+    "9": "Esteticismo modernista, sensualidad y nobleza",
+    "10": "Mundo rural gallego, cacería y vida señorial",
+    "11": "Pasión gótica y conflicto familiar rural (Cumbres Borrascosas)",
+    "12": "Terror gótico epistolar y diarios (Drácula)",
+    "13": "Conflicto religioso, culpa y amor místico",
+    "14": "Memoria, sociedad y celos (Por el camino de Swann)"
+  },
+  "BT02": {
+    "0": "Drama moral, religión y sociedad hispánica e histórica",
+    "1": "Interioridad existencial, arte y desencanto burgués",
+    "2": "Aventura, misterio gótico y narrativa británica",
+    "3": "Vida familiar e interioridad doméstica",
+    "4": "Aventura caballeresca e intriga cortesana (Dumas)",
+    "5": "Narrativa autobiográfica victoriana (David Copperfield)"
+  }
+}

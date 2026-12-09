@@ -1,0 +1,45 @@
+{
+  "checkpoint": "intfloat/multilingual-e5-small",
+  "model_max_seq_length": 512,
+  "embedding_dim": 384,
+  "query_prefix": "query: ",
+  "document_prefix": "passage: ",
+  "chunking": {
+    "enabled": true,
+    "strategy": "token_sliding_window_mean_l2",
+    "chunk_tokens": 450,
+    "overlap_tokens": 90,
+    "aggregation": "length_weighted_mean_then_l2_normalize",
+    "nota": "Cada pasaje tiene entre 731 y 1483 palabras (~1000-2200 tokens). Se divide en ventanas solapadas de 450 tokens de contenido (+ prefijo y tokens especiales <= 512), se codifica cada ventana con L2 normalizado y se promedia ponderando por número de tokens de la ventana, re-normalizando a norma L2 unitaria."
+  },
+  "seed": 42,
+  "device": "cpu",
+  "corpus_sha256": "e94fe3603fb9ba41d9ded0e89bb57977637c710fc8eaec57a476cfad52b6ab28",
+  "queries_sha256": "946e2eba186d1255626a7590c227fdffca14687b6315aa92be7020c73a6cefd9",
+  "qrels_sha256": "1b26605f186456ea15564a241429512cc5e5a616a53f4101c8773831c16d4623",
+  "doc_encoding_stats": {
+    "n_documents": 300,
+    "n_total_chunks": 1441,
+    "chunks_per_doc_min": 3,
+    "chunks_per_doc_median": 5.0,
+    "chunks_per_doc_mean": 4.803333333333334,
+    "chunks_per_doc_max": 6,
+    "tokens_per_doc_min": 1073,
+    "tokens_per_doc_median": 1645.0,
+    "tokens_per_doc_mean": 1648.39,
+    "tokens_per_doc_max": 2168,
+    "docs_exceeding_max_seq_length": 300,
+    "encoding_seconds": 121.851,
+    "embedding_dim": 384
+  },
+  "query_encoding_seconds": 0.055,
+  "model_load_seconds": 3.008,
+  "environment": {
+    "python": "3.14.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.15.0+cpu",
+    "sentence_transformers": "6.3.0",
+    "transformers": "5.27.0",
+    "numpy": "2.5.5"
+  }
+}

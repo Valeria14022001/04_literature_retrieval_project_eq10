@@ -1,0 +1,24 @@
+model	topic_id	n_documents	share_corpus	n_distinct_books	top_book	top_book_share	top_author	top_author_share	keywords
+BT01	0	25	0.0833	3	Mujercitas	0.6400	Louisa May Alcott	0.6400	pensó | sentía | niños | señora | mamá | john | mente | libro | señor | mejor
+BT01	1	25	0.0833	5	Hermann Hesse - El lobo estepario	0.3200	Hermann Hesse	0.3200	planeta | mundo | harry | estrellas | flor | música | muerte | hombres | vida | mozart
+BT01	2	23	0.0767	2	Los tres mosqueteros	0.6522	Alejandro Dumas	1.0000	artagnan | rosa | milady | cardenal | monseñor | señor | bonacieux | rey | hostelero | espada
+BT01	3	20	0.0667	1	David Copperfield	1.0000	Charles Dickens	1.0000	tía | trot | dije | querido | contestó | annie | querida | corazón | realmente | podido
+BT01	4	17	0.0567	3	El sabueso de los Baskerville	0.4706	Arthur Conan Doyle	0.4706	michael | sir | páramo | londres | amigo | piano | tío | doctor | caso | hechos
+BT01	5	17	0.0567	1	El conde de Montecristo	1.0000	Alejandro Dumas	1.0000	conde | alberto | franz | abate | señor | edmundo | queréis | saint | ministro | fernando
+BT01	6	16	0.0533	3	Madame Bovary	0.6250	Gustave Flaubert	0.6250	emma | charles | vinteuil | bola | sebo | volvió | farmacéutico | mujeres | grandes | cena
+BT01	7	15	0.0500	2	Misericordia	0.5333	Benito Pérez Galdós	0.5333	corregidor | tío | doña | alguacil | molino | señoría | palo | ponte | picos | candil
+BT01	8	15	0.0500	1	El crimen y el castigo	1.0000	Fiódor Dostoyevski	1.0000	pedro | joven | seguida | ayer | madre | repente | basta | vas | palabras | presencia
+BT01	9	14	0.0467	3	Sonata de estío	0.5000	Ramón María del Valle Inclán	0.5000	maría | niña | rosario | princesa | ojos | sombra | salón | señoras | manos | pálida
+BT01	10	14	0.0467	4	Los pazos de Ulloa	0.6429	Emilia Pardo Bazán	0.6429	primitivo | don | señorito | gallo | marqués | jinete | pedro | cazador | escopeta | san
+BT01	11	10	0.0333	1	Cumbres Borrascosas	1.0000	Emily Brontë	1.0000	catherine | respondí | joseph | ellen | edgar | granja | amo | cumbres | papá | postigo
+BT01	12	10	0.0333	1	Drácula	1.0000	Bram Stoker	1.0000	lucy | mina | seward | profesor | diario | harker | doctor | debemos | debe | pueda
+BT01	13	10	0.0333	2	Pepita Jiménez	0.8000	Juan Valera	0.8000	luis | vicario | alma | dios | amor | padre | pecado | pecados | hijo | santa
+BT01	14	10	0.0333	1	Por el Camino de Swann	1.0000	Marcel Proust	1.0000	abuelo | amiga | persona | amigos | día | cosa | gustaba | nombre | social | abuelos
+BT01	-1	59	0.1967	11	Candido o el optimismo	0.1356	Robert Louis Stevenson	0.2712	(outliers — excluido de métricas léxicas)
+BT02	0	74	0.2467	12	El conde de Montecristo	0.2703	Alejandro Dumas	0.2838	dios | niña | señor | conde | ojos | señora | maría | padre | don | alma
+BT02	1	44	0.1467	10	Madame Bovary	0.2273	Gustave Flaubert	0.2273	emma | mundo | vida | charles | noche | música | día | flor | hombres | embargo
+BT02	2	37	0.1233	6	Cumbres Borrascosas	0.2703	Robert Louis Stevenson	0.4324	catherine | sir | señor | doctor | hombre | amigo | john | capitán | londres | hermano
+BT02	3	25	0.0833	3	Mujercitas	0.6400	Louisa May Alcott	0.6400	pensó | sentía | señora | niños | john | señor | mamá | mente | casa | mejor
+BT02	4	23	0.0767	2	Los tres mosqueteros	0.6522	Alejandro Dumas	1.0000	artagnan | rosa | milady | cardenal | señor | monseñor | rey | bonacieux | espada | hostelero
+BT02	5	20	0.0667	1	David Copperfield	1.0000	Charles Dickens	1.0000	tía | trot | querido | dije | corazón | contestó | querida | noche | momento | podido
+BT02	-1	77	0.2567	10	El crimen y el castigo	0.1948	Fiódor Dostoyevski	0.1948	(outliers — excluido de métricas léxicas)

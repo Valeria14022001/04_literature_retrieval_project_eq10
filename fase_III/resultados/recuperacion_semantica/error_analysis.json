@@ -1,0 +1,3151 @@
+{
+  "checkpoint": "intfloat/multilingual-e5-small",
+  "reused_cache": false,
+  "total_elapsed_seconds": 126.33,
+  "global_stage_i_best": {
+    "P_at_10": 0.15333333333333335,
+    "R_at_10": 0.11802197802197802,
+    "F1_at_10": 0.13314712340799298,
+    "MRR": 0.5177777777777778,
+    "nDCG_at_10": 0.17683272548119996
+  },
+  "global_stage_i_tfidf": {
+    "P_at_10": 0.14,
+    "R_at_10": 0.10733821733821734,
+    "F1_at_10": 0.12128941589811154,
+    "MRR": 0.3724867724867725,
+    "nDCG_at_10": 0.1496813901462333
+  },
+  "global_embeddings": {
+    "P_at_10": 0.12000000000000001,
+    "R_at_10": 0.09443223443223442,
+    "F1_at_10": 0.10555292050944225,
+    "MRR": 0.32415343915343914,
+    "nDCG_at_10": 0.12674559750845535
+  },
+  "queries_improved_ndcg": 5,
+  "queries_equal_ndcg": 2,
+  "queries_worse_ndcg": 8,
+  "per_query": [
+    {
+      "query_id": "Q01",
+      "difficulty_level": "1",
+      "query": "Personajes que escriben, reciben o leen una carta.",
+      "n_relevant_qrels": 15,
+      "stage_i_best": {
+        "P_at_10": 0.4,
+        "R_at_10": 0.26666666666666666,
+        "F1_at_10": 0.32,
+        "RR": 1.0,
+        "nDCG_at_10": 0.3909404132901159
+      },
+      "embeddings": {
+        "P_at_10": 0.1,
+        "R_at_10": 0.06666666666666667,
+        "F1_at_10": 0.08,
+        "RR": 0.125,
+        "nDCG_at_10": 0.06943122193677727
+      },
+      "delta_nDCG_at_10": -0.321509,
+      "delta_P_at_10": -0.3,
+      "delta_RR": -0.875,
+      "outcome_ndcg": "peor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0112",
+          "score": 0.1158424926414813,
+          "relevance": 2,
+          "title": "El extraño caso del Dr. Jekyll y Mr. Hyde",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "V El incidente de la carta Entrada la tarde, Utterson se presentó en casa del doctor Jekyll, donde Poole, por pasillos contiguos a la cocina y luego a través de un patio que un tiempo había sido jardín, lo acompañó hasta"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0007",
+          "score": 0.1136014529061538,
+          "relevance": 0,
+          "title": "Al faro",
+          "author": "Virginia Woolf",
+          "excerpt": "No sabe pintar, no sabe escribir, murmuró monótonamente, ansiosamente considerando cuál debía ser su plan de ataque. Pues la masa se cernía ante ella; sobresalía; la sentía presionando sobre los globos oculares. Luego, c"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0217",
+          "score": 0.08499103657426704,
+          "relevance": 0,
+          "title": "Los tres mosqueteros",
+          "author": "Alejandro Dumas",
+          "excerpt": "-Pero eso -exclamó el bandido- es otra manera de matarme; ¿cómo queréis que vaya a buscar esta carta bajo el fuego del bastión? -Sin embargo, tienes que decidirte a ir en su busca, o te juro que mueres por mi mano. -¡Gra"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0219",
+          "score": 0.08102372854511587,
+          "relevance": 0,
+          "title": "Los tres mosqueteros",
+          "author": "Alejandro Dumas",
+          "excerpt": "-¿Ves, Planchet? -le dijo-. Estos señores lo dicen todo eso por ternura hacia mí, pero en el fondo lo quieren. -¡Ay, señor! -dijo Planchet-. O triunfo o me cortan en cuatro; aunque me descuarticen, estad convencido de qu"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0163",
+          "score": 0.07532544797445354,
+          "relevance": 2,
+          "title": "El tulipán negro",
+          "author": "Alejandro Dumas",
+          "excerpt": "El coche rodó todo el día. Dejó Dordrecht a la izquierda, atravesó Rotterdam, alcanzó Delft. A las cinco de la tarde había recorrido, por lo menos, veinte leguas. Cornelius dirigió algunas preguntas al oficial que le ser"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0247",
+          "score": 0.0723995900585929,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Beth tuvo la fiebre y estuvo mucho más grave de lo que todos, excepto Hanna y el médico, sospechaban. Las chicas no entendían de enfermedades y al señor Laurence no se le permitió ver a la enferma, de modo que Hanna asum"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0263",
+          "score": 0.07050950935222078,
+          "relevance": 0,
+          "title": "Pepita Jiménez",
+          "author": "Juan Valera",
+          "excerpt": "Antoñona imaginó que el coloquio y la explicación, que ella deseaba que tuviesen su niña y don Luis, requerían sosiego y que no viniesen a interrumpirlos, y así determinó que aquella noche, por ser la velada de San Juan,"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0255",
+          "score": 0.06971927799709281,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Gracias a la inspiración, las cosas fueron de maravilla durante un tiempo pero, poco a poco, el trabajo fue perdiendo el encanto y se olvidó de componer. En su lugar, pasaba las horas sentado, fantaseando, pluma en mano,"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0029",
+          "score": 0.06888365903182907,
+          "relevance": 1,
+          "title": "El crimen y el castigo",
+          "author": "Fiódor Dostoyevski",
+          "excerpt": "—¿Y después?—preguntó vivamente Dunia. —Después me dijo que no era rico, que toda su fortuna pasaba a sus hijos, los cuales están ahora en casa de su tía. También me contó que se hospedaba cerca de mi casa; ¿dónde?, no l"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0078",
+          "score": 0.06645471874849433,
+          "relevance": 2,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "Carta de Abraham Helsing, Doctor en Medicina, Filosofía y Letras, etc., al doctor Seward 3 de septiembre \"Mi buen amigo: \"Cuando he recibido su carta ya estoy de camino hacia usted. Por buena fortuna puedo partir de inme"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0246",
+          "score": 0.877509,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Jo estaba ocupadísima en la boardilla, porque los días de octubre comenzaban a ponerse fríos y las tardes iban acortándose. Por dos o tres horas, tras la ventana bañada por el sol; podía verse a Jo sentada en el viejo so"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0088",
+          "score": 0.87332,
+          "relevance": 0,
+          "title": "El caballero Carmelo",
+          "author": "Abraham Valdelomar",
+          "excerpt": "Un día, después del desayuno, cuando el sol empezaba a calentar, vimos aparecer, desde la reja, en el fondo de la plazoleta, un jinete en bellísimo caballo de paso, pañuelo al cuello que agitaba el viento, sanpedrano pel"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0272",
+          "score": 0.872154,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Claro que el «cogollito» no guardaba ninguna relación con la clase social en que se movía Swann, y un puro hombre de mundo hubiera considerado que no valía la pena de gozar una posición excepcional, como la de Swann, par"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0280",
+          "score": 0.871985,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "No era la cara de Wells, era la del prefecto. No estaba fingiendo. No, no: estaba realmente enfermo. No estaba fingiendo. Y sintió la mano del prefecto en su frente; y sintió su frente cálida y húmeda contra la mano fría"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0298",
+          "score": 0.871544,
+          "relevance": 0,
+          "title": "Sonata de primavera",
+          "author": "Ramon María del Valle Inclán",
+          "excerpt": "Yo estaba tan conmovido que, como en sueños, percibí la voz del viejo mayordomo: Hablaba después de un profundo silencio: -Si merezco el honor... Perdonad, pero ahora van a llevarse esa pobre obra de mis manos pecadoras."
+        },
+        {
+          "rank": 6,
+          "document_id": "F0292",
+          "score": 0.871352,
+          "relevance": 0,
+          "title": "Sonata de estío",
+          "author": "Ramón María del Valle Inclán",
+          "excerpt": "Señoreaba en los caminos y en las ventas: Con valeroso alarde se mostraba solo, caracoleando el caballo y levantada sobre la frente el ala del chambergo entoquillado de oro. El zarape blanco envolvíale flotante como alqu"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0219",
+          "score": 0.871309,
+          "relevance": 0,
+          "title": "Los tres mosqueteros",
+          "author": "Alejandro Dumas",
+          "excerpt": "-¿Ves, Planchet? -le dijo-. Estos señores lo dicen todo eso por ternura hacia mí, pero en el fondo lo quieren. -¡Ay, señor! -dijo Planchet-. O triunfo o me cortan en cuatro; aunque me descuarticen, estad convencido de qu"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0109",
+          "score": 0.870937,
+          "relevance": 2,
+          "title": "El conde de Montecristo",
+          "author": "Alejandro Dumas",
+          "excerpt": "-¿Conque me amas? -¡Oh, Valentina, pregunta si le amo! ¡Valentina, dile tú si amas a Maximiliano! Montecristo sintió desahogado el pecho y dilatado el corazón. Abrió los brazos: gaydée se lanzó en ellos dando un grito. -"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0127",
+          "score": 0.870424,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Del torrente infinito de seducciones, de vicios, de complicaciones, volvía yo a surgir callado, tranquilo, animado, saturado de ciencia, sabio, con gran experiencia, maduro para Armanda. Como última figura en mi mitologí"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0245",
+          "score": 0.870077,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "—Aquel día me divertí muchísimo, y no lo he olvidado todavía. De esta excursión no me corresponde mérito alguno; yo no hago nada; son ustedes, Meg y Brooke los que la llevan por buen camino, y les estoy muy agradecido. ¿"
+        }
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "difficulty_level": "1",
+      "query": "Una conversación o transacción sobre dinero, precios o pagos.",
+      "n_relevant_qrels": 12,
+      "stage_i_best": {
+        "P_at_10": 0.2,
+        "R_at_10": 0.16666666666666666,
+        "F1_at_10": 0.1818181818181818,
+        "RR": 0.5,
+        "nDCG_at_10": 0.25579871569788715
+      },
+      "embeddings": {
+        "P_at_10": 0.0,
+        "R_at_10": 0.0,
+        "F1_at_10": 0.0,
+        "RR": 0.0,
+        "nDCG_at_10": 0.0
+      },
+      "delta_nDCG_at_10": -0.255799,
+      "delta_P_at_10": -0.2,
+      "delta_RR": -0.5,
+      "outcome_ndcg": "peor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0211",
+          "score": 0.05654341766912529,
+          "relevance": 0,
+          "title": "Los tres mosqueteros",
+          "author": "Alejandro Dumas",
+          "excerpt": "Capítulo XVlll El amante y el marido -¡Ay, señora! -dijo D'Artagnan entrando por la puerta que le abría la joven-. Permitidme decíroslo, tenéis un triste marido. -¡Entonces habéis oído nuestra conversación! -preguntó viv"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0024",
+          "score": 0.054692553849807035,
+          "relevance": 2,
+          "title": "El crimen y el castigo",
+          "author": "Fiódor Dostoyevski",
+          "excerpt": "Sin embargo, todo el tiempo que duró su enfermedad, nunca estuvo privado por completo del sentido: hallábase en un estado febril semi-inconsciente y solía delirar. Más tarde se acordó de muchas cosas: ora le parecía que "
+        },
+        {
+          "rank": 3,
+          "document_id": "F0235",
+          "score": 0.04381342347711079,
+          "relevance": 0,
+          "title": "Misericordia",
+          "author": "Benito Pérez Galdós",
+          "excerpt": "Por otro estilo, y con organismo totalmente distinto del de su hermano, la niña daba también mucha guerra. Desde los doce años se desarrolló en ella el neurosismo en un grado tal, que las dos madres no sabían cómo templa"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0049",
+          "score": 0.039403608304369446,
+          "relevance": 2,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "Sé que no exagero, ni aun inconsciente o involuntariamente, la escasez de mis recursos y las dificultades de mi vida. Sé que si míster Quinion me daba alguna vez una propina la gastaba en comer o en tomar el té. Sé que t"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0186",
+          "score": 0.037496338426979504,
+          "relevance": 0,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "La grave herida de Gregorio, cuyos dolores soportó más de un mes -la manzana permaneció empotrada en la carne como recuerdo visible, ya que nadie se atrevía a retirarla-, pareció recordar, incluso al padre, que Gregorio,"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0194",
+          "score": 0.03536224642269489,
+          "relevance": 0,
+          "title": "Las aventuras de un cadaver",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "Mientras que, en la realidad, podría yo estar recorriendo día y noche las calles de Londres, hasta reventar de cansancio, sin que se fijase en mí ni un solo criminal. . ¡Y sin embargo, desde este punto de vista, Bent Pit"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0185",
+          "score": 0.0344038733296441,
+          "relevance": 0,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "Sin embargo, este dinero no era del todo suficiente como para que la familia pudiese vivir de los intereses; bastaba quizá para mantener a la familia uno, como mucho dos años, más era imposible. Así pues, se trataba de u"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0260",
+          "score": 0.03163156436803425,
+          "relevance": 0,
+          "title": "Pepita Jiménez",
+          "author": "Juan Valera",
+          "excerpt": "Ella prosiguió: —Vd. me ha de perdonar si soy maliciosa, pero se me figura que, además del disgusto de verse Vd. separado hoy de sus ocupaciones favoritas, hay algo más que contribuye poderosamente a su mal humor. —¿Qué "
+        },
+        {
+          "rank": 9,
+          "document_id": "F0195",
+          "score": 0.02911498100987356,
+          "relevance": 0,
+          "title": "Las aventuras de un cadaver",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "-La prudencia me obliga a mantener silencio en este punto -respondió Michael-. Pero puedo decirle una cosa: si es ése el autor del anuncio (y debe serlo, porque tiene el aspecto extraviado de los que debutan en el crimen"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0189",
+          "score": 0.028246634143301606,
+          "relevance": 0,
+          "title": "Las aventuras de un cadaver",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "13. Y si Pitman es un bribón 13. y no me hace ir a la cárcel, me pedirá mucho dinero. \"¡Oh! ¡Observo que el negocio es perfectamente unilateral! -pensó Maurice-. Decididamente este método no sirve tanto como yo me figura"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0236",
+          "score": 0.881844,
+          "relevance": 0,
+          "title": "Misericordia",
+          "author": "Benito Pérez Galdós",
+          "excerpt": "—N'cesitas cosas mochas. Comprar tú cosas. Lo primiero candil de barro. Pero comprarlo has tú sin hablar paliabra. —Me vuelvo muda. —Muda tú... Comprar cosa... y si hablar no valer. —Válgate Dios... Pues bueno: compro mi"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0245",
+          "score": 0.877108,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "—Aquel día me divertí muchísimo, y no lo he olvidado todavía. De esta excursión no me corresponde mérito alguno; yo no hago nada; son ustedes, Meg y Brooke los que la llevan por buen camino, y les estoy muy agradecido. ¿"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0135",
+          "score": 0.875292,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "Una tarde -K. estaba muy ocupado en ese momento, preparando el correo-, el tío de K., Karl, un pequeño propietario de tierras rurales, entró en la sala, abriéndose paso entre dos de los empleados que traían unos papeles."
+        },
+        {
+          "rank": 4,
+          "document_id": "F0096",
+          "score": 0.874524,
+          "relevance": 0,
+          "title": "El conde de Montecristo",
+          "author": "Alejandro Dumas",
+          "excerpt": "Me batiría por una fruslería, por un insulto, por una palabra, por una bofetada, y eso con tanto más desprecio cuanto que, gracias a la habilidad que he adquirido en todos los ejercicios de armas y en la costumbre que te"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0240",
+          "score": 0.874308,
+          "relevance": 0,
+          "title": "Misericordia",
+          "author": "Benito Pérez Galdós",
+          "excerpt": "Gracias a los cuidados de Doña Paca, asistida de las chicas de la cordonera, pronto se repuso Ponte de aquella nueva manifestación de su mal, y al anochecer, conversando con la dama rondeña, convinieron ambos en que D. R"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0176",
+          "score": 0.872551,
+          "relevance": 0,
+          "title": "La isla del tesoro",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "—Ven acá, Hawkins, ven acá, solía decirme. Ven á echar un párrafo con tu amigo John. Nadie más bien venido que tú, hijo mío. Siéntate y ven á oir lo que pasa. Aquí tienes al Capitán Flint—así le llamo yo á mi loro en mem"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0126",
+          "score": 0.87242,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Descendimos y estuvimos contemplando aquella hoguera. Se quemó por completo, rápidamente; entretanto preparamos unos troncos de madera y lo empujamos hacia un lado, echándolo por encima del borde de la carretera al abism"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0282",
+          "score": 0.87206,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "Mientras el anciano le arrugaba la frente y le pintaba las mandíbulas de negro y azul, escuchaba distraídamente la voz del joven y rollizo jesuita que le ordenaba hablar alto y exponer sus puntos con claridad. Podía oír "
+        },
+        {
+          "rank": 9,
+          "document_id": "F0189",
+          "score": 0.872025,
+          "relevance": 0,
+          "title": "Las aventuras de un cadaver",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "13. Y si Pitman es un bribón 13. y no me hace ir a la cárcel, me pedirá mucho dinero. \"¡Oh! ¡Observo que el negocio es perfectamente unilateral! -pensó Maurice-. Decididamente este método no sirve tanto como yo me figura"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0123",
+          "score": 0.871865,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Para el martes por la noche había invitado a la hermosa y admirable muchacha del «Aguila Negra», y no me costó poco trabajo pasar el tiempo hasta entonces. Y cuando por fin llegó el martes, se me había hecho clara, hasta"
+        }
+      ]
+    },
+    {
+      "query_id": "Q03",
+      "difficulty_level": "1",
+      "query": "Descripción de la ropa o de cómo se viste una persona.",
+      "n_relevant_qrels": 14,
+      "stage_i_best": {
+        "P_at_10": 0.1,
+        "R_at_10": 0.07142857142857142,
+        "F1_at_10": 0.08333333333333333,
+        "RR": 0.5,
+        "nDCG_at_10": 0.18129336009428604
+      },
+      "embeddings": {
+        "P_at_10": 0.1,
+        "R_at_10": 0.07142857142857142,
+        "F1_at_10": 0.08333333333333333,
+        "RR": 0.1111111111111111,
+        "nDCG_at_10": 0.08649891544052934
+      },
+      "delta_nDCG_at_10": -0.094794,
+      "delta_P_at_10": 0.0,
+      "delta_RR": -0.388889,
+      "outcome_ndcg": "peor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0117",
+          "score": 0.0744859584857453,
+          "relevance": 0,
+          "title": "El extraño caso del Dr. Jekyll y Mr. Hyde",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "Fue una crisis tan fuerte, aunque no durara mucho, que me dejó casi desvanecido. Cuando, más tarde, poco a poco me recuperé, me di cuenta de un cambio en mi forma de pensar: mayor audacia, desprecio del peligro, desligad"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0128",
+          "score": 0.0705668108727323,
+          "relevance": 2,
+          "title": "El principito",
+          "author": "Antoine de Saint-Exupéry",
+          "excerpt": "Me llevó mucho tiempo comprender de dónde venía. El principito, que me hacía muchas preguntas, nunca parecía oír las mías. Fueron algunas palabras pronunciadas al azar las que, poco a poco, me lo revelaron todo. Así, cua"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0133",
+          "score": 0.061045221982803904,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "\"No pretendo ser un orador de éxito\", dijo K. después de esta reflexión, \"eso es probablemente más de lo que soy capaz de todos modos. Estoy seguro de que el juez de instrucción puede hablar mucho mejor que yo, después d"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0273",
+          "score": 0.05600329757124436,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "—¿Pero hay todavía gente que llama a Potain? —dijo la señora de Verdurin. —Señora —dijo Cottard, con tono de afectada discreción—, tenga en cuenta que está usted hablando de un compañero mío, mejor dicho, de uno de mis m"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0270",
+          "score": 0.05517372590682454,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "La miré primero con esa mirada que es algo que el verbo de los ojos, ventana a que se asoman todos los sentidos, ansiosos y petrificados; mirada que querría tocar, capturar, llevarse el cuerpo que está mirando, y con él "
+        },
+        {
+          "rank": 6,
+          "document_id": "F0076",
+          "score": 0.05062480039333142,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "1 de agosto. Hace una hora que llegué aquí arriba con Lucy, y tuvimos la más interesante conversación con mi viejo amigo y los otros dos que siempre vienen y le hacen compañía. Él es evidentemente el oráculo del grupo, y"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0149",
+          "score": 0.049632987118605185,
+          "relevance": 0,
+          "title": "El Sombrero de Tres Picos",
+          "author": "Pedro Antonio de Alarcón",
+          "excerpt": "Eran las dos de una tarde de Octubre. El esquilón de la Catedral tocaba a vísperas,—lo cual equivale a decir que ya habían comido todas las personas principales de la ciudad. Los canónigos se dirigían al coro, y los segl"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0203",
+          "score": 0.048060401820882025,
+          "relevance": 0,
+          "title": "Los pazos de Ulloa",
+          "author": "Emilia Pardo Bazán",
+          "excerpt": "Dio cuerda á su velón, y apoyando los codos sobre la mesa intentó leer en las obras de Balmes, que le había prestado el cura de Naya, y en cuya lectura encontraba grato solaz su espíritu, prefiriendo el trato con tan sim"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0205",
+          "score": 0.04754722397693251,
+          "relevance": 0,
+          "title": "Los pazos de Ulloa",
+          "author": "Emilia Pardo Bazán",
+          "excerpt": "¿Fué una gota de la sangre de Moscoso, que realmente corría por sus venas y que, con la misteriosa energía de la transmisión hereditaria, le guió la voluntad como por medio de una rienda? ¿Fué temprano fruto de las lecci"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0155",
+          "score": 0.04718963357612993,
+          "relevance": 0,
+          "title": "El Sombrero de Tres Picos",
+          "author": "Pedro Antonio de Alarcón",
+          "excerpt": "Regresaron en esto a la sala el Corregidor y el tío Lucas, vestido cada cual con su propia ropa. —¡Ahora me toca a mí!—entró diciendo el insigne D. Eugenio de Zúñiga. Y, después de dar en el suelo un par de bastonazos co"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0149",
+          "score": 0.875773,
+          "relevance": 0,
+          "title": "El Sombrero de Tres Picos",
+          "author": "Pedro Antonio de Alarcón",
+          "excerpt": "Eran las dos de una tarde de Octubre. El esquilón de la Catedral tocaba a vísperas,—lo cual equivale a decir que ya habían comido todas las personas principales de la ciudad. Los canónigos se dirigían al coro, y los segl"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0225",
+          "score": 0.873307,
+          "relevance": 0,
+          "title": "Madame Bovary",
+          "author": "Gustave Flaubert",
+          "excerpt": "A menudo, cuando Charles había salido, iba a coger del armario, entre los pliegues de la ropa donde la había dejado, la petaca de seda verde. La miraba, la abría, e incluso olfateaba el olor de su forro, mezclado de verb"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0123",
+          "score": 0.872021,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Para el martes por la noche había invitado a la hermosa y admirable muchacha del «Aguila Negra», y no me costó poco trabajo pasar el tiempo hasta entonces. Y cuando por fin llegó el martes, se me había hecho clara, hasta"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0119",
+          "score": 0.871538,
+          "relevance": 0,
+          "title": "El Horla",
+          "author": "Guy de Maupassant",
+          "excerpt": "Ha venido aquel que inspiró los primeros terrores de los pueblos primitivos. Aquel que exorcizaban los sacerdotes inquietos y que invocaban los brujos en las noches oscuras, aunque sin verlo todavía. Aquel a quien los pr"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0173",
+          "score": 0.869879,
+          "relevance": 0,
+          "title": "La corza blanca",
+          "author": "Gustavo Adolfo Bécquer",
+          "excerpt": "- El arquero que velaba en lo alto de la torre ha reclinado su pesada cabeza en el muro. - Al cazador furtivo que esperaba sorprender la res lo ha sorprendido el sueño. - El pastor que aguarda el día consultando las estr"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0302",
+          "score": 0.869226,
+          "relevance": 0,
+          "title": "Los pazos de Ulloa",
+          "author": "Emilia Pardo Bazán",
+          "excerpt": "Tosco, de piedra común, tan mal labrado que á primera vista parecía monumento románico, por más que en realidad sólo contaba un siglo de fecha, siendo obra de algún cantero con pujos de escultor, el crucero, en tal sitio"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0241",
+          "score": 0.868347,
+          "relevance": 0,
+          "title": "Misericordia",
+          "author": "Benito Pérez Galdós",
+          "excerpt": "Las adversidades se estrellaban ya en el corazón de Benina, como las vagas olas en el robusto cantil. Rompíanse con estruendo, se quebraban, se deshacían en blancas espumas, y nada más. Rechazada por la familia que había"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0236",
+          "score": 0.868039,
+          "relevance": 0,
+          "title": "Misericordia",
+          "author": "Benito Pérez Galdós",
+          "excerpt": "—N'cesitas cosas mochas. Comprar tú cosas. Lo primiero candil de barro. Pero comprarlo has tú sin hablar paliabra. —Me vuelvo muda. —Muda tú... Comprar cosa... y si hablar no valer. —Válgate Dios... Pues bueno: compro mi"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0301",
+          "score": 0.866798,
+          "relevance": 2,
+          "title": "Los pazos de Ulloa",
+          "author": "Emilia Pardo Bazán",
+          "excerpt": "Por más que el jinete trataba de sofrenarlo agarrándose con todas sus fuerzas á la única rienda de cordel y susurrando palabritas calmantes y mansas, el peludo rocín seguía empeñándose en bajar la cuesta á un trote cochi"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0012",
+          "score": 0.866717,
+          "relevance": 0,
+          "title": "Bola de sebo",
+          "author": "Guy de Maupassant",
+          "excerpt": "Sonó la hora de la cena; la esperaron en vano. El Sr. Follenvie, que entró en ese momento, anunció que la Srta. Rousset se sentía indispuesta y que podían sentarse a cenar. Todos escucharon con atención. El conde se acer"
+        }
+      ]
+    },
+    {
+      "query_id": "Q04",
+      "difficulty_level": "1",
+      "query": "Personajes que comen o beben durante una comida.",
+      "n_relevant_qrels": 14,
+      "stage_i_best": {
+        "P_at_10": 0.3,
+        "R_at_10": 0.21428571428571427,
+        "F1_at_10": 0.25,
+        "RR": 1.0,
+        "nDCG_at_10": 0.33062240086939304
+      },
+      "embeddings": {
+        "P_at_10": 0.2,
+        "R_at_10": 0.14285714285714285,
+        "F1_at_10": 0.16666666666666666,
+        "RR": 0.14285714285714285,
+        "nDCG_at_10": 0.14305210195142262
+      },
+      "delta_nDCG_at_10": -0.18757,
+      "delta_P_at_10": -0.1,
+      "delta_RR": -0.857143,
+      "outcome_ndcg": "peor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0221",
+          "score": 0.054888878489182995,
+          "relevance": 2,
+          "title": "Los tres mosqueteros",
+          "author": "Alejandro Dumas",
+          "excerpt": "Mas la noche pasó sin nuevas tentativas de mi perseguidor. Llegó el día, la mesa había desaparecido; sólo que yo tenía aún el cuchillo en la mano. Aquel cuchillo era toda mi esperanza. Yo estaba rota de fatiga; el insomn"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0021",
+          "score": 0.045372125540039235,
+          "relevance": 0,
+          "title": "El crimen y el castigo",
+          "author": "Fiódor Dostoyevski",
+          "excerpt": "—Tal es mi carácter; ¿querrá usted creer, querrá usted creer, señor, que me he bebido hasta sus medias? No digo sus zapatos, porque esto se comprendería, hasta cierto punto; pero son sus medias, sus medias, las que yo me"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0187",
+          "score": 0.035909478570327065,
+          "relevance": 0,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "Desde entonces no perdía la oportunidad de abrir un poco la puerta por la mañana y por la tarde para echar un vistazo a la habitación de Gregorio. Al principio le llamaba hacia ella con palabras que, probablemente, consi"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0224",
+          "score": 0.03465025745236931,
+          "relevance": 0,
+          "title": "Madame Bovary",
+          "author": "Gustave Flaubert",
+          "excerpt": "Una mañana, el tío Rouault vino a traerle a Charles el pago de su pierna repuesta: setenta y cinco francos en monedas de cuarenta sueldos, y un pavo. Se había enterado de su desgracia, y lo consoló cuanto pudo. —¡Ya sé l"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0145",
+          "score": 0.03366751044324252,
+          "relevance": 0,
+          "title": "El sabueso de los Baskerville",
+          "author": "Arthur Conan Doyle",
+          "excerpt": "Ja, ja! mi amigo... algo muchísimo más importante que eso! ¿Qué me dice del prófugo que está en el páramo? Me estremecí. —¿Quiere usted decir que sabe dónde está ?—pregunté. \". ? 179 —Puedo no saber exactamente dónde est"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0009",
+          "score": 0.026153289048297074,
+          "relevance": 0,
+          "title": "Bola de sebo",
+          "author": "Guy de Maupassant",
+          "excerpt": "Al cabo de un rato, una vez pasado el terror inicial, se instaló una nueva calma. En muchas familias, el oficial prusiano comía en la mesa. A veces se mostraba bien educado y, por cortesía, se compadecía de Francia, dici"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0010",
+          "score": 0.023789303403490326,
+          "relevance": 2,
+          "title": "Bola de sebo",
+          "author": "Guy de Maupassant",
+          "excerpt": "Bola de Sebo y Cornudet, aunque cerca de la puerta, bajaron los últimos, serios y altivos ante el enemigo. La gorda trató de dominarse y tranquilizarse: el demócrata se atoró la larga barba rojiza con una mano trágica y "
+        },
+        {
+          "rank": 8,
+          "document_id": "F0226",
+          "score": 0.022697981217836876,
+          "relevance": 1,
+          "title": "Madame Bovary",
+          "author": "Gustave Flaubert",
+          "excerpt": "Léon, en efecto, se alojaba en casa del farmacéutico, donde tenía un cuartito en el segundo piso, sobre la plaza. Se ruborizó ante aquel cumplido de su casero, que ya se había vuelto hacia el médico y le enumeraba uno tr"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0057",
+          "score": 0.0215365246126974,
+          "relevance": 0,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "Supongo que no debía de parecer muy convencido, pues añadió: -Ta, ta, ta, hijo mío; si no nos sucede nada peor que beber cerveza, no nos podremos quejar. -Le aseguro, tía, que no se trata de mí; estoy muy lejos de decir "
+        },
+        {
+          "rank": 10,
+          "document_id": "F0257",
+          "score": 0.021501647626876532,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "—Demi, no comas más pasas o te pondrás malo —dice la madre a la personita que se ofrece a ayudar en la cocina con tenaz regularidad los días en los que está previsto preparar pudin de pasas. —Me gusta estar malo. —No te "
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0224",
+          "score": 0.874879,
+          "relevance": 0,
+          "title": "Madame Bovary",
+          "author": "Gustave Flaubert",
+          "excerpt": "Una mañana, el tío Rouault vino a traerle a Charles el pago de su pierna repuesta: setenta y cinco francos en monedas de cuarenta sueldos, y un pavo. Se había enterado de su desgracia, y lo consoló cuanto pudo. —¡Ya sé l"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0187",
+          "score": 0.872327,
+          "relevance": 0,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "Desde entonces no perdía la oportunidad de abrir un poco la puerta por la mañana y por la tarde para echar un vistazo a la habitación de Gregorio. Al principio le llamaba hacia ella con palabras que, probablemente, consi"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0088",
+          "score": 0.869871,
+          "relevance": 0,
+          "title": "El caballero Carmelo",
+          "author": "Abraham Valdelomar",
+          "excerpt": "Un día, después del desayuno, cuando el sol empezaba a calentar, vimos aparecer, desde la reja, en el fondo de la plazoleta, un jinete en bellísimo caballo de paso, pañuelo al cuello que agitaba el viento, sanpedrano pel"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0202",
+          "score": 0.869346,
+          "relevance": 0,
+          "title": "Los pazos de Ulloa",
+          "author": "Emilia Pardo Bazán",
+          "excerpt": "Don Pedro volvió á bajar la escalera rápidamente silbando una riveirana, y el capellán, al pronto, se quedó inmóvil. Pasóse luego la mano por la frente, donde rezumaba un sudorcillo. Miró á la pared. Entre varias estampi"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0246",
+          "score": 0.86889,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Jo estaba ocupadísima en la boardilla, porque los días de octubre comenzaban a ponerse fríos y las tardes iban acortándose. Por dos o tres horas, tras la ventana bañada por el sol; podía verse a Jo sentada en el viejo so"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0257",
+          "score": 0.868518,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "—Demi, no comas más pasas o te pondrás malo —dice la madre a la personita que se ofrece a ayudar en la cocina con tenaz regularidad los días en los que está previsto preparar pudin de pasas. —Me gusta estar malo. —No te "
+        },
+        {
+          "rank": 7,
+          "document_id": "F0221",
+          "score": 0.868183,
+          "relevance": 2,
+          "title": "Los tres mosqueteros",
+          "author": "Alejandro Dumas",
+          "excerpt": "Mas la noche pasó sin nuevas tentativas de mi perseguidor. Llegó el día, la mesa había desaparecido; sólo que yo tenía aún el cuchillo en la mano. Aquel cuchillo era toda mi esperanza. Yo estaba rota de fatiga; el insomn"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0122",
+          "score": 0.868059,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Volvimos a aquella primera habitación para tomar café y licor, quizás esto viniera un poco en nuestro auxilio. Pero entonces me fijé de nuevo en el príncipe de los poetas, aunque había sido colocado a un lado sobre una c"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0245",
+          "score": 0.867126,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "—Aquel día me divertí muchísimo, y no lo he olvidado todavía. De esta excursión no me corresponde mérito alguno; yo no hago nada; son ustedes, Meg y Brooke los que la llevan por buen camino, y les estoy muy agradecido. ¿"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0012",
+          "score": 0.866778,
+          "relevance": 2,
+          "title": "Bola de sebo",
+          "author": "Guy de Maupassant",
+          "excerpt": "Sonó la hora de la cena; la esperaron en vano. El Sr. Follenvie, que entró en ese momento, anunció que la Srta. Rousset se sentía indispuesta y que podían sentarse a cenar. Todos escucharon con atención. El conde se acer"
+        }
+      ]
+    },
+    {
+      "query_id": "Q05",
+      "difficulty_level": "1",
+      "query": "Descripción de una habitación y sus muebles.",
+      "n_relevant_qrels": 13,
+      "stage_i_best": {
+        "P_at_10": 0.5,
+        "R_at_10": 0.38461538461538464,
+        "F1_at_10": 0.4347826086956522,
+        "RR": 1.0,
+        "nDCG_at_10": 0.47052223990401715
+      },
+      "embeddings": {
+        "P_at_10": 0.3,
+        "R_at_10": 0.23076923076923078,
+        "F1_at_10": 0.2608695652173913,
+        "RR": 1.0,
+        "nDCG_at_10": 0.33654648418142696
+      },
+      "delta_nDCG_at_10": -0.133976,
+      "delta_P_at_10": -0.2,
+      "delta_RR": 0.0,
+      "outcome_ndcg": "peor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0187",
+          "score": 0.15549260339278073,
+          "relevance": 2,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "Desde entonces no perdía la oportunidad de abrir un poco la puerta por la mañana y por la tarde para echar un vistazo a la habitación de Gregorio. Al principio le llamaba hacia ella con palabras que, probablemente, consi"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0184",
+          "score": 0.09867523533830787,
+          "relevance": 1,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "Hasta la caída de la tarde no se despertó Gregorio de su profundo sueño, similar a una pérdida de conocimiento. Seguramente no se hubiese despertado mucho más tarde, aun sin ser molestado, porque se sentía suficientement"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0188",
+          "score": 0.0841786483027587,
+          "relevance": 0,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "«Quizá pueda darme la vuelta ahora», pensó Gregorio, y empezó de nuevo su actividad. No podía contener los resuellos por el esfuerzo y de vez en cuando tenía que descansar. Por lo demás, nadie le apremiaba, se le dejaba "
+        },
+        {
+          "rank": 4,
+          "document_id": "F0030",
+          "score": 0.0681071031750662,
+          "relevance": 2,
+          "title": "El crimen y el castigo",
+          "author": "Fiódor Dostoyevski",
+          "excerpt": "Cuando al día siguiente, a las once en punto, Raskolnikoff se presentó en casa del juez de instrucción, se asombró de haber tenido que hacer antesala tanto tiempo. Según sus presunciones, debiera habérsele recibido en se"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0161",
+          "score": 0.0652526439508705,
+          "relevance": 0,
+          "title": "El tulipán negro",
+          "author": "Alejandro Dumas",
+          "excerpt": "En efecto, los pobres jóvenes tenían gran necesidad de ser amparados por la protección directa del Señor. Jamás habían estado tan cerca de la desesperación como en este mismo instante en que creían tener asegurada su fél"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0107",
+          "score": 0.061267885174483984,
+          "relevance": 0,
+          "title": "El conde de Montecristo",
+          "author": "Alejandro Dumas",
+          "excerpt": "» No, no; lastimado, siempre lastimado. Todavía insistís vos, que sois ahora una sirena más bien que una mujer, en mirarme con esa mirada encantadora y expresiva que me recuerda que debo avergonzarme. Entonces, sea; sí, "
+        },
+        {
+          "rank": 7,
+          "document_id": "F0183",
+          "score": 0.061240305661416736,
+          "relevance": 0,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "Y mientras Gregorio farfullaba atropelladamente todo esto, y apenas sabía lo que decía, se había acercado un poco al armario, seguramente como consecuencia del ejercicio ya practicado en la cama, e intentaba ahora levant"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0114",
+          "score": 0.06061608062110901,
+          "relevance": 1,
+          "title": "El extraño caso del Dr. Jekyll y Mr. Hyde",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "-¿Sabéis, Poole -dijo levantando la cabeza-, que nos enfrentamos a un cierto peligro? -Sí, señor, lo sé. -Entonces hablemos con franqueza. Los dos pensamos más de lo que hemos dicho. ¿Habéis reconocido a esa figura enmas"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0228",
+          "score": 0.05619330026147862,
+          "relevance": 2,
+          "title": "Madame Bovary",
+          "author": "Gustave Flaubert",
+          "excerpt": "¡Estaba encantadora, a caballo! Erguida, con su talle esbelto, la rodilla doblada sobre la crin de su montura, y algo sonrosada por el aire libre, en el arrebol del atardecer. Al entrar en Yonville, hizo caracolear su ca"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0054",
+          "score": 0.05484600465264848,
+          "relevance": 0,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "-Si usted tuviera la bondad de guardarme el secreto, míster Copperfield -prosiguió- y sobre todo de no ir en contra mía, se lo agradecería como un favor enorme. Usted no querría causarme molestias. Estoy convencido de la"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0119",
+          "score": 0.877266,
+          "relevance": 1,
+          "title": "El Horla",
+          "author": "Guy de Maupassant",
+          "excerpt": "Ha venido aquel que inspiró los primeros terrores de los pueblos primitivos. Aquel que exorcizaban los sacerdotes inquietos y que invocaban los brujos en las noches oscuras, aunque sin verlo todavía. Aquel a quien los pr"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0226",
+          "score": 0.875854,
+          "relevance": 2,
+          "title": "Madame Bovary",
+          "author": "Gustave Flaubert",
+          "excerpt": "Léon, en efecto, se alojaba en casa del farmacéutico, donde tenía un cuartito en el segundo piso, sobre la plaza. Se ruborizó ante aquel cumplido de su casero, que ya se había vuelto hacia el médico y le enumeraba uno tr"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0187",
+          "score": 0.874585,
+          "relevance": 2,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "Desde entonces no perdía la oportunidad de abrir un poco la puerta por la mañana y por la tarde para echar un vistazo a la habitación de Gregorio. Al principio le llamaba hacia ella con palabras que, probablemente, consi"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0246",
+          "score": 0.873992,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Jo estaba ocupadísima en la boardilla, porque los días de octubre comenzaban a ponerse fríos y las tardes iban acortándose. Por dos o tres horas, tras la ventana bañada por el sol; podía verse a Jo sentada en el viejo so"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0225",
+          "score": 0.871947,
+          "relevance": 0,
+          "title": "Madame Bovary",
+          "author": "Gustave Flaubert",
+          "excerpt": "A menudo, cuando Charles había salido, iba a coger del armario, entre los pliegues de la ropa donde la había dejado, la petaca de seda verde. La miraba, la abría, e incluso olfateaba el olor de su forro, mezclado de verb"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0122",
+          "score": 0.871527,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Volvimos a aquella primera habitación para tomar café y licor, quizás esto viniera un poco en nuestro auxilio. Pero entonces me fijé de nuevo en el príncipe de los poetas, aunque había sido colocado a un lado sobre una c"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0203",
+          "score": 0.870849,
+          "relevance": 0,
+          "title": "Los pazos de Ulloa",
+          "author": "Emilia Pardo Bazán",
+          "excerpt": "Dio cuerda á su velón, y apoyando los codos sobre la mesa intentó leer en las obras de Balmes, que le había prestado el cura de Naya, y en cuya lectura encontraba grato solaz su espíritu, prefiriendo el trato con tan sim"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0118",
+          "score": 0.870206,
+          "relevance": 0,
+          "title": "El Horla",
+          "author": "Guy de Maupassant",
+          "excerpt": "8 de mayo ¡Qué hermoso día! He pasado toda la mañana tendido sobre la hierba, delante de mi casa, bajo el enorme plátano que la cubre, la resguarda y le da sombra. Adoro esta región, y me gusta vivir aquí porque he echad"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0185",
+          "score": 0.868297,
+          "relevance": 0,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "Sin embargo, este dinero no era del todo suficiente como para que la familia pudiese vivir de los intereses; bastaba quizá para mantener a la familia uno, como mucho dos años, más era imposible. Así pues, se trataba de u"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0299",
+          "score": 0.86815,
+          "relevance": 0,
+          "title": "Sonata de primavera",
+          "author": "Ramon María del Valle Inclán",
+          "excerpt": "-No temáis... Abrí el libro con religioso cuidado, aspirando la fragancia delicada y marchita que exhalaba como un aroma de santidad. En voz baja leí: -La Ciudad Mística de Sor María de Jesús, Llamada de Ágreda. Volví a "
+        }
+      ]
+    },
+    {
+      "query_id": "Q06",
+      "difficulty_level": "2",
+      "query": "Una experiencia de enseñanza, aprendizaje o disciplina escolar.",
+      "n_relevant_qrels": 12,
+      "stage_i_best": {
+        "P_at_10": 0.1,
+        "R_at_10": 0.08333333333333333,
+        "F1_at_10": 0.0909090909090909,
+        "RR": 1.0,
+        "nDCG_at_10": 0.26898852902300435
+      },
+      "embeddings": {
+        "P_at_10": 0.1,
+        "R_at_10": 0.08333333333333333,
+        "F1_at_10": 0.0909090909090909,
+        "RR": 1.0,
+        "nDCG_at_10": 0.26898852902300435
+      },
+      "delta_nDCG_at_10": 0.0,
+      "delta_P_at_10": 0.0,
+      "delta_RR": 0.0,
+      "outcome_ndcg": "igual",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0164",
+          "score": 0.03841185111603044,
+          "relevance": 2,
+          "title": "Frankenstein",
+          "author": "Mary Shelley",
+          "excerpt": "Desde aquel día, la filosofía natural y particularmente la química se convirtieron prácticamente en mis únicas materias de estudio. Leí con avidez todos aquellos libros llenos de genialidades y sabiduría que los modernos"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0127",
+          "score": 0.020323692028323077,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Del torrente infinito de seducciones, de vicios, de complicaciones, volvía yo a surgir callado, tranquilo, animado, saturado de ciencia, sabio, con gran experiencia, maduro para Armanda. Como última figura en mi mitologí"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0056",
+          "score": 0.018300168911338583,
+          "relevance": 0,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "-¿Qué quiere usted que haga? -replicó la mujerci-ta, en pie, y levantando los brazos para que la viera mejor-. Vea usted: mi padre era como yo; mi madre, lo mismo; mi hermano, también, a igualmente mi hermana. Trabajo pa"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0003",
+          "score": 0.015636456680019055,
+          "relevance": 0,
+          "title": "Al faro",
+          "author": "Virginia Woolf",
+          "excerpt": "No, pensó, reuniendo algunas de las imágenes que había recortado —un frigorífico, una cortadora de césped, un caballero en traje de noche—: los niños nunca olvidan. Por eso era tan importante lo que uno decía y lo que un"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0057",
+          "score": 0.014357683075131602,
+          "relevance": 0,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "Supongo que no debía de parecer muy convencido, pues añadió: -Ta, ta, ta, hijo mío; si no nos sucede nada peor que beber cerveza, no nos podremos quejar. -Le aseguro, tía, que no se trata de mí; estoy muy lejos de decir "
+        },
+        {
+          "rank": 6,
+          "document_id": "F0298",
+          "score": 0.01335829212863162,
+          "relevance": 0,
+          "title": "Sonata de primavera",
+          "author": "Ramon María del Valle Inclán",
+          "excerpt": "Yo estaba tan conmovido que, como en sueños, percibí la voz del viejo mayordomo: Hablaba después de un profundo silencio: -Si merezco el honor... Perdonad, pero ahora van a llevarse esa pobre obra de mis manos pecadoras."
+        },
+        {
+          "rank": 7,
+          "document_id": "F0074",
+          "score": 0.013277976293203616,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "Mientras hablaba, los caballos comenzaron a piafar y a relinchar, y a encabritarse tan salvajemente que el cochero tuvo que sujetarlos con firmeza. Entonces, en medio de un coro de alaridos de los campesinos que se persi"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0009",
+          "score": 0.013076644524148537,
+          "relevance": 0,
+          "title": "Bola de sebo",
+          "author": "Guy de Maupassant",
+          "excerpt": "Al cabo de un rato, una vez pasado el terror inicial, se instaló una nueva calma. En muchas familias, el oficial prusiano comía en la mesa. A veces se mostraba bien educado y, por cortesía, se compadecía de Francia, dici"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0249",
+          "score": 0.012953194003770995,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Meg hablaba en serio y esperaba que Laurie frunciese el entrecejo o se echara a reír, pero el joven no hizo ni lo uno ni lo otro. La miró un instante a los ojos y dijo con su habitual impulsividad: —Me parece bien. He vi"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0167",
+          "score": 0.012468866701345411,
+          "relevance": 0,
+          "title": "Frankenstein",
+          "author": "Mary Shelley",
+          "excerpt": "Transcurrió algún tiempo antes de que conociera la historia de mis amigos. Era tal que no podía dejar de producir una profunda impresión en mi mente, pues desvelaba innumerables circunstancias, todas especialmente intere"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0164",
+          "score": 0.863619,
+          "relevance": 2,
+          "title": "Frankenstein",
+          "author": "Mary Shelley",
+          "excerpt": "Desde aquel día, la filosofía natural y particularmente la química se convirtieron prácticamente en mis únicas materias de estudio. Leí con avidez todos aquellos libros llenos de genialidades y sabiduría que los modernos"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0290",
+          "score": 0.860376,
+          "relevance": 0,
+          "title": "Sonata de estío",
+          "author": "Ramón María del Valle Inclán",
+          "excerpt": "Una herencia del tiempo de los virreyes, entre Grijalba y Tlacotalpan. La Niña Chole me miró con sorpresa: -¿Qué dice, señor'? Es diferente nuestra ruta. Grijalba está en la costa, y hubiérale sido mejor continuar embarc"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0120",
+          "score": 0.858062,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Aparté mi vaso, que la tabernera quería volver a llenarme, y me levanté. Ya no necesitaba más vino. La huella de oro había relampagueado, me había hecho recordar lo eterno, a Mozart y a las estrellas. Podía volver a resp"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0125",
+          "score": 0.857711,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "LOS INMORTALES Hasta nosotros sube de los confines del mundo el anhelo febril de la vida: con el lujo la miseria confundida, vaho sangriento de mil fúnebres festines, espasmos de deleite, afanes, espantos, manos de crimi"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0123",
+          "score": 0.855982,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Para el martes por la noche había invitado a la hermosa y admirable muchacha del «Aguila Negra», y no me costó poco trabajo pasar el tiempo hasta entonces. Y cuando por fin llegó el martes, se me había hecho clara, hasta"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0173",
+          "score": 0.855925,
+          "relevance": 0,
+          "title": "La corza blanca",
+          "author": "Gustavo Adolfo Bécquer",
+          "excerpt": "- El arquero que velaba en lo alto de la torre ha reclinado su pesada cabeza en el muro. - Al cazador furtivo que esperaba sorprender la res lo ha sorprendido el sueño. - El pastor que aguarda el día consultando las estr"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0288",
+          "score": 0.855543,
+          "relevance": 0,
+          "title": "Sonata de estío",
+          "author": "Ramón María del Valle Inclán",
+          "excerpt": "Descansé en un bohío levantado en medio de las ruinas, y adormecí en la hamaca colgada de un cedro gigantesco que daba sombra a la puerta. El campo se hundía lentamente en el silencio amoroso y lleno de suspiros de un at"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0119",
+          "score": 0.855083,
+          "relevance": 0,
+          "title": "El Horla",
+          "author": "Guy de Maupassant",
+          "excerpt": "Ha venido aquel que inspiró los primeros terrores de los pueblos primitivos. Aquel que exorcizaban los sacerdotes inquietos y que invocaban los brujos en las noches oscuras, aunque sin verlo todavía. Aquel a quien los pr"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0268",
+          "score": 0.854553,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Desde ese momento poco nos importa que se nos aparezcan como verdaderos los actos y emociones de esos seres de nuevo género, porque ya las hemos hecho nuestras, en nosotros se producen, y ellas sojuzgan, mientras vamos v"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0148",
+          "score": 0.854346,
+          "relevance": 0,
+          "title": "El Sombrero de Tres Picos",
+          "author": "Pedro Antonio de Alarcón",
+          "excerpt": "Comenzaba este largo siglo, que ya va de vencida.—No se sabe fijamente el año: sólo consta que era después del de 4 y antes del de 8. Reinaba, pues, todavía en España Don Carlos IV de Borbón; por la gracia de Dios, según"
+        }
+      ]
+    },
+    {
+      "query_id": "Q07",
+      "difficulty_level": "2",
+      "query": "Una práctica religiosa influye en la conducta o la experiencia de los personajes.",
+      "n_relevant_qrels": 12,
+      "stage_i_best": {
+        "P_at_10": 0.0,
+        "R_at_10": 0.0,
+        "F1_at_10": 0.0,
+        "RR": 0.0,
+        "nDCG_at_10": 0.0
+      },
+      "embeddings": {
+        "P_at_10": 0.2,
+        "R_at_10": 0.16666666666666666,
+        "F1_at_10": 0.1818181818181818,
+        "RR": 0.25,
+        "nDCG_at_10": 0.12827852762128564
+      },
+      "delta_nDCG_at_10": 0.128279,
+      "delta_P_at_10": 0.2,
+      "delta_RR": 0.25,
+      "outcome_ndcg": "mejor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0268",
+          "score": 0.023443582040386,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Desde ese momento poco nos importa que se nos aparezcan como verdaderos los actos y emociones de esos seres de nuevo género, porque ya las hemos hecho nuestras, en nosotros se producen, y ellas sojuzgan, mientras vamos v"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0109",
+          "score": 0.01847579984912311,
+          "relevance": 0,
+          "title": "El conde de Montecristo",
+          "author": "Alejandro Dumas",
+          "excerpt": "-¿Conque me amas? -¡Oh, Valentina, pregunta si le amo! ¡Valentina, dile tú si amas a Maximiliano! Montecristo sintió desahogado el pecho y dilatado el corazón. Abrió los brazos: gaydée se lanzó en ellos dando un grito. -"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0155",
+          "score": 0.01668405495169493,
+          "relevance": 0,
+          "title": "El Sombrero de Tres Picos",
+          "author": "Pedro Antonio de Alarcón",
+          "excerpt": "Regresaron en esto a la sala el Corregidor y el tío Lucas, vestido cada cual con su propia ropa. —¡Ahora me toca a mí!—entró diciendo el insigne D. Eugenio de Zúñiga. Y, después de dar en el suelo un par de bastonazos co"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0192",
+          "score": 0.01605920702396466,
+          "relevance": 0,
+          "title": "Las aventuras de un cadaver",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "Estoy casi seguro que ninguno de mis lectores ha leído la novela de E. H. B., titulada: -¿Quién atrasó el reloj? que figuró durante varios días en los escaparates de los libreros, desapareciendo al fin de la superficie d"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0066",
+          "score": 0.015499685165842573,
+          "relevance": 0,
+          "title": "De la Tierra a la Luna",
+          "author": "Julio Verne",
+          "excerpt": "«Desde hace algunos meses, mis bravos colegas —prosiguió Barbicane—, me he preguntado si, sin salir de nuestra especialidad, no podríamos emprender alguna gran experiencia digna del siglo XIX, y si los progresos de la ba"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0056",
+          "score": 0.014942025346507822,
+          "relevance": 0,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "-¿Qué quiere usted que haga? -replicó la mujerci-ta, en pie, y levantando los brazos para que la viera mejor-. Vea usted: mi padre era como yo; mi madre, lo mismo; mi hermano, también, a igualmente mi hermana. Trabajo pa"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0200",
+          "score": 0.014924541984494256,
+          "relevance": 0,
+          "title": "Los pazos de Ulloa",
+          "author": "Emilia Pardo Bazán",
+          "excerpt": "—Bien se habla...—pronunció sordamente—. Decir es una cosa y hacer es otra... Las dificultades se tocan en la práctica. Si echo á ese enemigo, no encuentro quien me guise ni quien venga á servirme. Su padre... ¿Usted no "
+        },
+        {
+          "rank": 8,
+          "document_id": "F0265",
+          "score": 0.014738589609512732,
+          "relevance": 0,
+          "title": "Pepita Jiménez",
+          "author": "Juan Valera",
+          "excerpt": "A nadie debe quedar la menor duda en que don Luis y Pepita, enlazados por un amor irresistible, casi de la misma edad, hermosa ella, él gallardo y agraciado, y discretos y llenos de bondad los dos, vivieron largos años, "
+        },
+        {
+          "rank": 9,
+          "document_id": "F0225",
+          "score": 0.01280158954404281,
+          "relevance": 0,
+          "title": "Madame Bovary",
+          "author": "Gustave Flaubert",
+          "excerpt": "A menudo, cuando Charles había salido, iba a coger del armario, entre los pliegues de la ropa donde la había dejado, la petaca de seda verde. La miraba, la abría, e incluso olfateaba el olor de su forro, mezclado de verb"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0003",
+          "score": 0.012767113417060062,
+          "relevance": 0,
+          "title": "Al faro",
+          "author": "Virginia Woolf",
+          "excerpt": "No, pensó, reuniendo algunas de las imágenes que había recortado —un frigorífico, una cortadora de césped, un caballero en traje de noche—: los niños nunca olvidan. Por eso era tan importante lo que uno decía y lo que un"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0282",
+          "score": 0.857147,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "Mientras el anciano le arrugaba la frente y le pintaba las mandíbulas de negro y azul, escuchaba distraídamente la voz del joven y rollizo jesuita que le ordenaba hablar alto y exponer sus puntos con claridad. Podía oír "
+        },
+        {
+          "rank": 2,
+          "document_id": "F0283",
+          "score": 0.854971,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "—Os pediré, por lo tanto, mis queridos muchachos, que apartéis de vuestras mentes durante estos pocos días todos los pensamientos mundanos, ya sean de estudio, placer o ambición, y que prestéis toda vuestra atención al e"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0268",
+          "score": 0.853894,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Desde ese momento poco nos importa que se nos aparezcan como verdaderos los actos y emociones de esos seres de nuevo género, porque ya las hemos hecho nuestras, en nosotros se producen, y ellas sojuzgan, mientras vamos v"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0258",
+          "score": 0.853599,
+          "relevance": 1,
+          "title": "Pepita Jiménez",
+          "author": "Juan Valera",
+          "excerpt": "En cuanto a él, según me explicó, hasta cierto punto las había también llevado; pero se lisonjeaba de que no fuesen definitivas, porque Pepita le distinguía tanto, y le mostraba tan grande afecto, que, si aquello no era "
+        },
+        {
+          "rank": 5,
+          "document_id": "F0298",
+          "score": 0.852764,
+          "relevance": 0,
+          "title": "Sonata de primavera",
+          "author": "Ramon María del Valle Inclán",
+          "excerpt": "Yo estaba tan conmovido que, como en sueños, percibí la voz del viejo mayordomo: Hablaba después de un profundo silencio: -Si merezco el honor... Perdonad, pero ahora van a llevarse esa pobre obra de mis manos pecadoras."
+        },
+        {
+          "rank": 6,
+          "document_id": "F0085",
+          "score": 0.852131,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "En él, algún principio vital extraño encontró su máxima expresión, y mientras su cuerpo se fortalecía, se desarrollaba y luchaba, su mente también crecía. Todo esto, con la ayuda diabólica con que cuenta seguramente, pue"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0261",
+          "score": 0.851418,
+          "relevance": 2,
+          "title": "Pepita Jiménez",
+          "author": "Juan Valera",
+          "excerpt": "Cuando Pepita y yo nos damos la mano, no es ya como al principio. Ambos hacemos un esfuerzo de voluntad, y nos transmitimos, por nuestras diestras enlazadas, todas las palpitaciones del corazón. Se diría que, por arte di"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0240",
+          "score": 0.851141,
+          "relevance": 0,
+          "title": "Misericordia",
+          "author": "Benito Pérez Galdós",
+          "excerpt": "Gracias a los cuidados de Doña Paca, asistida de las chicas de la cordonera, pronto se repuso Ponte de aquella nueva manifestación de su mal, y al anochecer, conversando con la dama rondeña, convinieron ambos en que D. R"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0235",
+          "score": 0.850912,
+          "relevance": 0,
+          "title": "Misericordia",
+          "author": "Benito Pérez Galdós",
+          "excerpt": "Por otro estilo, y con organismo totalmente distinto del de su hermano, la niña daba también mucha guerra. Desde los doce años se desarrolló en ella el neurosismo en un grado tal, que las dos madres no sabían cómo templa"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0125",
+          "score": 0.850773,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "LOS INMORTALES Hasta nosotros sube de los confines del mundo el anhelo febril de la vida: con el lujo la miseria confundida, vaho sangriento de mil fúnebres festines, espasmos de deleite, afanes, espantos, manos de crimi"
+        }
+      ]
+    },
+    {
+      "query_id": "Q08",
+      "difficulty_level": "2",
+      "query": "Una persona necesita cuidados por su estado de salud.",
+      "n_relevant_qrels": 14,
+      "stage_i_best": {
+        "P_at_10": 0.0,
+        "R_at_10": 0.0,
+        "F1_at_10": 0.0,
+        "RR": 0.0,
+        "nDCG_at_10": 0.0
+      },
+      "embeddings": {
+        "P_at_10": 0.1,
+        "R_at_10": 0.07142857142857142,
+        "F1_at_10": 0.08333333333333333,
+        "RR": 0.3333333333333333,
+        "nDCG_at_10": 0.11004588314904008
+      },
+      "delta_nDCG_at_10": 0.110046,
+      "delta_P_at_10": 0.1,
+      "delta_RR": 0.333333,
+      "outcome_ndcg": "mejor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0254",
+          "score": 0.06469469046799142,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Al principio, Meg no tuvo inconveniente en aceptarlo y sintió cierto alivio al saber que John pasaría un buen rato en lugar de dormitar en la sala o dar vueltas por la casa haciendo ruido y despertando a los niños. Sin e"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0128",
+          "score": 0.062469504755442426,
+          "relevance": 0,
+          "title": "El principito",
+          "author": "Antoine de Saint-Exupéry",
+          "excerpt": "Me llevó mucho tiempo comprender de dónde venía. El principito, que me hacía muchas preguntas, nunca parecía oír las mías. Fueron algunas palabras pronunciadas al azar las que, poco a poco, me lo revelaron todo. Así, cua"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0123",
+          "score": 0.05392598510399418,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Para el martes por la noche había invitado a la hermosa y admirable muchacha del «Aguila Negra», y no me costó poco trabajo pasar el tiempo hasta entonces. Y cuando por fin llegó el martes, se me había hecho clara, hasta"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0268",
+          "score": 0.0513623148489696,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Desde ese momento poco nos importa que se nos aparezcan como verdaderos los actos y emociones de esos seres de nuevo género, porque ya las hemos hecho nuestras, en nosotros se producen, y ellas sojuzgan, mientras vamos v"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0148",
+          "score": 0.048131095111188946,
+          "relevance": 0,
+          "title": "El Sombrero de Tres Picos",
+          "author": "Pedro Antonio de Alarcón",
+          "excerpt": "Comenzaba este largo siglo, que ya va de vencida.—No se sabe fijamente el año: sólo consta que era después del de 4 y antes del de 8. Reinaba, pues, todavía en España Don Carlos IV de Borbón; por la gracia de Dios, según"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0149",
+          "score": 0.048056933133221263,
+          "relevance": 0,
+          "title": "El Sombrero de Tres Picos",
+          "author": "Pedro Antonio de Alarcón",
+          "excerpt": "Eran las dos de una tarde de Octubre. El esquilón de la Catedral tocaba a vísperas,—lo cual equivale a decir que ya habían comido todas las personas principales de la ciudad. Los canónigos se dirigían al coro, y los segl"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0107",
+          "score": 0.04745789978762495,
+          "relevance": 0,
+          "title": "El conde de Montecristo",
+          "author": "Alejandro Dumas",
+          "excerpt": "» No, no; lastimado, siempre lastimado. Todavía insistís vos, que sois ahora una sirena más bien que una mujer, en mirarme con esa mirada encantadora y expresiva que me recuerda que debo avergonzarme. Entonces, sea; sí, "
+        },
+        {
+          "rank": 8,
+          "document_id": "F0117",
+          "score": 0.046157260278654154,
+          "relevance": 0,
+          "title": "El extraño caso del Dr. Jekyll y Mr. Hyde",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "Fue una crisis tan fuerte, aunque no durara mucho, que me dejó casi desvanecido. Cuando, más tarde, poco a poco me recuperé, me di cuenta de un cambio en mi forma de pensar: mayor audacia, desprecio del peligro, desligad"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0175",
+          "score": 0.04592344818440651,
+          "relevance": 0,
+          "title": "La isla del tesoro",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "Pasó mucho más tiempo del que el Caballero Trelawney se imaginó al principio, antes de que estuviésemos listos para hacernos á la mar, y ninguno de nuestros planes primitivos pudo llevarse á ejecución, ni aun el de que e"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0202",
+          "score": 0.04501947513540523,
+          "relevance": 0,
+          "title": "Los pazos de Ulloa",
+          "author": "Emilia Pardo Bazán",
+          "excerpt": "Don Pedro volvió á bajar la escalera rápidamente silbando una riveirana, y el capellán, al pronto, se quedó inmóvil. Pasóse luego la mano por la frente, donde rezumaba un sudorcillo. Miró á la pared. Entre varias estampi"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0118",
+          "score": 0.863613,
+          "relevance": 0,
+          "title": "El Horla",
+          "author": "Guy de Maupassant",
+          "excerpt": "8 de mayo ¡Qué hermoso día! He pasado toda la mañana tendido sobre la hierba, delante de mi casa, bajo el enorme plátano que la cubre, la resguarda y le da sombra. Adoro esta región, y me gusta vivir aquí porque he echad"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0085",
+          "score": 0.860426,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "En él, algún principio vital extraño encontró su máxima expresión, y mientras su cuerpo se fortalecía, se desarrollaba y luchaba, su mente también crecía. Todo esto, con la ayuda diabólica con que cuenta seguramente, pue"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0078",
+          "score": 0.859436,
+          "relevance": 2,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "Carta de Abraham Helsing, Doctor en Medicina, Filosofía y Letras, etc., al doctor Seward 3 de septiembre \"Mi buen amigo: \"Cuando he recibido su carta ya estoy de camino hacia usted. Por buena fortuna puedo partir de inme"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0283",
+          "score": 0.857629,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "—Os pediré, por lo tanto, mis queridos muchachos, que apartéis de vuestras mentes durante estos pocos días todos los pensamientos mundanos, ya sean de estudio, placer o ambición, y que prestéis toda vuestra atención al e"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0123",
+          "score": 0.85721,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Para el martes por la noche había invitado a la hermosa y admirable muchacha del «Aguila Negra», y no me costó poco trabajo pasar el tiempo hasta entonces. Y cuando por fin llegó el martes, se me había hecho clara, hasta"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0202",
+          "score": 0.855191,
+          "relevance": 0,
+          "title": "Los pazos de Ulloa",
+          "author": "Emilia Pardo Bazán",
+          "excerpt": "Don Pedro volvió á bajar la escalera rápidamente silbando una riveirana, y el capellán, al pronto, se quedó inmóvil. Pasóse luego la mano por la frente, donde rezumaba un sudorcillo. Miró á la pared. Entre varias estampi"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0021",
+          "score": 0.85465,
+          "relevance": 0,
+          "title": "El crimen y el castigo",
+          "author": "Fiódor Dostoyevski",
+          "excerpt": "—Tal es mi carácter; ¿querrá usted creer, querrá usted creer, señor, que me he bebido hasta sus medias? No digo sus zapatos, porque esto se comprendería, hasta cierto punto; pero son sus medias, sus medias, las que yo me"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0122",
+          "score": 0.854638,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Volvimos a aquella primera habitación para tomar café y licor, quizás esto viniera un poco en nuestro auxilio. Pero entonces me fijé de nuevo en el príncipe de los poetas, aunque había sido colocado a un lado sobre una c"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0126",
+          "score": 0.851931,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Descendimos y estuvimos contemplando aquella hoguera. Se quemó por completo, rápidamente; entretanto preparamos unos troncos de madera y lo empujamos hacia un lado, echándolo por encima del borde de la carretera al abism"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0051",
+          "score": 0.85176,
+          "relevance": 0,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "«Mamá -me contestó llorando-, soy muy joven -lo era realmente- y casi no sé si tengo corazón.» « Entonces, querida mía -le dije-, puedes estar segura de que está libre. De todos modos, el doctor Strong está en una gran i"
+        }
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "difficulty_level": "2",
+      "query": "La música forma parte de una experiencia emocional o social.",
+      "n_relevant_qrels": 12,
+      "stage_i_best": {
+        "P_at_10": 0.2,
+        "R_at_10": 0.16666666666666666,
+        "F1_at_10": 0.1818181818181818,
+        "RR": 1.0,
+        "nDCG_at_10": 0.2972740067446765
+      },
+      "embeddings": {
+        "P_at_10": 0.2,
+        "R_at_10": 0.16666666666666666,
+        "F1_at_10": 0.1818181818181818,
+        "RR": 1.0,
+        "nDCG_at_10": 0.35384496218802086
+      },
+      "delta_nDCG_at_10": 0.056571,
+      "delta_P_at_10": 0.0,
+      "delta_RR": 0.0,
+      "outcome_ndcg": "mejor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0120",
+          "score": 0.14486950853947664,
+          "relevance": 2,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Aparté mi vaso, que la tabernera quería volver a llenarme, y me levanté. Ya no necesitaba más vino. La huella de oro había relampagueado, me había hecho recordar lo eterno, a Mozart y a las estrellas. Podía volver a resp"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0127",
+          "score": 0.0663769002118155,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Del torrente infinito de seducciones, de vicios, de complicaciones, volvía yo a surgir callado, tranquilo, animado, saturado de ciencia, sabio, con gran experiencia, maduro para Armanda. Como última figura en mi mitologí"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0266",
+          "score": 0.055384877562171135,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Nos quedamos todos pendientes de las noticias del enemigo que la abuela nos iba a traer, como si dudáramos entre un gran número de posibles asaltantes, y en seguida mi abuelo decía: «Me parece la voz de Swann». En efecto"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0272",
+          "score": 0.050220196095182544,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Claro que el «cogollito» no guardaba ninguna relación con la clase social en que se movía Swann, y un puro hombre de mundo hubiera considerado que no valía la pena de gozar una posición excepcional, como la de Swann, par"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0205",
+          "score": 0.04482795266757944,
+          "relevance": 0,
+          "title": "Los pazos de Ulloa",
+          "author": "Emilia Pardo Bazán",
+          "excerpt": "¿Fué una gota de la sangre de Moscoso, que realmente corría por sus venas y que, con la misteriosa energía de la transmisión hereditaria, le guió la voluntad como por medio de una rienda? ¿Fué temprano fruto de las lecci"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0124",
+          "score": 0.044451836898983674,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Pero él no abordaba en modo alguno estas cuestiones, y mientras que yo, por cortesía hacia él, o más verdaderamente hacia Armanda, emprendía algo así como una justificación teórico-musical del jazz, se sonreía inofensivo"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0184",
+          "score": 0.04360870502680997,
+          "relevance": 0,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "Hasta la caída de la tarde no se despertó Gregorio de su profundo sueño, similar a una pérdida de conocimiento. Seguramente no se hubiese despertado mucho más tarde, aun sin ser molestado, porque se sentía suficientement"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0242",
+          "score": 0.04185016341265212,
+          "relevance": 1,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "\"Mi cariño y un beso a cada una. Diles que pienso en ellas durante el día, y por la noche oro por ellas, y siempre encuentro en su cariño el mejor consuelo. Un año de espera para verlas parece interminable, pero recuérda"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0096",
+          "score": 0.04002434220233952,
+          "relevance": 0,
+          "title": "El conde de Montecristo",
+          "author": "Alejandro Dumas",
+          "excerpt": "Me batiría por una fruslería, por un insulto, por una palabra, por una bofetada, y eso con tanto más desprecio cuanto que, gracias a la habilidad que he adquirido en todos los ejercicios de armas y en la costumbre que te"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0182",
+          "score": 0.038109136205700125,
+          "relevance": 0,
+          "title": "La metamorfosis",
+          "author": "Franz Kafka",
+          "excerpt": "¿Qué iba a hacer ahora? El siguiente tren salía a las siete, para cogerlo tendría que haberse dado una prisa loca, el muestrario todavía no estaba empaquetado, y él mismo no se encontraba especialmente espabilado y ágil;"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0120",
+          "score": 0.873744,
+          "relevance": 2,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Aparté mi vaso, que la tabernera quería volver a llenarme, y me levanté. Ya no necesitaba más vino. La huella de oro había relampagueado, me había hecho recordar lo eterno, a Mozart y a las estrellas. Podía volver a resp"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0127",
+          "score": 0.862959,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Del torrente infinito de seducciones, de vicios, de complicaciones, volvía yo a surgir callado, tranquilo, animado, saturado de ciencia, sabio, con gran experiencia, maduro para Armanda. Como última figura en mi mitologí"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0118",
+          "score": 0.862335,
+          "relevance": 0,
+          "title": "El Horla",
+          "author": "Guy de Maupassant",
+          "excerpt": "8 de mayo ¡Qué hermoso día! He pasado toda la mañana tendido sobre la hierba, delante de mi casa, bajo el enorme plátano que la cubre, la resguarda y le da sombra. Adoro esta región, y me gusta vivir aquí porque he echad"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0125",
+          "score": 0.859281,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "LOS INMORTALES Hasta nosotros sube de los confines del mundo el anhelo febril de la vida: con el lujo la miseria confundida, vaho sangriento de mil fúnebres festines, espasmos de deleite, afanes, espantos, manos de crimi"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0268",
+          "score": 0.855895,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Desde ese momento poco nos importa que se nos aparezcan como verdaderos los actos y emociones de esos seres de nuevo género, porque ya las hemos hecho nuestras, en nosotros se producen, y ellas sojuzgan, mientras vamos v"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0124",
+          "score": 0.854176,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Pero él no abordaba en modo alguno estas cuestiones, y mientras que yo, por cortesía hacia él, o más verdaderamente hacia Armanda, emprendía algo así como una justificación teórico-musical del jazz, se sonreía inofensivo"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0288",
+          "score": 0.853213,
+          "relevance": 0,
+          "title": "Sonata de estío",
+          "author": "Ramón María del Valle Inclán",
+          "excerpt": "Descansé en un bohío levantado en medio de las ruinas, y adormecí en la hamaca colgada de un cedro gigantesco que daba sombra a la puerta. El campo se hundía lentamente en el silencio amoroso y lleno de suspiros de un at"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0173",
+          "score": 0.852751,
+          "relevance": 2,
+          "title": "La corza blanca",
+          "author": "Gustavo Adolfo Bécquer",
+          "excerpt": "- El arquero que velaba en lo alto de la torre ha reclinado su pesada cabeza en el muro. - Al cazador furtivo que esperaba sorprender la res lo ha sorprendido el sueño. - El pastor que aguarda el día consultando las estr"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0122",
+          "score": 0.852372,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Volvimos a aquella primera habitación para tomar café y licor, quizás esto viniera un poco en nuestro auxilio. Pero entonces me fijé de nuevo en el príncipe de los poetas, aunque había sido colocado a un lado sobre una c"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0298",
+          "score": 0.852238,
+          "relevance": 0,
+          "title": "Sonata de primavera",
+          "author": "Ramon María del Valle Inclán",
+          "excerpt": "Yo estaba tan conmovido que, como en sueños, percibí la voz del viejo mayordomo: Hablaba después de un profundo silencio: -Si merezco el honor... Perdonad, pero ahora van a llevarse esa pobre obra de mis manos pecadoras."
+        }
+      ]
+    },
+    {
+      "query_id": "Q10",
+      "difficulty_level": "2",
+      "query": "La apariencia física de alguien provoca una impresión o un juicio sobre esa persona.",
+      "n_relevant_qrels": 12,
+      "stage_i_best": {
+        "P_at_10": 0.2,
+        "R_at_10": 0.16666666666666666,
+        "F1_at_10": 0.1818181818181818,
+        "RR": 0.3333333333333333,
+        "nDCG_at_10": 0.12690829231785733
+      },
+      "embeddings": {
+        "P_at_10": 0.0,
+        "R_at_10": 0.0,
+        "F1_at_10": 0.0,
+        "RR": 0.0,
+        "nDCG_at_10": 0.0
+      },
+      "delta_nDCG_at_10": -0.126908,
+      "delta_P_at_10": -0.2,
+      "delta_RR": -0.333333,
+      "outcome_ndcg": "peor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0273",
+          "score": 0.05544043607400899,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "—¿Pero hay todavía gente que llama a Potain? —dijo la señora de Verdurin. —Señora —dijo Cottard, con tono de afectada discreción—, tenga en cuenta que está usted hablando de un compañero mío, mejor dicho, de uno de mis m"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0076",
+          "score": 0.05369570948151007,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "1 de agosto. Hace una hora que llegué aquí arriba con Lucy, y tuvimos la más interesante conversación con mi viejo amigo y los otros dos que siempre vienen y le hacen compañía. Él es evidentemente el oráculo del grupo, y"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0128",
+          "score": 0.04989827049481759,
+          "relevance": 1,
+          "title": "El principito",
+          "author": "Antoine de Saint-Exupéry",
+          "excerpt": "Me llevó mucho tiempo comprender de dónde venía. El principito, que me hacía muchas preguntas, nunca parecía oír las mías. Fueron algunas palabras pronunciadas al azar las que, poco a poco, me lo revelaron todo. Así, cua"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0270",
+          "score": 0.04876714466505441,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "La miré primero con esa mirada que es algo que el verbo de los ojos, ventana a que se asoman todos los sentidos, ansiosos y petrificados; mirada que querría tocar, capturar, llevarse el cuerpo que está mirando, y con él "
+        },
+        {
+          "rank": 5,
+          "document_id": "F0011",
+          "score": 0.037945814119811204,
+          "relevance": 0,
+          "title": "Bola de sebo",
+          "author": "Guy de Maupassant",
+          "excerpt": "El gordo posadero se fue. Entonces, Bola de Sebo fue rodeada, interrogada, y todos le pidieron que revelara el misterio de su visita. Ella se resistió al principio; pero la exasperación no tardó en dominar: \"¿Qué quiere?"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0133",
+          "score": 0.03699899179121035,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "\"No pretendo ser un orador de éxito\", dijo K. después de esta reflexión, \"eso es probablemente más de lo que soy capaz de todos modos. Estoy seguro de que el juez de instrucción puede hablar mucho mejor que yo, después d"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0149",
+          "score": 0.035095821762110284,
+          "relevance": 2,
+          "title": "El Sombrero de Tres Picos",
+          "author": "Pedro Antonio de Alarcón",
+          "excerpt": "Eran las dos de una tarde de Octubre. El esquilón de la Catedral tocaba a vísperas,—lo cual equivale a decir que ya habían comido todas las personas principales de la ciudad. Los canónigos se dirigían al coro, y los segl"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0203",
+          "score": 0.03398383603409598,
+          "relevance": 0,
+          "title": "Los pazos de Ulloa",
+          "author": "Emilia Pardo Bazán",
+          "excerpt": "Dio cuerda á su velón, y apoyando los codos sobre la mesa intentó leer en las obras de Balmes, que le había prestado el cura de Naya, y en cuya lectura encontraba grato solaz su espíritu, prefiriendo el trato con tan sim"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0283",
+          "score": 0.03334027994867047,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "—Os pediré, por lo tanto, mis queridos muchachos, que apartéis de vuestras mentes durante estos pocos días todos los pensamientos mundanos, ya sean de estudio, placer o ambición, y que prestéis toda vuestra atención al e"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0040",
+          "score": 0.032615015809186916,
+          "relevance": 0,
+          "title": "Cumbres Borrascosas",
+          "author": "Emily Brontë",
+          "excerpt": "—Y sin embargo —interrumpí—, no tiene usted escrúpulos en arruinar del todo las esperanzas de su perfecta recuperación, metiéndose ahora en su recuerdo, cuando casi le había olvidado, y envolviéndola en una nueva agitaci"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0137",
+          "score": 0.860376,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "Eso es lo que significa el término absolución aparente\". K. guardó silencio. \"Está claro que usted no cree que una absolución aparente ofrezca muchas ventajas\", dijo el pintor, \"tal vez le convenga más el aplazamiento. ¿"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0134",
+          "score": 0.859791,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "A tenor de la experiencia que K. tenía de ellos hasta el momento, eso parecía incluso probable, salvo que si se permitía que el tribunal decayera de esa manera no sólo humillaría al acusado sino que le daría más ánimos q"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0133",
+          "score": 0.858877,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "\"No pretendo ser un orador de éxito\", dijo K. después de esta reflexión, \"eso es probablemente más de lo que soy capaz de todos modos. Estoy seguro de que el juez de instrucción puede hablar mucho mejor que yo, después d"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0286",
+          "score": 0.858016,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "—Soy una persona sencilla —dijo Davin—. Lo sabes. Cuando me contaste esa noche en Harcourt Street esas cosas sobre tu vida privada, te juro por Dios, Stevie, que no pude cenar. Estuve bastante mal. Estuve despierto mucho"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0132",
+          "score": 0.857127,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "Se dijo en secreto que había logrado acelerar las cosas al dejar que los policías se olvidaran de obligarle a bañarse. Los observó para ver si se acordaban después de todo, pero por supuesto nunca se les ocurrió, aunque "
+        },
+        {
+          "rank": 6,
+          "document_id": "F0282",
+          "score": 0.856982,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "Mientras el anciano le arrugaba la frente y le pintaba las mandíbulas de negro y azul, escuchaba distraídamente la voz del joven y rollizo jesuita que le ordenaba hablar alto y exponer sus puntos con claridad. Podía oír "
+        },
+        {
+          "rank": 7,
+          "document_id": "F0135",
+          "score": 0.856279,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "Una tarde -K. estaba muy ocupado en ese momento, preparando el correo-, el tío de K., Karl, un pequeño propietario de tierras rurales, entró en la sala, abriéndose paso entre dos de los empleados que traían unos papeles."
+        },
+        {
+          "rank": 8,
+          "document_id": "F0122",
+          "score": 0.856037,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Volvimos a aquella primera habitación para tomar café y licor, quizás esto viniera un poco en nuestro auxilio. Pero entonces me fijé de nuevo en el príncipe de los poetas, aunque había sido colocado a un lado sobre una c"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0283",
+          "score": 0.855808,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "—Os pediré, por lo tanto, mis queridos muchachos, que apartéis de vuestras mentes durante estos pocos días todos los pensamientos mundanos, ya sean de estudio, placer o ambición, y que prestéis toda vuestra atención al e"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0258",
+          "score": 0.855776,
+          "relevance": 0,
+          "title": "Pepita Jiménez",
+          "author": "Juan Valera",
+          "excerpt": "En cuanto a él, según me explicó, hasta cierto punto las había también llevado; pero se lisonjeaba de que no fuesen definitivas, porque Pepita le distinguía tanto, y le mostraba tan grande afecto, que, si aquello no era "
+        }
+      ]
+    },
+    {
+      "query_id": "Q11",
+      "difficulty_level": "3",
+      "query": "La subsistencia de una persona depende de la ayuda material de otras.",
+      "n_relevant_qrels": 12,
+      "stage_i_best": {
+        "P_at_10": 0.0,
+        "R_at_10": 0.0,
+        "F1_at_10": 0.0,
+        "RR": 0.0,
+        "nDCG_at_10": 0.0
+      },
+      "embeddings": {
+        "P_at_10": 0.2,
+        "R_at_10": 0.16666666666666666,
+        "F1_at_10": 0.1818181818181818,
+        "RR": 0.5,
+        "nDCG_at_10": 0.2082936658103318
+      },
+      "delta_nDCG_at_10": 0.208294,
+      "delta_P_at_10": 0.2,
+      "delta_RR": 0.5,
+      "outcome_ndcg": "mejor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0128",
+          "score": 0.06111265087983809,
+          "relevance": 0,
+          "title": "El principito",
+          "author": "Antoine de Saint-Exupéry",
+          "excerpt": "Me llevó mucho tiempo comprender de dónde venía. El principito, que me hacía muchas preguntas, nunca parecía oír las mías. Fueron algunas palabras pronunciadas al azar las que, poco a poco, me lo revelaron todo. Así, cua"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0273",
+          "score": 0.04850027839239696,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "—¿Pero hay todavía gente que llama a Potain? —dijo la señora de Verdurin. —Señora —dijo Cottard, con tono de afectada discreción—, tenga en cuenta que está usted hablando de un compañero mío, mejor dicho, de uno de mis m"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0270",
+          "score": 0.04778184825674966,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "La miré primero con esa mirada que es algo que el verbo de los ojos, ventana a que se asoman todos los sentidos, ansiosos y petrificados; mirada que querría tocar, capturar, llevarse el cuerpo que está mirando, y con él "
+        },
+        {
+          "rank": 4,
+          "document_id": "F0076",
+          "score": 0.043842363202141445,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "1 de agosto. Hace una hora que llegué aquí arriba con Lucy, y tuvimos la más interesante conversación con mi viejo amigo y los otros dos que siempre vienen y le hacen compañía. Él es evidentemente el oráculo del grupo, y"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0149",
+          "score": 0.04298342771041789,
+          "relevance": 0,
+          "title": "El Sombrero de Tres Picos",
+          "author": "Pedro Antonio de Alarcón",
+          "excerpt": "Eran las dos de una tarde de Octubre. El esquilón de la Catedral tocaba a vísperas,—lo cual equivale a decir que ya habían comido todas las personas principales de la ciudad. Los canónigos se dirigían al coro, y los segl"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0244",
+          "score": 0.041389154358371115,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "—Cómo has aprendido a mantenerte tranquila? Eso es lo que encuentro difícil, porque las palabras mordaces saltan de mis labios antes de que me dé cuenta, y cuanto más digo, peor me pongo, hasta llegar a herir los sentimi"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0180",
+          "score": 0.03875567919966014,
+          "relevance": 0,
+          "title": "La isla del tesoro",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "—Me parece que tienen Vds. pudriéndoseles de calladas una lía de cosas que buscan aire. ¡Pues abrir las escotillas y soltarlas, sin melindres, amigos, ó si no, apartarse!, dijo Silver escupiendo con el más altivo desdén."
+        },
+        {
+          "rank": 8,
+          "document_id": "F0008",
+          "score": 0.03824294512612177,
+          "relevance": 0,
+          "title": "Al faro",
+          "author": "Virginia Woolf",
+          "excerpt": "Tanto depende entonces, pensó Lily Briscoe, mirando el mar que casi no tenía mancha, que era tan suave que las velas y las nubes parecían incrustadas en su azul, tanto depende, pensó, de la distancia: de si las personas "
+        },
+        {
+          "rank": 9,
+          "document_id": "F0133",
+          "score": 0.03776193786912031,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "\"No pretendo ser un orador de éxito\", dijo K. después de esta reflexión, \"eso es probablemente más de lo que soy capaz de todos modos. Estoy seguro de que el juez de instrucción puede hablar mucho mejor que yo, después d"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0106",
+          "score": 0.036107907233705945,
+          "relevance": 0,
+          "title": "El conde de Montecristo",
+          "author": "Alejandro Dumas",
+          "excerpt": "-Sí -dijo Morrel-, acabo de salir de una casa en que la muerte ha entrado, para correr a vos. -¿Venis de casa de Morcef? -dijo Montecristo. -No -dijo Morrel-; ¿es que ha muerto alguien en casa de Morcef? -El general se h"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0258",
+          "score": 0.863077,
+          "relevance": 0,
+          "title": "Pepita Jiménez",
+          "author": "Juan Valera",
+          "excerpt": "En cuanto a él, según me explicó, hasta cierto punto las había también llevado; pero se lisonjeaba de que no fuesen definitivas, porque Pepita le distinguía tanto, y le mostraba tan grande afecto, que, si aquello no era "
+        },
+        {
+          "rank": 2,
+          "document_id": "F0021",
+          "score": 0.861143,
+          "relevance": 2,
+          "title": "El crimen y el castigo",
+          "author": "Fiódor Dostoyevski",
+          "excerpt": "—Tal es mi carácter; ¿querrá usted creer, querrá usted creer, señor, que me he bebido hasta sus medias? No digo sus zapatos, porque esto se comprendería, hasta cierto punto; pero son sus medias, sus medias, las que yo me"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0085",
+          "score": 0.859688,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "En él, algún principio vital extraño encontró su máxima expresión, y mientras su cuerpo se fortalecía, se desarrollaba y luchaba, su mente también crecía. Todo esto, con la ayuda diabólica con que cuenta seguramente, pue"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0254",
+          "score": 0.859676,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Al principio, Meg no tuvo inconveniente en aceptarlo y sintió cierto alivio al saber que John pasaría un buen rato en lugar de dormitar en la sala o dar vueltas por la casa haciendo ruido y despertando a los niños. Sin e"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0240",
+          "score": 0.857991,
+          "relevance": 0,
+          "title": "Misericordia",
+          "author": "Benito Pérez Galdós",
+          "excerpt": "Gracias a los cuidados de Doña Paca, asistida de las chicas de la cordonera, pronto se repuso Ponte de aquella nueva manifestación de su mal, y al anochecer, conversando con la dama rondeña, convinieron ambos en que D. R"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0126",
+          "score": 0.857605,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Descendimos y estuvimos contemplando aquella hoguera. Se quemó por completo, rápidamente; entretanto preparamos unos troncos de madera y lo empujamos hacia un lado, echándolo por encima del borde de la carretera al abism"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0122",
+          "score": 0.855887,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Volvimos a aquella primera habitación para tomar café y licor, quizás esto viniera un poco en nuestro auxilio. Pero entonces me fijé de nuevo en el príncipe de los poetas, aunque había sido colocado a un lado sobre una c"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0049",
+          "score": 0.855816,
+          "relevance": 2,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "Sé que no exagero, ni aun inconsciente o involuntariamente, la escasez de mis recursos y las dificultades de mi vida. Sé que si míster Quinion me daba alguna vez una propina la gastaba en comer o en tomar el té. Sé que t"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0283",
+          "score": 0.854338,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "—Os pediré, por lo tanto, mis queridos muchachos, que apartéis de vuestras mentes durante estos pocos días todos los pensamientos mundanos, ya sean de estudio, placer o ambición, y que prestéis toda vuestra atención al e"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0123",
+          "score": 0.854184,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Para el martes por la noche había invitado a la hermosa y admirable muchacha del «Aguila Negra», y no me costó poco trabajo pasar el tiempo hasta entonces. Y cuando por fin llegó el martes, se me había hecho clara, hasta"
+        }
+      ]
+    },
+    {
+      "query_id": "Q12",
+      "difficulty_level": "3",
+      "query": "Una persona disimula lo que siente para mantener una apariencia ante los demás.",
+      "n_relevant_qrels": 12,
+      "stage_i_best": {
+        "P_at_10": 0.1,
+        "R_at_10": 0.08333333333333333,
+        "F1_at_10": 0.0909090909090909,
+        "RR": 0.1,
+        "nDCG_at_10": 0.0636207881989517
+      },
+      "embeddings": {
+        "P_at_10": 0.1,
+        "R_at_10": 0.08333333333333333,
+        "F1_at_10": 0.0909090909090909,
+        "RR": 0.2,
+        "nDCG_at_10": 0.085143117641621
+      },
+      "delta_nDCG_at_10": 0.021522,
+      "delta_P_at_10": 0.0,
+      "delta_RR": 0.1,
+      "outcome_ndcg": "mejor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0118",
+          "score": 0.0980196058819607,
+          "relevance": 0,
+          "title": "El Horla",
+          "author": "Guy de Maupassant",
+          "excerpt": "8 de mayo ¡Qué hermoso día! He pasado toda la mañana tendido sobre la hierba, delante de mi casa, bajo el enorme plátano que la cubre, la resguarda y le da sombra. Adoro esta región, y me gusta vivir aquí porque he echad"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0005",
+          "score": 0.09299922810961002,
+          "relevance": 0,
+          "title": "Al faro",
+          "author": "Virginia Woolf",
+          "excerpt": "Bueno, que lo superen, pensó al terminar el capítulo. Sentía que había estado discutiendo con alguien y que había llevado la mejor parte. No podían superarlo, dijesen lo que dijesen; y su propia posición se hacía más seg"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0268",
+          "score": 0.07704347227345439,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Desde ese momento poco nos importa que se nos aparezcan como verdaderos los actos y emociones de esos seres de nuevo género, porque ya las hemos hecho nuestras, en nosotros se producen, y ellas sojuzgan, mientras vamos v"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0003",
+          "score": 0.07692119614025722,
+          "relevance": 0,
+          "title": "Al faro",
+          "author": "Virginia Woolf",
+          "excerpt": "No, pensó, reuniendo algunas de las imágenes que había recortado —un frigorífico, una cortadora de césped, un caballero en traje de noche—: los niños nunca olvidan. Por eso era tan importante lo que uno decía y lo que un"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0008",
+          "score": 0.06841105996944204,
+          "relevance": 0,
+          "title": "Al faro",
+          "author": "Virginia Woolf",
+          "excerpt": "Tanto depende entonces, pensó Lily Briscoe, mirando el mar que casi no tenía mancha, que era tan suave que las velas y las nubes parecían incrustadas en su azul, tanto depende, pensó, de la distancia: de si las personas "
+        },
+        {
+          "rank": 6,
+          "document_id": "F0004",
+          "score": 0.06542289845324302,
+          "relevance": 0,
+          "title": "Al faro",
+          "author": "Virginia Woolf",
+          "excerpt": "El señor Tansley levantó un martillo, lo blandió bien alto; pero comprendiendo, según descendía, que no podía aplastar a esa mariposa con semejante instrumento, dijo solo que nunca había estado mareado en su vida. Pero e"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0252",
+          "score": 0.06465978171950205,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Jo levantó la vista, luego la bajó y, sonrojándose, susurró: —Tal vez esté equivocada y sea una simple cuestión de vanidad, pero temo que Laurie esté tomándome demasiado cariño. —Entonces, ¿tú no le quieres del mismo mod"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0276",
+          "score": 0.06364136046826721,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Cuando no podía saber adónde iba su querida, habríale bastado para calmar la angustia que sentía al quedarse solo, y contra la cual no había más específico que la presencia de Odette, la felicidad de estar con ella (espe"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0128",
+          "score": 0.062469504755442426,
+          "relevance": 0,
+          "title": "El principito",
+          "author": "Antoine de Saint-Exupéry",
+          "excerpt": "Me llevó mucho tiempo comprender de dónde venía. El principito, que me hacía muchas preguntas, nunca parecía oír las mías. Fueron algunas palabras pronunciadas al azar las que, poco a poco, me lo revelaron todo. Así, cua"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0050",
+          "score": 0.05953405577875873,
+          "relevance": 2,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "-Tenía una hermana que era su favorita -continuó---, una criatura muy buena y muy cariñosa para él; pero hizo como todas las mujeres, y se casó, y el marido hizo lo que hacen todos, y la hizo desgraciada. El efecto de su"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0133",
+          "score": 0.86577,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "\"No pretendo ser un orador de éxito\", dijo K. después de esta reflexión, \"eso es probablemente más de lo que soy capaz de todos modos. Estoy seguro de que el juez de instrucción puede hablar mucho mejor que yo, después d"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0132",
+          "score": 0.864743,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "Se dijo en secreto que había logrado acelerar las cosas al dejar que los policías se olvidaran de obligarle a bañarse. Los observó para ver si se acordaban después de todo, pero por supuesto nunca se les ocurrió, aunque "
+        },
+        {
+          "rank": 3,
+          "document_id": "F0139",
+          "score": 0.861436,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "La víspera del trigésimo primer cumpleaños de K. -era alrededor de las nueve de la noche, la hora en que las calles estaban tranquilas- dos hombres llegaron a donde él vivía. En batas, pálidos y gordos, con sombreros de "
+        },
+        {
+          "rank": 4,
+          "document_id": "F0220",
+          "score": 0.861379,
+          "relevance": 0,
+          "title": "Los tres mosqueteros",
+          "author": "Alejandro Dumas",
+          "excerpt": "Capítulo LII Primera jornada de cautividad Volvamos a Milady, a la que una mirada lanzada sobre las costas de Francia nos ha hecho perder la vista un instante. La volvemos a encontrar en la posición desesperada en que lo"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0050",
+          "score": 0.860147,
+          "relevance": 2,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "-Tenía una hermana que era su favorita -continuó---, una criatura muy buena y muy cariñosa para él; pero hizo como todas las mujeres, y se casó, y el marido hizo lo que hacen todos, y la hizo desgraciada. El efecto de su"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0077",
+          "score": 0.859965,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "Si era hombre o bestia, es algo que no puedo decir. No esperé a poder echar otra mirada, sino que descendí corriendo las gradas hasta el muelle y me apresuré a través del mercado de pescado hasta el puente, que era el ún"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0085",
+          "score": 0.859202,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "En él, algún principio vital extraño encontró su máxima expresión, y mientras su cuerpo se fortalecía, se desarrollaba y luchaba, su mente también crecía. Todo esto, con la ayuda diabólica con que cuenta seguramente, pue"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0282",
+          "score": 0.85863,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "Mientras el anciano le arrugaba la frente y le pintaba las mandíbulas de negro y azul, escuchaba distraídamente la voz del joven y rollizo jesuita que le ordenaba hablar alto y exponer sus puntos con claridad. Podía oír "
+        },
+        {
+          "rank": 9,
+          "document_id": "F0135",
+          "score": 0.858567,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "Una tarde -K. estaba muy ocupado en ese momento, preparando el correo-, el tío de K., Karl, un pequeño propietario de tierras rurales, entró en la sala, abriéndose paso entre dos de los empleados que traían unos papeles."
+        },
+        {
+          "rank": 10,
+          "document_id": "F0137",
+          "score": 0.858306,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "Eso es lo que significa el término absolución aparente\". K. guardó silencio. \"Está claro que usted no cree que una absolución aparente ofrezca muchas ventajas\", dijo el pintor, \"tal vez le convenga más el aplazamiento. ¿"
+        }
+      ]
+    },
+    {
+      "query_id": "Q13",
+      "difficulty_level": "3",
+      "query": "El recuerdo de una experiencia anterior modifica la manera de vivir o comprender el presente.",
+      "n_relevant_qrels": 12,
+      "stage_i_best": {
+        "P_at_10": 0.1,
+        "R_at_10": 0.08333333333333333,
+        "F1_at_10": 0.0909090909090909,
+        "RR": 0.3333333333333333,
+        "nDCG_at_10": 0.03668196104968003
+      },
+      "embeddings": {
+        "P_at_10": 0.0,
+        "R_at_10": 0.0,
+        "F1_at_10": 0.0,
+        "RR": 0.0,
+        "nDCG_at_10": 0.0
+      },
+      "delta_nDCG_at_10": -0.036682,
+      "delta_P_at_10": -0.1,
+      "delta_RR": -0.333333,
+      "outcome_ndcg": "peor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0022",
+          "score": 0.06187983455093131,
+          "relevance": 0,
+          "title": "El crimen y el castigo",
+          "author": "Fiódor Dostoyevski",
+          "excerpt": "Cargado de oro puro y de diamantes podría estar el señor Ludjin, y mi hermana no consentiría en ser la manceba legítima de ese hombre. Y siendo esto así, ¿por qué se ha resuelto a casarse? ¿Cuál es la clave de este enigm"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0167",
+          "score": 0.052900921189394864,
+          "relevance": 0,
+          "title": "Frankenstein",
+          "author": "Mary Shelley",
+          "excerpt": "Transcurrió algún tiempo antes de que conociera la historia de mis amigos. Era tal que no podía dejar de producir una profunda impresión en mi mente, pues desvelaba innumerables circunstancias, todas especialmente intere"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0021",
+          "score": 0.044916112704692715,
+          "relevance": 1,
+          "title": "El crimen y el castigo",
+          "author": "Fiódor Dostoyevski",
+          "excerpt": "—Tal es mi carácter; ¿querrá usted creer, querrá usted creer, señor, que me he bebido hasta sus medias? No digo sus zapatos, porque esto se comprendería, hasta cierto punto; pero son sus medias, sus medias, las que yo me"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0121",
+          "score": 0.04403855060505441,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Cuando Fausto dice aquella sentencia tan famosa entre los maestros de escuela y admirada con tanto horror por el filisteo: Hay viviendo dos almas en mi pecho, entonces se olvida de Mefistófeles y de una multitud entera d"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0235",
+          "score": 0.04329694071161382,
+          "relevance": 0,
+          "title": "Misericordia",
+          "author": "Benito Pérez Galdós",
+          "excerpt": "Por otro estilo, y con organismo totalmente distinto del de su hermano, la niña daba también mucha guerra. Desde los doce años se desarrolló en ella el neurosismo en un grado tal, que las dos madres no sabían cómo templa"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0087",
+          "score": 0.04307549574686553,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "1 de noviembre. Hemos viajado todo el día a buena velocidad. Los caballos parecen saber que los estamos tratando con bondad, ya que demuestran la voluntad de avanzar al mejor paso. Hemos tenido algunos cambios y encontra"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0032",
+          "score": 0.03881229819142571,
+          "relevance": 0,
+          "title": "El crimen y el castigo",
+          "author": "Fiódor Dostoyevski",
+          "excerpt": "—¡Y ha matado usted...! ¡Y ha matado! —¿Pero cómo he matado? ¿Es así como se mata? ¿Se hace lo que yo he hecho cuando se va a asesinar a una persona? Ya te contaré alguna vez los pormenores. ¿Acaso he matado yo a la viej"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0060",
+          "score": 0.03696106354772864,
+          "relevance": 0,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "-Me consideraba respecto a ella como un refugio contra los peligros de la vida; me figuraba que a pesar de la desigualdad de nuestras edades podría vivir tranquila y dichosa a mi lado. Pero no crean que he dejado de pens"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0229",
+          "score": 0.03464794643376185,
+          "relevance": 0,
+          "title": "Madame Bovary",
+          "author": "Gustave Flaubert",
+          "excerpt": "—¡Bah! —interrumpió Canivet—, me parece, al contrario, que está usted predispuesto a la apoplejía. Y, por lo demás, no me extraña; porque ustedes, los señores farmacéuticos, están continuamente metidos en su cocina, lo c"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0085",
+          "score": 0.03424978902194944,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "En él, algún principio vital extraño encontró su máxima expresión, y mientras su cuerpo se fortalecía, se desarrollaba y luchaba, su mente también crecía. Todo esto, con la ayuda diabólica con que cuenta seguramente, pue"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0122",
+          "score": 0.869879,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Volvimos a aquella primera habitación para tomar café y licor, quizás esto viniera un poco en nuestro auxilio. Pero entonces me fijé de nuevo en el príncipe de los poetas, aunque había sido colocado a un lado sobre una c"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0268",
+          "score": 0.869134,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Desde ese momento poco nos importa que se nos aparezcan como verdaderos los actos y emociones de esos seres de nuevo género, porque ya las hemos hecho nuestras, en nosotros se producen, y ellas sojuzgan, mientras vamos v"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0164",
+          "score": 0.86823,
+          "relevance": 0,
+          "title": "Frankenstein",
+          "author": "Mary Shelley",
+          "excerpt": "Desde aquel día, la filosofía natural y particularmente la química se convirtieron prácticamente en mis únicas materias de estudio. Leí con avidez todos aquellos libros llenos de genialidades y sabiduría que los modernos"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0282",
+          "score": 0.866614,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "Mientras el anciano le arrugaba la frente y le pintaba las mandíbulas de negro y azul, escuchaba distraídamente la voz del joven y rollizo jesuita que le ordenaba hablar alto y exponer sus puntos con claridad. Podía oír "
+        },
+        {
+          "rank": 5,
+          "document_id": "F0116",
+          "score": 0.864617,
+          "relevance": 0,
+          "title": "El extraño caso del Dr. Jekyll y Mr. Hyde",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "Dudé bastante antes de pasar de la teoría a la práctica. Sabía bien que arriesgaba la vida, porque estaba clara la peligrosidad de una sustancia tan potente que penetrase y removiese desde los cimientos la misma fortalez"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0118",
+          "score": 0.864545,
+          "relevance": 0,
+          "title": "El Horla",
+          "author": "Guy de Maupassant",
+          "excerpt": "8 de mayo ¡Qué hermoso día! He pasado toda la mañana tendido sobre la hierba, delante de mi casa, bajo el enorme plátano que la cubre, la resguarda y le da sombra. Adoro esta región, y me gusta vivir aquí porque he echad"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0271",
+          "score": 0.863579,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "En vano le suplicaba ahora. En vano, recogiendo la llanura en mi campo visual, la registraba con mis ojos, que querían traerse de allí a una mujer. Me llegaba hasta del pórtico de San Andrés del Campo: nunca estaba allí "
+        },
+        {
+          "rank": 8,
+          "document_id": "F0085",
+          "score": 0.863173,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "En él, algún principio vital extraño encontró su máxima expresión, y mientras su cuerpo se fortalecía, se desarrollaba y luchaba, su mente también crecía. Todo esto, con la ayuda diabólica con que cuenta seguramente, pue"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0064",
+          "score": 0.862482,
+          "relevance": 0,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "Había visto mucho, había viajado mucho, y creo que había aprendido algo en mis viajes. Ahora ya he contado todo lo que me parecía necesario decir sobre esta larga ausencia... Sin embargo, he hecho una reserva. La he hech"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0143",
+          "score": 0.862226,
+          "relevance": 0,
+          "title": "El sabueso de los Baskerville",
+          "author": "Arthur Conan Doyle",
+          "excerpt": "Nos encontramos en una garganta angosta entre erizados picachos, que llevaba á un espacio descubierto, alfombrado de verde césped y salpicado de blanco por matas de hierba cana. En el centro de él se elevaban dos altas p"
+        }
+      ]
+    },
+    {
+      "query_id": "Q14",
+      "difficulty_level": "3",
+      "query": "Una diferencia de posición social condiciona la manera de tratar o valorar a alguien.",
+      "n_relevant_qrels": 12,
+      "stage_i_best": {
+        "P_at_10": 0.0,
+        "R_at_10": 0.0,
+        "F1_at_10": 0.0,
+        "RR": 0.0,
+        "nDCG_at_10": 0.0
+      },
+      "embeddings": {
+        "P_at_10": 0.0,
+        "R_at_10": 0.0,
+        "F1_at_10": 0.0,
+        "RR": 0.0,
+        "nDCG_at_10": 0.0
+      },
+      "delta_nDCG_at_10": 0.0,
+      "delta_P_at_10": 0.0,
+      "delta_RR": 0.0,
+      "outcome_ndcg": "igual",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0242",
+          "score": 0.05859022877771297,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "\"Mi cariño y un beso a cada una. Diles que pienso en ellas durante el día, y por la noche oro por ellas, y siempre encuentro en su cariño el mejor consuelo. Un año de espera para verlas parece interminable, pero recuérda"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0272",
+          "score": 0.05859022877771297,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Claro que el «cogollito» no guardaba ninguna relación con la clase social en que se movía Swann, y un puro hombre de mundo hubiera considerado que no valía la pena de gozar una posición excepcional, como la de Swann, par"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0087",
+          "score": 0.05684491214841006,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "1 de noviembre. Hemos viajado todo el día a buena velocidad. Los caballos parecen saber que los estamos tratando con bondad, ya que demuestran la voluntad de avanzar al mejor paso. Hemos tenido algunos cambios y encontra"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0022",
+          "score": 0.04546988617231417,
+          "relevance": 0,
+          "title": "El crimen y el castigo",
+          "author": "Fiódor Dostoyevski",
+          "excerpt": "Cargado de oro puro y de diamantes podría estar el señor Ludjin, y mi hermana no consentiría en ser la manceba legítima de ese hombre. Y siendo esto así, ¿por qué se ha resuelto a casarse? ¿Cuál es la clave de este enigm"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0049",
+          "score": 0.0449630106570855,
+          "relevance": 0,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "Sé que no exagero, ni aun inconsciente o involuntariamente, la escasez de mis recursos y las dificultades de mi vida. Sé que si míster Quinion me daba alguna vez una propina la gastaba en comer o en tomar el té. Sé que t"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0076",
+          "score": 0.04474642456792506,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "1 de agosto. Hace una hora que llegué aquí arriba con Lucy, y tuvimos la más interesante conversación con mi viejo amigo y los otros dos que siempre vienen y le hacen compañía. Él es evidentemente el oráculo del grupo, y"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0138",
+          "score": 0.0402571791996975,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "\"No estoy impaciente\", dijo K., con cierta irritación y dejó de prestar tanta atención a su elección de palabras. \"Cuando vine aquí por primera vez con mi tío, probablemente notaste que no me preocupaba mucho por mi caso"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0075",
+          "score": 0.03814197117937487,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "La gran caja estaba en el mismo lugar, recostada contra la pared, pero la tapa había sido puesta, con los clavos listos en su lugar para ser metidos aunque todavía no se había hecho esto. Yo sabía que tenía que llegar al"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0179",
+          "score": 0.03805900866422233,
+          "relevance": 0,
+          "title": "La isla del tesoro",
+          "author": "Robert Louis Stevenson",
+          "excerpt": "El viento, que parecía servirnos al pensamiento, cambió al Oeste. Esto facilitó muchísimo nuestro curso, de la punta Noreste de la isla hacia la embocadura de la Bahía septentrional. Sólo que, como no nos era posible anc"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0028",
+          "score": 0.03796385738948099,
+          "relevance": 0,
+          "title": "El crimen y el castigo",
+          "author": "Fiódor Dostoyevski",
+          "excerpt": "—No lo creo. No puedo creerlo—repetía Razumikin, que hacía toda clase de esfuerzos para rechazar las conclusiones de Raskolnikoff. Estaban ya cerca de la casa Bakalaieff en donde hacía largo tiempo los esperaban Pulkeria"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0258",
+          "score": 0.863519,
+          "relevance": 0,
+          "title": "Pepita Jiménez",
+          "author": "Juan Valera",
+          "excerpt": "En cuanto a él, según me explicó, hasta cierto punto las había también llevado; pero se lisonjeaba de que no fuesen definitivas, porque Pepita le distinguía tanto, y le mostraba tan grande afecto, que, si aquello no era "
+        },
+        {
+          "rank": 2,
+          "document_id": "F0272",
+          "score": 0.857289,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Claro que el «cogollito» no guardaba ninguna relación con la clase social en que se movía Swann, y un puro hombre de mundo hubiera considerado que no valía la pena de gozar una posición excepcional, como la de Swann, par"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0139",
+          "score": 0.855603,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "La víspera del trigésimo primer cumpleaños de K. -era alrededor de las nueve de la noche, la hora en que las calles estaban tranquilas- dos hombres llegaron a donde él vivía. En batas, pálidos y gordos, con sombreros de "
+        },
+        {
+          "rank": 4,
+          "document_id": "F0052",
+          "score": 0.854823,
+          "relevance": 0,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "Me fue presentada como miss Dartle, y los Steerforth la llamaban Rose. Vivía en la casa y hacía mucho tiempo que acompañaba a mistress Steerforth. Me parecía que nunca decía espontáneamente nada de lo que quería decir, s"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0123",
+          "score": 0.854621,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Para el martes por la noche había invitado a la hermosa y admirable muchacha del «Aguila Negra», y no me costó poco trabajo pasar el tiempo hasta entonces. Y cuando por fin llegó el martes, se me había hecho clara, hasta"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0122",
+          "score": 0.854206,
+          "relevance": 0,
+          "title": "Hermann Hesse - El lobo estepario",
+          "author": "Hermann Hesse",
+          "excerpt": "Volvimos a aquella primera habitación para tomar café y licor, quizás esto viniera un poco en nuestro auxilio. Pero entonces me fijé de nuevo en el príncipe de los poetas, aunque había sido colocado a un lado sobre una c"
+        },
+        {
+          "rank": 7,
+          "document_id": "F0085",
+          "score": 0.853609,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "En él, algún principio vital extraño encontró su máxima expresión, y mientras su cuerpo se fortalecía, se desarrollaba y luchaba, su mente también crecía. Todo esto, con la ayuda diabólica con que cuenta seguramente, pue"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0266",
+          "score": 0.853512,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Nos quedamos todos pendientes de las noticias del enemigo que la abuela nos iba a traer, como si dudáramos entre un gran número de posibles asaltantes, y en seguida mi abuelo decía: «Me parece la voz de Swann». En efecto"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0246",
+          "score": 0.851161,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Jo estaba ocupadísima en la boardilla, porque los días de octubre comenzaban a ponerse fríos y las tardes iban acortándose. Por dos o tres horas, tras la ventana bañada por el sol; podía verse a Jo sentada en el viejo so"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0213",
+          "score": 0.85083,
+          "relevance": 0,
+          "title": "Los tres mosqueteros",
+          "author": "Alejandro Dumas",
+          "excerpt": "Por eso D'Artagnan fue servido con una celeridad milagrosa. El regimiento de los guardias se reclutaba entre los primeros gentilhombres del reino, y D'Artagnan, seguido de un lacayo y viajando con cuatro magníficos cabal"
+        }
+      ]
+    },
+    {
+      "query_id": "Q15",
+      "difficulty_level": "3",
+      "query": "La preocupación por la opinión ajena influye en lo que hace o siente una persona.",
+      "n_relevant_qrels": 12,
+      "stage_i_best": {
+        "P_at_10": 0.1,
+        "R_at_10": 0.08333333333333333,
+        "F1_at_10": 0.0909090909090909,
+        "RR": 1.0,
+        "nDCG_at_10": 0.22984017502812992
+      },
+      "embeddings": {
+        "P_at_10": 0.2,
+        "R_at_10": 0.16666666666666666,
+        "F1_at_10": 0.1818181818181818,
+        "RR": 0.2,
+        "nDCG_at_10": 0.11106055368337023
+      },
+      "delta_nDCG_at_10": -0.11878,
+      "delta_P_at_10": 0.1,
+      "delta_RR": -0.8,
+      "outcome_ndcg": "peor",
+      "top10_stage_i_best": [
+        {
+          "rank": 1,
+          "document_id": "F0050",
+          "score": 0.1509463816279883,
+          "relevance": 2,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "-Tenía una hermana que era su favorita -continuó---, una criatura muy buena y muy cariñosa para él; pero hizo como todas las mujeres, y se casó, y el marido hizo lo que hacen todos, y la hizo desgraciada. El efecto de su"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0252",
+          "score": 0.13271533195870333,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Jo levantó la vista, luego la bajó y, sonrojándose, susurró: —Tal vez esté equivocada y sea una simple cuestión de vanidad, pero temo que Laurie esté tomándome demasiado cariño. —Entonces, ¿tú no le quieres del mismo mod"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0240",
+          "score": 0.12473176863146286,
+          "relevance": 0,
+          "title": "Misericordia",
+          "author": "Benito Pérez Galdós",
+          "excerpt": "Gracias a los cuidados de Doña Paca, asistida de las chicas de la cordonera, pronto se repuso Ponte de aquella nueva manifestación de su mal, y al anochecer, conversando con la dama rondeña, convinieron ambos en que D. R"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0086",
+          "score": 0.12472988200061381,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "El doctor van Helsing estaba tan asombrado como yo mismo. Al cabo de un momento de silencio, preguntó: —Pero, ¿por qué? —Deben llevarme con ustedes. Yo estoy más segura con ustedes, y ustedes mismos estarán también más s"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0251",
+          "score": 0.12304592685007243,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "Las niñas recibieron a Amy y sus tesoros con entusiasmo, y la cálida acogida aplacó en parte su inquietud. Puesto que ya no le era posible triunfar con el arte, se puso a trabajar decidida a hacerlo con las flores. Sin e"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0248",
+          "score": 0.1182410228323128,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "—Se portó mal, pero lo perdonamos y todos prometimos no decir nada a nadie. —Eso no basta; no debe protegerse tras una promesa hecha por unas chicas cariñosas como ustedes. Si se ha portado mal, tiene que pedir perdón y "
+        },
+        {
+          "rank": 7,
+          "document_id": "F0245",
+          "score": 0.1181150748289292,
+          "relevance": 0,
+          "title": "Mujercitas",
+          "author": "Louisa May Alcott",
+          "excerpt": "—Aquel día me divertí muchísimo, y no lo he olvidado todavía. De esta excursión no me corresponde mérito alguno; yo no hago nada; son ustedes, Meg y Brooke los que la llevan por buen camino, y les estoy muy agradecido. ¿"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0095",
+          "score": 0.11793891503689306,
+          "relevance": 0,
+          "title": "El conde de Montecristo",
+          "author": "Alejandro Dumas",
+          "excerpt": "»Entonces todos conocieron la causa de la gran palidez de la joven y del bandido, porque Rita tenía un cuchillo clavado hasta la empuñadura en el corazón. »Todas las miradas se fijaron en Carlini; la vaina que colgaba de"
+        },
+        {
+          "rank": 9,
+          "document_id": "F0056",
+          "score": 0.11758583287541682,
+          "relevance": 0,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "-¿Qué quiere usted que haga? -replicó la mujerci-ta, en pie, y levantando los brazos para que la viera mejor-. Vea usted: mi padre era como yo; mi madre, lo mismo; mi hermano, también, a igualmente mi hermana. Trabajo pa"
+        },
+        {
+          "rank": 10,
+          "document_id": "F0134",
+          "score": 0.11302682458989077,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "A tenor de la experiencia que K. tenía de ellos hasta el momento, eso parecía incluso probable, salvo que si se permitía que el tribunal decayera de esa manera no sólo humillaría al acusado sino que le daría más ánimos q"
+        }
+      ],
+      "top10_embeddings": [
+        {
+          "rank": 1,
+          "document_id": "F0118",
+          "score": 0.855744,
+          "relevance": 0,
+          "title": "El Horla",
+          "author": "Guy de Maupassant",
+          "excerpt": "8 de mayo ¡Qué hermoso día! He pasado toda la mañana tendido sobre la hierba, delante de mi casa, bajo el enorme plátano que la cubre, la resguarda y le da sombra. Adoro esta región, y me gusta vivir aquí porque he echad"
+        },
+        {
+          "rank": 2,
+          "document_id": "F0085",
+          "score": 0.854062,
+          "relevance": 0,
+          "title": "Drácula",
+          "author": "Bram Stoker",
+          "excerpt": "En él, algún principio vital extraño encontró su máxima expresión, y mientras su cuerpo se fortalecía, se desarrollaba y luchaba, su mente también crecía. Todo esto, con la ayuda diabólica con que cuenta seguramente, pue"
+        },
+        {
+          "rank": 3,
+          "document_id": "F0268",
+          "score": 0.853527,
+          "relevance": 0,
+          "title": "Por el Camino de Swann",
+          "author": "Marcel Proust",
+          "excerpt": "Desde ese momento poco nos importa que se nos aparezcan como verdaderos los actos y emociones de esos seres de nuevo género, porque ya las hemos hecho nuestras, en nosotros se producen, y ellas sojuzgan, mientras vamos v"
+        },
+        {
+          "rank": 4,
+          "document_id": "F0286",
+          "score": 0.851848,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "—Soy una persona sencilla —dijo Davin—. Lo sabes. Cuando me contaste esa noche en Harcourt Street esas cosas sobre tu vida privada, te juro por Dios, Stevie, que no pude cenar. Estuve bastante mal. Estuve despierto mucho"
+        },
+        {
+          "rank": 5,
+          "document_id": "F0050",
+          "score": 0.849999,
+          "relevance": 2,
+          "title": "David Copperfield",
+          "author": "Charles Dickens",
+          "excerpt": "-Tenía una hermana que era su favorita -continuó---, una criatura muy buena y muy cariñosa para él; pero hizo como todas las mujeres, y se casó, y el marido hizo lo que hacen todos, y la hizo desgraciada. El efecto de su"
+        },
+        {
+          "rank": 6,
+          "document_id": "F0282",
+          "score": 0.849826,
+          "relevance": 0,
+          "title": "Retrato del artista adolescente",
+          "author": "James Joyce",
+          "excerpt": "Mientras el anciano le arrugaba la frente y le pintaba las mandíbulas de negro y azul, escuchaba distraídamente la voz del joven y rollizo jesuita que le ordenaba hablar alto y exponer sus puntos con claridad. Podía oír "
+        },
+        {
+          "rank": 7,
+          "document_id": "F0133",
+          "score": 0.849627,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "\"No pretendo ser un orador de éxito\", dijo K. después de esta reflexión, \"eso es probablemente más de lo que soy capaz de todos modos. Estoy seguro de que el juez de instrucción puede hablar mucho mejor que yo, después d"
+        },
+        {
+          "rank": 8,
+          "document_id": "F0135",
+          "score": 0.847971,
+          "relevance": 0,
+          "title": "El proceso",
+          "author": "Franz Kafka",
+          "excerpt": "Una tarde -K. estaba muy ocupado en ese momento, preparando el correo-, el tío de K., Karl, un pequeño propietario de tierras rurales, entró en la sala, abriéndose paso entre dos de los empleados que traían unos papeles."
+        },
+        {
+          "rank": 9,
+          "document_id": "F0258",
+          "score": 0.84717,
+          "relevance": 0,
+          "title": "Pepita Jiménez",
+          "author": "Juan Valera",
+          "excerpt": "En cuanto a él, según me explicó, hasta cierto punto las había también llevado; pero se lisonjeaba de que no fuesen definitivas, porque Pepita le distinguía tanto, y le mostraba tan grande afecto, que, si aquello no era "
+        },
+        {
+          "rank": 10,
+          "document_id": "F0164",
+          "score": 0.846513,
+          "relevance": 1,
+          "title": "Frankenstein",
+          "author": "Mary Shelley",
+          "excerpt": "Desde aquel día, la filosofía natural y particularmente la química se convirtieron prácticamente en mis únicas materias de estudio. Leí con avidez todos aquellos libros llenos de genialidades y sabiduría que los modernos"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+row_index	fragment_id	book_id	title	author
+0	F0001	al_faro-woolf_virginia	Al faro	Virginia Woolf
+1	F0002	al_faro-woolf_virginia	Al faro	Virginia Woolf
+2	F0003	al_faro-woolf_virginia	Al faro	Virginia Woolf
+3	F0004	al_faro-woolf_virginia	Al faro	Virginia Woolf
+4	F0005	al_faro-woolf_virginia	Al faro	Virginia Woolf
+5	F0006	al_faro-woolf_virginia	Al faro	Virginia Woolf
+6	F0007	al_faro-woolf_virginia	Al faro	Virginia Woolf
+7	F0008	al_faro-woolf_virginia	Al faro	Virginia Woolf
+8	F0009	bola_de_sebo-guy_de_maupassant	Bola de sebo	Guy de Maupassant
+9	F0010	bola_de_sebo-guy_de_maupassant	Bola de sebo	Guy de Maupassant
+10	F0011	bola_de_sebo-guy_de_maupassant	Bola de sebo	Guy de Maupassant
+11	F0012	bola_de_sebo-guy_de_maupassant	Bola de sebo	Guy de Maupassant
+12	F0013	candido_o_el_optimismo-voltaire	Candido o el optimismo	Voltaire
+13	F0014	candido_o_el_optimismo-voltaire	Candido o el optimismo	Voltaire
+14	F0015	candido_o_el_optimismo-voltaire	Candido o el optimismo	Voltaire
+15	F0016	candido_o_el_optimismo-voltaire	Candido o el optimismo	Voltaire
+16	F0017	candido_o_el_optimismo-voltaire	Candido o el optimismo	Voltaire
+17	F0018	candido_o_el_optimismo-voltaire	Candido o el optimismo	Voltaire
+18	F0019	candido_o_el_optimismo-voltaire	Candido o el optimismo	Voltaire
+19	F0020	candido_o_el_optimismo-voltaire	Candido o el optimismo	Voltaire
+20	F0021	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+21	F0022	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+22	F0023	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+23	F0024	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+24	F0025	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+25	F0026	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+26	F0027	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+27	F0028	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+28	F0029	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+29	F0030	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+30	F0031	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+31	F0032	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+32	F0033	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+33	F0034	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+34	F0035	crimen_y_castigo-dostoyevski_fiodor	El crimen y el castigo	Fiódor Dostoyevski
+35	F0036	cumbres_borrascosas-bronte_emily	Cumbres Borrascosas	Emily Brontë
+36	F0037	cumbres_borrascosas-bronte_emily	Cumbres Borrascosas	Emily Brontë
+37	F0038	cumbres_borrascosas-bronte_emily	Cumbres Borrascosas	Emily Brontë
+38	F0039	cumbres_borrascosas-bronte_emily	Cumbres Borrascosas	Emily Brontë
+39	F0040	cumbres_borrascosas-bronte_emily	Cumbres Borrascosas	Emily Brontë
+40	F0041	cumbres_borrascosas-bronte_emily	Cumbres Borrascosas	Emily Brontë
+41	F0042	cumbres_borrascosas-bronte_emily	Cumbres Borrascosas	Emily Brontë
+42	F0043	cumbres_borrascosas-bronte_emily	Cumbres Borrascosas	Emily Brontë
+43	F0044	cumbres_borrascosas-bronte_emily	Cumbres Borrascosas	Emily Brontë
+44	F0045	cumbres_borrascosas-bronte_emily	Cumbres Borrascosas	Emily Brontë
+45	F0046	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+46	F0047	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+47	F0048	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+48	F0049	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+49	F0050	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+50	F0051	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+51	F0052	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+52	F0053	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+53	F0054	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+54	F0055	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+55	F0056	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+56	F0057	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+57	F0058	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+58	F0059	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+59	F0060	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+60	F0061	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+61	F0062	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+62	F0063	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+63	F0064	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+64	F0065	david_copperfield-charles_dickens	David Copperfield	Charles Dickens
+65	F0066	de_la_tierra_a_la_luna-verne_julio	De la Tierra a la Luna	Julio Verne
+66	F0067	de_la_tierra_a_la_luna-verne_julio	De la Tierra a la Luna	Julio Verne
+67	F0068	de_la_tierra_a_la_luna-verne_julio	De la Tierra a la Luna	Julio Verne
+68	F0069	de_la_tierra_a_la_luna-verne_julio	De la Tierra a la Luna	Julio Verne
+69	F0070	de_la_tierra_a_la_luna-verne_julio	De la Tierra a la Luna	Julio Verne
+70	F0071	de_la_tierra_a_la_luna-verne_julio	De la Tierra a la Luna	Julio Verne
+71	F0072	de_la_tierra_a_la_luna-verne_julio	De la Tierra a la Luna	Julio Verne
+72	F0073	de_la_tierra_a_la_luna-verne_julio	De la Tierra a la Luna	Julio Verne
+73	F0074	dracula-stoker_bram	Drácula	Bram Stoker
+74	F0075	dracula-stoker_bram	Drácula	Bram Stoker
+75	F0076	dracula-stoker_bram	Drácula	Bram Stoker
+76	F0077	dracula-stoker_bram	Drácula	Bram Stoker
+77	F0078	dracula-stoker_bram	Drácula	Bram Stoker
+78	F0079	dracula-stoker_bram	Drácula	Bram Stoker
+79	F0080	dracula-stoker_bram	Drácula	Bram Stoker
+80	F0081	dracula-stoker_bram	Drácula	Bram Stoker
+81	F0082	dracula-stoker_bram	Drácula	Bram Stoker
+82	F0083	dracula-stoker_bram	Drácula	Bram Stoker
+83	F0084	dracula-stoker_bram	Drácula	Bram Stoker
+84	F0085	dracula-stoker_bram	Drácula	Bram Stoker
+85	F0086	dracula-stoker_bram	Drácula	Bram Stoker
+86	F0087	dracula-stoker_bram	Drácula	Bram Stoker
+87	F0088	el_caballero_carmelo-abraham_valdelomar	El caballero Carmelo	Abraham Valdelomar
+88	F0089	el_caballero_carmelo-abraham_valdelomar	El caballero Carmelo	Abraham Valdelomar
+89	F0090	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+90	F0091	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+91	F0092	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+92	F0093	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+93	F0094	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+94	F0095	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+95	F0096	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+96	F0097	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+97	F0098	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+98	F0099	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+99	F0100	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+100	F0101	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+101	F0102	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+102	F0103	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+103	F0104	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+104	F0105	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+105	F0106	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+106	F0107	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+107	F0108	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+108	F0109	el_conde_de_montecristo-alejandro_dumas_padre	El conde de Montecristo	Alejandro Dumas
+109	F0110	el_extrano_caso_del_dr_jekyll_y_mr_hyde-robert_louis_stevenson	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson
+110	F0111	el_extrano_caso_del_dr_jekyll_y_mr_hyde-robert_louis_stevenson	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson
+111	F0112	el_extrano_caso_del_dr_jekyll_y_mr_hyde-robert_louis_stevenson	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson
+112	F0113	el_extrano_caso_del_dr_jekyll_y_mr_hyde-robert_louis_stevenson	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson
+113	F0114	el_extrano_caso_del_dr_jekyll_y_mr_hyde-robert_louis_stevenson	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson
+114	F0115	el_extrano_caso_del_dr_jekyll_y_mr_hyde-robert_louis_stevenson	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson
+115	F0116	el_extrano_caso_del_dr_jekyll_y_mr_hyde-robert_louis_stevenson	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson
+116	F0117	el_extrano_caso_del_dr_jekyll_y_mr_hyde-robert_louis_stevenson	El extraño caso del Dr. Jekyll y Mr. Hyde	Robert Louis Stevenson
+117	F0118	el_horla-guy_de_maupassant	El Horla	Guy de Maupassant
+118	F0119	el_horla-guy_de_maupassant	El Horla	Guy de Maupassant
+119	F0120	el_lobo_estepario-hesse_herman	Hermann Hesse - El lobo estepario	Hermann Hesse
+120	F0121	el_lobo_estepario-hesse_herman	Hermann Hesse - El lobo estepario	Hermann Hesse
+121	F0122	el_lobo_estepario-hesse_herman	Hermann Hesse - El lobo estepario	Hermann Hesse
+122	F0123	el_lobo_estepario-hesse_herman	Hermann Hesse - El lobo estepario	Hermann Hesse
+123	F0124	el_lobo_estepario-hesse_herman	Hermann Hesse - El lobo estepario	Hermann Hesse
+124	F0125	el_lobo_estepario-hesse_herman	Hermann Hesse - El lobo estepario	Hermann Hesse
+125	F0126	el_lobo_estepario-hesse_herman	Hermann Hesse - El lobo estepario	Hermann Hesse
+126	F0127	el_lobo_estepario-hesse_herman	Hermann Hesse - El lobo estepario	Hermann Hesse
+127	F0128	el_principito-antoine_de_saint-exupery	El principito	Antoine de Saint-Exupéry
+128	F0129	el_principito-antoine_de_saint-exupery	El principito	Antoine de Saint-Exupéry
+129	F0130	el_principito-antoine_de_saint-exupery	El principito	Antoine de Saint-Exupéry
+130	F0131	el_principito-antoine_de_saint-exupery	El principito	Antoine de Saint-Exupéry
+131	F0132	el_proceso-kafka_franz	El proceso	Franz Kafka
+132	F0133	el_proceso-kafka_franz	El proceso	Franz Kafka
+133	F0134	el_proceso-kafka_franz	El proceso	Franz Kafka
+134	F0135	el_proceso-kafka_franz	El proceso	Franz Kafka
+135	F0136	el_proceso-kafka_franz	El proceso	Franz Kafka
+136	F0137	el_proceso-kafka_franz	El proceso	Franz Kafka
+137	F0138	el_proceso-kafka_franz	El proceso	Franz Kafka
+138	F0139	el_proceso-kafka_franz	El proceso	Franz Kafka
+139	F0140	el_sabueso_de_los_baskerville-conan_doyle_arthur	El sabueso de los Baskerville	Arthur Conan Doyle
+140	F0141	el_sabueso_de_los_baskerville-conan_doyle_arthur	El sabueso de los Baskerville	Arthur Conan Doyle
+141	F0142	el_sabueso_de_los_baskerville-conan_doyle_arthur	El sabueso de los Baskerville	Arthur Conan Doyle
+142	F0143	el_sabueso_de_los_baskerville-conan_doyle_arthur	El sabueso de los Baskerville	Arthur Conan Doyle
+143	F0144	el_sabueso_de_los_baskerville-conan_doyle_arthur	El sabueso de los Baskerville	Arthur Conan Doyle
+144	F0145	el_sabueso_de_los_baskerville-conan_doyle_arthur	El sabueso de los Baskerville	Arthur Conan Doyle
+145	F0146	el_sabueso_de_los_baskerville-conan_doyle_arthur	El sabueso de los Baskerville	Arthur Conan Doyle
+146	F0147	el_sabueso_de_los_baskerville-conan_doyle_arthur	El sabueso de los Baskerville	Arthur Conan Doyle
+147	F0148	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	El Sombrero de Tres Picos	Pedro Antonio de Alarcón
+148	F0149	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	El Sombrero de Tres Picos	Pedro Antonio de Alarcón
+149	F0150	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	El Sombrero de Tres Picos	Pedro Antonio de Alarcón
+150	F0151	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	El Sombrero de Tres Picos	Pedro Antonio de Alarcón
+151	F0152	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	El Sombrero de Tres Picos	Pedro Antonio de Alarcón
+152	F0153	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	El Sombrero de Tres Picos	Pedro Antonio de Alarcón
+153	F0154	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	El Sombrero de Tres Picos	Pedro Antonio de Alarcón
+154	F0155	el_sombrero_de_tres_picos-de_alarcon_pedro_antonio	El Sombrero de Tres Picos	Pedro Antonio de Alarcón
+155	F0156	el_tulipan_negro-alejandro_dumas_padre	El tulipán negro	Alejandro Dumas
+156	F0157	el_tulipan_negro-alejandro_dumas_padre	El tulipán negro	Alejandro Dumas
+157	F0158	el_tulipan_negro-alejandro_dumas_padre	El tulipán negro	Alejandro Dumas
+158	F0159	el_tulipan_negro-alejandro_dumas_padre	El tulipán negro	Alejandro Dumas
+159	F0160	el_tulipan_negro-alejandro_dumas_padre	El tulipán negro	Alejandro Dumas
+160	F0161	el_tulipan_negro-alejandro_dumas_padre	El tulipán negro	Alejandro Dumas
+161	F0162	el_tulipan_negro-alejandro_dumas_padre	El tulipán negro	Alejandro Dumas
+162	F0163	el_tulipan_negro-alejandro_dumas_padre	El tulipán negro	Alejandro Dumas
+163	F0164	frankenstein-mary_shelley	Frankenstein	Mary Shelley
+164	F0165	frankenstein-mary_shelley	Frankenstein	Mary Shelley
+165	F0166	frankenstein-mary_shelley	Frankenstein	Mary Shelley
+166	F0167	frankenstein-mary_shelley	Frankenstein	Mary Shelley
+167	F0168	frankenstein-mary_shelley	Frankenstein	Mary Shelley
+168	F0169	frankenstein-mary_shelley	Frankenstein	Mary Shelley
+169	F0170	frankenstein-mary_shelley	Frankenstein	Mary Shelley
+170	F0171	frankenstein-mary_shelley	Frankenstein	Mary Shelley
+171	F0172	la_corza_blanca-gustavo_adolfo_becquer	La corza blanca	Gustavo Adolfo Bécquer
+172	F0173	la_corza_blanca-gustavo_adolfo_becquer	La corza blanca	Gustavo Adolfo Bécquer
+173	F0174	la_isla_del_tesoro-robert_louis_stevenson	La isla del tesoro	Robert Louis Stevenson
+174	F0175	la_isla_del_tesoro-robert_louis_stevenson	La isla del tesoro	Robert Louis Stevenson
+175	F0176	la_isla_del_tesoro-robert_louis_stevenson	La isla del tesoro	Robert Louis Stevenson
+176	F0177	la_isla_del_tesoro-robert_louis_stevenson	La isla del tesoro	Robert Louis Stevenson
+177	F0178	la_isla_del_tesoro-robert_louis_stevenson	La isla del tesoro	Robert Louis Stevenson
+178	F0179	la_isla_del_tesoro-robert_louis_stevenson	La isla del tesoro	Robert Louis Stevenson
+179	F0180	la_isla_del_tesoro-robert_louis_stevenson	La isla del tesoro	Robert Louis Stevenson
+180	F0181	la_isla_del_tesoro-robert_louis_stevenson	La isla del tesoro	Robert Louis Stevenson
+181	F0182	la_metamorfosis-kafka_franz	La metamorfosis	Franz Kafka
+182	F0183	la_metamorfosis-kafka_franz	La metamorfosis	Franz Kafka
+183	F0184	la_metamorfosis-kafka_franz	La metamorfosis	Franz Kafka
+184	F0185	la_metamorfosis-kafka_franz	La metamorfosis	Franz Kafka
+185	F0186	la_metamorfosis-kafka_franz	La metamorfosis	Franz Kafka
+186	F0187	la_metamorfosis-kafka_franz	La metamorfosis	Franz Kafka
+187	F0188	la_metamorfosis-kafka_franz	La metamorfosis	Franz Kafka
+188	F0189	las_aventuras_de_un_cadaver-robert_louis_stevenson	Las aventuras de un cadaver	Robert Louis Stevenson
+189	F0190	las_aventuras_de_un_cadaver-robert_louis_stevenson	Las aventuras de un cadaver	Robert Louis Stevenson
+190	F0191	las_aventuras_de_un_cadaver-robert_louis_stevenson	Las aventuras de un cadaver	Robert Louis Stevenson
+191	F0192	las_aventuras_de_un_cadaver-robert_louis_stevenson	Las aventuras de un cadaver	Robert Louis Stevenson
+192	F0193	las_aventuras_de_un_cadaver-robert_louis_stevenson	Las aventuras de un cadaver	Robert Louis Stevenson
+193	F0194	las_aventuras_de_un_cadaver-robert_louis_stevenson	Las aventuras de un cadaver	Robert Louis Stevenson
+194	F0195	las_aventuras_de_un_cadaver-robert_louis_stevenson	Las aventuras de un cadaver	Robert Louis Stevenson
+195	F0196	las_aventuras_de_un_cadaver-robert_louis_stevenson	Las aventuras de un cadaver	Robert Louis Stevenson
+196	F0301	los_pazos_de_ulloa-pardo_bazan_emilia	Los pazos de Ulloa	Emilia Pardo Bazán
+197	F0302	los_pazos_de_ulloa-pardo_bazan_emilia	Los pazos de Ulloa	Emilia Pardo Bazán
+198	F0199	los_pazos_de_ulloa-pardo_bazan_emilia	Los pazos de Ulloa	Emilia Pardo Bazán
+199	F0200	los_pazos_de_ulloa-pardo_bazan_emilia	Los pazos de Ulloa	Emilia Pardo Bazán
+200	F0201	los_pazos_de_ulloa-pardo_bazan_emilia	Los pazos de Ulloa	Emilia Pardo Bazán
+201	F0202	los_pazos_de_ulloa-pardo_bazan_emilia	Los pazos de Ulloa	Emilia Pardo Bazán
+202	F0203	los_pazos_de_ulloa-pardo_bazan_emilia	Los pazos de Ulloa	Emilia Pardo Bazán
+203	F0204	los_pazos_de_ulloa-pardo_bazan_emilia	Los pazos de Ulloa	Emilia Pardo Bazán
+204	F0205	los_pazos_de_ulloa-pardo_bazan_emilia	Los pazos de Ulloa	Emilia Pardo Bazán
+205	F0206	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+206	F0207	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+207	F0208	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+208	F0209	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+209	F0210	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+210	F0211	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+211	F0212	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+212	F0213	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+213	F0214	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+214	F0215	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+215	F0216	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+216	F0217	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+217	F0218	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+218	F0219	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+219	F0220	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+220	F0221	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+221	F0222	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+222	F0223	los_tres_mosqueteros-alejandro_dumas_padre	Los tres mosqueteros	Alejandro Dumas
+223	F0224	madame_bovary-gustave_flaubert	Madame Bovary	Gustave Flaubert
+224	F0225	madame_bovary-gustave_flaubert	Madame Bovary	Gustave Flaubert
+225	F0226	madame_bovary-gustave_flaubert	Madame Bovary	Gustave Flaubert
+226	F0227	madame_bovary-gustave_flaubert	Madame Bovary	Gustave Flaubert
+227	F0228	madame_bovary-gustave_flaubert	Madame Bovary	Gustave Flaubert
+228	F0229	madame_bovary-gustave_flaubert	Madame Bovary	Gustave Flaubert
+229	F0230	madame_bovary-gustave_flaubert	Madame Bovary	Gustave Flaubert
+230	F0231	madame_bovary-gustave_flaubert	Madame Bovary	Gustave Flaubert
+231	F0232	madame_bovary-gustave_flaubert	Madame Bovary	Gustave Flaubert
+232	F0233	madame_bovary-gustave_flaubert	Madame Bovary	Gustave Flaubert
+233	F0234	misericordia-benito_perez_galdos	Misericordia	Benito Pérez Galdós
+234	F0235	misericordia-benito_perez_galdos	Misericordia	Benito Pérez Galdós
+235	F0236	misericordia-benito_perez_galdos	Misericordia	Benito Pérez Galdós
+236	F0237	misericordia-benito_perez_galdos	Misericordia	Benito Pérez Galdós
+237	F0238	misericordia-benito_perez_galdos	Misericordia	Benito Pérez Galdós
+238	F0239	misericordia-benito_perez_galdos	Misericordia	Benito Pérez Galdós
+239	F0240	misericordia-benito_perez_galdos	Misericordia	Benito Pérez Galdós
+240	F0241	misericordia-benito_perez_galdos	Misericordia	Benito Pérez Galdós
+241	F0242	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+242	F0243	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+243	F0244	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+244	F0245	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+245	F0246	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+246	F0247	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+247	F0248	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+248	F0249	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+249	F0250	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+250	F0251	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+251	F0252	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+252	F0253	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+253	F0254	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+254	F0255	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+255	F0256	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+256	F0257	mujercitas-alcott_louisa_may	Mujercitas	Louisa May Alcott
+257	F0258	pepita_jimenez-juan_valera	Pepita Jiménez	Juan Valera
+258	F0259	pepita_jimenez-juan_valera	Pepita Jiménez	Juan Valera
+259	F0260	pepita_jimenez-juan_valera	Pepita Jiménez	Juan Valera
+260	F0261	pepita_jimenez-juan_valera	Pepita Jiménez	Juan Valera
+261	F0262	pepita_jimenez-juan_valera	Pepita Jiménez	Juan Valera
+262	F0263	pepita_jimenez-juan_valera	Pepita Jiménez	Juan Valera
+263	F0264	pepita_jimenez-juan_valera	Pepita Jiménez	Juan Valera
+264	F0265	pepita_jimenez-juan_valera	Pepita Jiménez	Juan Valera
+265	F0266	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+266	F0267	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+267	F0268	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+268	F0269	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+269	F0270	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+270	F0271	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+271	F0272	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+272	F0273	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+273	F0274	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+274	F0275	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+275	F0276	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+276	F0277	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+277	F0278	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+278	F0279	por_el_camino_de_swann-marcel_proust	Por el Camino de Swann	Marcel Proust
+279	F0280	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce
+280	F0281	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce
+281	F0282	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce
+282	F0283	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce
+283	F0284	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce
+284	F0285	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce
+285	F0286	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce
+286	F0287	retrato_del_artista_adolescente-james_joyce	Retrato del artista adolescente	James Joyce
+287	F0288	sonata_de_estio-ramon_maria_del_valle-inclan	Sonata de estío	Ramón María del Valle Inclán
+288	F0289	sonata_de_estio-ramon_maria_del_valle-inclan	Sonata de estío	Ramón María del Valle Inclán
+289	F0290	sonata_de_estio-ramon_maria_del_valle-inclan	Sonata de estío	Ramón María del Valle Inclán
+290	F0291	sonata_de_estio-ramon_maria_del_valle-inclan	Sonata de estío	Ramón María del Valle Inclán
+291	F0292	sonata_de_estio-ramon_maria_del_valle-inclan	Sonata de estío	Ramón María del Valle Inclán
+292	F0293	sonata_de_estio-ramon_maria_del_valle-inclan	Sonata de estío	Ramón María del Valle Inclán
+293	F0294	sonata_de_estio-ramon_maria_del_valle-inclan	Sonata de estío	Ramón María del Valle Inclán
+294	F0295	sonata_de_primavera-ramon_maria_del_valle-inclan	Sonata de primavera	Ramon María del Valle Inclán
+295	F0296	sonata_de_primavera-ramon_maria_del_valle-inclan	Sonata de primavera	Ramon María del Valle Inclán
+296	F0297	sonata_de_primavera-ramon_maria_del_valle-inclan	Sonata de primavera	Ramon María del Valle Inclán
+297	F0298	sonata_de_primavera-ramon_maria_del_valle-inclan	Sonata de primavera	Ramon María del Valle Inclán
+298	F0299	sonata_de_primavera-ramon_maria_del_valle-inclan	Sonata de primavera	Ramon María del Valle Inclán
+299	F0300	sonata_de_primavera-ramon_maria_del_valle-inclan	Sonata de primavera	Ramon María del Valle Inclán

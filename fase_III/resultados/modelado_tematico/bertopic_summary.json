@@ -1,0 +1,337 @@
+{
+  "checkpoint": "intfloat/multilingual-e5-small",
+  "seed": 42,
+  "corpus_n_docs": 300,
+  "reference_vocab_size": 27686,
+  "reference_token_pattern": "(?u)\\b[a-záéíóúüñ]+\\b",
+  "reference_min_token_len": 2,
+  "window_size_cv": 110,
+  "window_size_npmi": 10,
+  "total_elapsed_seconds": 12.473,
+  "bertopic_runs": {
+    "BT01": {
+      "min_cluster_size": 10,
+      "min_samples": 5,
+      "elapsed_seconds": 0.559,
+      "num_topics": 15,
+      "n_outliers": 59,
+      "outlier_rate": 0.196667
+    },
+    "BT02": {
+      "min_cluster_size": 20,
+      "min_samples": 5,
+      "elapsed_seconds": 0.544,
+      "num_topics": 6,
+      "n_outliers": 77,
+      "outlier_rate": 0.256667
+    }
+  },
+  "comparison_table": [
+    {
+      "model": "LDA",
+      "num_topics": 2,
+      "eligible_topics": 2,
+      "coherence_cv": "0.2383",
+      "npmi": "-0.2481",
+      "diversity": "0.8500",
+      "outlier_rate": "N/A"
+    },
+    {
+      "model": "NMF",
+      "num_topics": 4,
+      "eligible_topics": 0,
+      "coherence_cv": "N/A",
+      "npmi": "N/A",
+      "diversity": "N/A",
+      "outlier_rate": "N/A"
+    },
+    {
+      "model": "BT01",
+      "num_topics": 15,
+      "eligible_topics": 15,
+      "coherence_cv": "0.4809",
+      "npmi": "-0.1980",
+      "diversity": "0.9667",
+      "outlier_rate": "0.1967"
+    },
+    {
+      "model": "BT02",
+      "num_topics": 6,
+      "eligible_topics": 6,
+      "coherence_cv": "0.3865",
+      "npmi": "-0.1224",
+      "diversity": "0.9000",
+      "outlier_rate": "0.2567"
+    }
+  ],
+  "diagnostics": {
+    "LDA": {
+      "model": "LDA",
+      "backend": "roder2015_exact",
+      "num_topics": 2,
+      "eligible_topics": 2,
+      "coherence_cv": 0.23831479734232955,
+      "npmi": -0.24814986333936884,
+      "diversity": 0.85,
+      "outlier_rate": null,
+      "per_topic_eligibility": [
+        {
+          "topic_id": 0,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 1,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        }
+      ]
+    },
+    "NMF": {
+      "model": "NMF",
+      "backend": "no_eligible_topics",
+      "num_topics": 4,
+      "eligible_topics": 0,
+      "coherence_cv": null,
+      "npmi": null,
+      "diversity": null,
+      "outlier_rate": null,
+      "per_topic_eligibility": [
+        {
+          "topic_id": 0,
+          "n_raw": 10,
+          "n_valid": 9,
+          "eligible": false,
+          "invalid_or_oov_words": [
+            "»"
+          ]
+        },
+        {
+          "topic_id": 1,
+          "n_raw": 10,
+          "n_valid": 5,
+          "eligible": false,
+          "invalid_or_oov_words": [
+            "—",
+            "...",
+            "Raskolnikoff",
+            "No",
+            "Heathcliff"
+          ]
+        },
+        {
+          "topic_id": 2,
+          "n_raw": 10,
+          "n_valid": 3,
+          "eligible": false,
+          "invalid_or_oov_words": [
+            "á",
+            "Vd.",
+            "Silver",
+            "ó",
+            "—",
+            "Holmes",
+            "Capitán"
+          ]
+        },
+        {
+          "topic_id": 3,
+          "n_raw": 10,
+          "n_valid": 4,
+          "eligible": false,
+          "invalid_or_oov_words": [
+            "D'Artagnan",
+            "-dijo",
+            "Athos",
+            "Milady",
+            "Porthos",
+            "Tréville"
+          ]
+        }
+      ]
+    },
+    "BT01": {
+      "model": "BT01",
+      "backend": "roder2015_exact",
+      "num_topics": 15,
+      "eligible_topics": 15,
+      "coherence_cv": 0.4809112516899911,
+      "npmi": -0.19795852470210767,
+      "diversity": 0.9666666666666667,
+      "outlier_rate": 0.19666666666666666,
+      "per_topic_eligibility": [
+        {
+          "topic_id": 0,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 1,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 2,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 3,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 4,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 5,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 6,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 7,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 8,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 9,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 10,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 11,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 12,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 13,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 14,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        }
+      ]
+    },
+    "BT02": {
+      "model": "BT02",
+      "backend": "roder2015_exact",
+      "num_topics": 6,
+      "eligible_topics": 6,
+      "coherence_cv": 0.3864598358712204,
+      "npmi": -0.12236511798976364,
+      "diversity": 0.9,
+      "outlier_rate": 0.25666666666666665,
+      "per_topic_eligibility": [
+        {
+          "topic_id": 0,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 1,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 2,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 3,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 4,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        },
+        {
+          "topic_id": 5,
+          "n_raw": 10,
+          "n_valid": 10,
+          "eligible": true,
+          "invalid_or_oov_words": []
+        }
+      ]
+    }
+  },
+  "versions": {
+    "python": "3.14.3",
+    "bertopic": "0.17.4",
+    "umap_learn": "0.6.0",
+    "hdbscan": "0.8.44",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.5"
+  }
+}

@@ -1,0 +1,14 @@
+2026-12-09 06:52:13,148 | INFO | Entradas validadas: 300 documentos, 15 consultas, 190 juicios qrels (corpus sha256=e94fe3603fb9ba41).
+2026-12-09 06:52:13,151 | INFO | Verificación exacta contra métricas de Fase I (texto_1_frecuencia): OK (error < 1e-12).
+2026-12-09 06:52:13,151 | INFO | Cargando modelo 'intfloat/multilingual-e5-small' en dispositivo=cpu (semilla=42).
+2026-12-09 06:52:42,672 | INFO | Segmentación completada: 10 documentos -> 47 chunks totales (media=4.70 chunks/doc, tokens min=1175, med=1687, media=1653.1, max=2154, docs > 512 tokens=10/10).
+2026-12-09 06:52:46,824 | INFO | SMOKE TEST EXITOSO: doc_emb=(10, 384), q_emb=(2, 384), sim_min=0.8513, sim_max=0.8673, tiempo=33.70s.
+2026-12-09 06:53:13,094 | INFO | Entradas validadas: 300 documentos, 15 consultas, 190 juicios qrels (corpus sha256=e94fe3603fb9ba41).
+2026-12-09 06:53:13,095 | INFO | Verificación exacta contra métricas de Fase I (texto_1_frecuencia): OK (error < 1e-12).
+2026-12-09 06:53:13,095 | INFO | Cargando modelo 'intfloat/multilingual-e5-small' en dispositivo=cpu (semilla=42).
+2026-12-09 06:53:16,106 | INFO | Modelo cargado en 3.01s (max_seq_length=512, dim=384).
+2026-12-09 06:53:17,364 | INFO | Segmentación completada: 300 documentos -> 1441 chunks totales (media=4.80 chunks/doc, tokens min=1073, med=1645, media=1648.4, max=2168, docs > 512 tokens=300/300).
+2026-12-09 06:55:19,370 | INFO | Embeddings guardados en C:\GitHub\04_literature_retrieval_project_eq10\fase_III\datos\corpus_embeddings.npy y C:\GitHub\04_literature_retrieval_project_eq10\fase_III\datos\query_embeddings.npy.
+2026-12-09 06:55:19,405 | INFO | RESUMEN GLOBAL | Stage I best: P@10=0.1533 R@10=0.1180 F1@10=0.1331 MRR=0.5178 nDCG@10=0.1768
+2026-12-09 06:55:19,405 | INFO | RESUMEN GLOBAL | Embeddings  : P@10=0.1200 R@10=0.0944 F1@10=0.1056 MRR=0.3242 nDCG@10=0.1267
+2026-12-09 06:55:19,405 | INFO | Consultas (nDCG@10): mejor=5, igual=2, peor=8. Tiempo total=126.33s.

@@ -1,0 +1,31 @@
+query_id	model	P_at_10	R_at_10	F1_at_10	RR	nDCG_at_10
+Q01	Stage I best (texto_1_frecuencia)	0.400000	0.266667	0.320000	1.000000	0.390940
+Q01	Embeddings (multilingual-e5-small)	0.100000	0.066667	0.080000	0.125000	0.069431
+Q02	Stage I best (texto_1_frecuencia)	0.200000	0.166667	0.181818	0.500000	0.255799
+Q02	Embeddings (multilingual-e5-small)	0.000000	0.000000	0.000000	0.000000	0.000000
+Q03	Stage I best (texto_1_frecuencia)	0.100000	0.071429	0.083333	0.500000	0.181293
+Q03	Embeddings (multilingual-e5-small)	0.100000	0.071429	0.083333	0.111111	0.086499
+Q04	Stage I best (texto_1_frecuencia)	0.300000	0.214286	0.250000	1.000000	0.330622
+Q04	Embeddings (multilingual-e5-small)	0.200000	0.142857	0.166667	0.142857	0.143052
+Q05	Stage I best (texto_1_frecuencia)	0.500000	0.384615	0.434783	1.000000	0.470522
+Q05	Embeddings (multilingual-e5-small)	0.300000	0.230769	0.260870	1.000000	0.336546
+Q06	Stage I best (texto_1_frecuencia)	0.100000	0.083333	0.090909	1.000000	0.268989
+Q06	Embeddings (multilingual-e5-small)	0.100000	0.083333	0.090909	1.000000	0.268989
+Q07	Stage I best (texto_1_frecuencia)	0.000000	0.000000	0.000000	0.000000	0.000000
+Q07	Embeddings (multilingual-e5-small)	0.200000	0.166667	0.181818	0.250000	0.128279
+Q08	Stage I best (texto_1_frecuencia)	0.000000	0.000000	0.000000	0.000000	0.000000
+Q08	Embeddings (multilingual-e5-small)	0.100000	0.071429	0.083333	0.333333	0.110046
+Q09	Stage I best (texto_1_frecuencia)	0.200000	0.166667	0.181818	1.000000	0.297274
+Q09	Embeddings (multilingual-e5-small)	0.200000	0.166667	0.181818	1.000000	0.353845
+Q10	Stage I best (texto_1_frecuencia)	0.200000	0.166667	0.181818	0.333333	0.126908
+Q10	Embeddings (multilingual-e5-small)	0.000000	0.000000	0.000000	0.000000	0.000000
+Q11	Stage I best (texto_1_frecuencia)	0.000000	0.000000	0.000000	0.000000	0.000000
+Q11	Embeddings (multilingual-e5-small)	0.200000	0.166667	0.181818	0.500000	0.208294
+Q12	Stage I best (texto_1_frecuencia)	0.100000	0.083333	0.090909	0.100000	0.063621
+Q12	Embeddings (multilingual-e5-small)	0.100000	0.083333	0.090909	0.200000	0.085143
+Q13	Stage I best (texto_1_frecuencia)	0.100000	0.083333	0.090909	0.333333	0.036682
+Q13	Embeddings (multilingual-e5-small)	0.000000	0.000000	0.000000	0.000000	0.000000
+Q14	Stage I best (texto_1_frecuencia)	0.000000	0.000000	0.000000	0.000000	0.000000
+Q14	Embeddings (multilingual-e5-small)	0.000000	0.000000	0.000000	0.000000	0.000000
+Q15	Stage I best (texto_1_frecuencia)	0.100000	0.083333	0.090909	1.000000	0.229840
+Q15	Embeddings (multilingual-e5-small)	0.200000	0.166667	0.181818	0.200000	0.111061

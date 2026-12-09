@@ -1,0 +1,828 @@
+{
+  "query_id": "Q01",
+  "consulta": "castillo",
+  "consulta_normalizada": "castillo",
+  "contenido": "texto",
+  "ngrama": 1,
+  "representacion": "tfidf",
+  "documentos_similitud_positiva": 16,
+  "caracteristicas_fuera_vocabulario": [],
+  "avisos": [],
+  "resultados": [
+    {
+      "query_id": "Q01",
+      "document_id": "F0245",
+      "rank": 1,
+      "score": 0.15901824404798726,
+      "title": "Mujercitas",
+      "author": "Louisa May Alcott",
+      "book_id": "mujercitas-alcott_louisa_may",
+      "chapter_position": "CAPÍTULO 12 - CAMPAMENTO LAURENCE (parte 4/7) | v2: bloques EPUB 1093-1106",
+      "text": "—Aquel día me divertí muchísimo, y no lo he olvidado todavía. De esta excursión no me corresponde mérito alguno; yo no hago nada; son ustedes, Meg y Brooke los que la llevan por buen camino, y les estoy muy agradecido. ¿Qué haremos cuando no podamos comer más? —preguntó Laurie, cuyo repertorio quedaba agotado con la merienda.\n\n—Tendremos juegos hasta que refresque un poco. He traído \"Autores\", y quizá la señorita Kate sepa alguno nuevo y bonito. Ve a preguntarle; es buena amiga y deberías hacerle más compañía.\n\n— ¿No lo crees tú también? Pensé que ella y Brooke se entenderían, pero él no deja de hablar con Meg y Kate los mira intrigada con ese lente ridículo que tiene. Voy a hablar con ella para que no me indiques urbanidad, Jo.\n\nLa señorita Kate sabía varios juegos nuevos, y como las chicas no querían y los chicos no podían comer más, todos se reunieron en la sala para jugar a \"Cuentos\".\n\n—Una persona empieza un cuento, cualquier tontería que se le ocurra, y sigue contándolo todo el tiempo que gusta, procurando detenerse repentinamente en algún punto excitante, y entonces la siguiente continúa el cuento y hace lo mismo. Es muy gracioso cuando se hace bien, porque resulta un perfecto lío de tonterías tragedias y situaciones únicas que hacen reír. Háganos el favor de comenzar, señor Brooke —dijo Kate con gesto imperioso, que sorprendió a Meg, acostumbrada a tratar al tutor con tanto respeto como a cualquier otro caballero.\n\nEchado en la hierba, a los pies de las dos señoritas, el señor Brooke comenzó obedientemente el cuento, con sus bellos ojos castaños fijos en el río, bañado en sol.\n\n—Había una vez un caballero errante que se fue a buscar fortuna, pues no tenía nada más que su espada y un su escudo. Viajó por largo tiempo, casi veintiocho años, y sufrió muchas penalidades, hasta que llegó al palacio de un rey, bueno y anciano, que había ofrecido un premio a quien pudiera domar y manejar un bello potro, salvaje todavía, al que estimaba muchísimo. El caballero convino en intentarlo y lo consiguió, lenta pero seguramente, porque el potro era un animal noble, que, aunque caprichoso y salvaje, aprendió pronto a obedecer a su nuevo amo. Cada día, cuando adiestraba al noble bruto, el caballero solía pasear por la ciudad, montado en él; y mientras cabalgaba iba buscando una cara hermosa, que había visto a menudo en sueños, pero nunca de verdad. Un día, al pasar por una calle tranquila su caballo haciendo cabriolas, vio en la ventana de un castillo ruinoso la cara encantadora. Loco de alegría preguntó quién habitaba aquel viejo castillo, y se le dijo que unas princesas encantadas estaban prisioneras allí, víctimas de un sortilegio, hilando todo el día para ahorrar el dinero con que comprar su libertad. El caballero deseaba mucho libertarlas; pero era pobre, y lo único que podía hacer era pasar todos los días esperando ver asomarse al sol la cara hermosa. Al fin resolvió entrar en el castillo y preguntar cómo podría ayudarlas. Fue y llamó; la puerta grande se abrió de par en par y vio a...\"\n\n\"—Una dama encantadora, que exclamó extasiada: ¡por fin! ¡por fin! — continuó Kate—. Es ella, gritó el conde Gustavo, y cayó a sus pies, loco de alegría. 'Levantaos', dijo, extendiendo una mano blanca como la nieve. 'No lo haré hasta que me digas cómo puedo librarte' exclamó el caballero todavía de rodillas. '¡Ay!, mi suerte cruel me condena a permanecer aquí hasta que mi tirano sea destruido'. '¿Dónde está el traidor?'.\n\n'En la sala lila; ve corazón valiente, y sálvame de la desesperación.' 'Obedezco, y volveré victorioso o muerto' \". Con estas palabras conmovedoras salió precipitadamente, y abriendo la puerta de la sala lila, estaba a punto de entrar cuando recibió...\"\n\n—Un golpe que lo aturdió, dado con un gran diccionario griego, que un viejo, de hábito negro, le tiró —prosiguió Ned—. Enseguida, el caballero no sé quién se repuso, arrojó al tirano por la ventana y volvió a reunirse con la dama, victorioso, pero con un chichón en la frente; encontró la puerta cerrada con llave; desgarró las cortinas, hizo una escala de cuerdas, y había llegado a mitad del camino al suelo, cuando se rompió la escala y cayó de cabeza al foso, desde una altura de sesenta metros. Podía nadar como un pato, y nadando dio la vuelta al castillo hasta llegar a una puertecita guardada por dos fuertes mozos; les golpeó las cabezas una contra otra, haciéndolas crujir como un par de nueces; después con un ligero golpe de su fuerza prodigiosa derribó la puerta, subió dos escalones de piedras, cubiertos de polvo espeso, sapos tan grandes como el puño de un hombre y arañas que harían chillar de terror a la señorita March. En lo alto de aquellos escalones vio de repente algo que le heló la sangre... \"\n\n\"— Una figura alta, toda de blanco, con un velo sobre la cara y una lámpara en la mano delgada —continuó Meg—. Le hizo señas, deslizándose suavemente sin ruido ante él a lo largo de un pasillo, oscuro y frío como un sepulcro. A cada lado había efigies tenebrosas con armadura; reinaba un silencio completo; la lámpara daba una luz azul y el espectro volvía de vez en cuando la cara hacia él, dejando ver el brillo de sus ojos terribles a través del velo blanco. Llegaron a una puerta cubierta con una cortina, tras de la cual sonaba una música encantadora: se precipitó a entrar pero el espectro le dio un tirón hacia atrás, agitando con gesto amenazador ante él una...\"\n\n\"—Una tabaquera —prosiguió Jo con voz grave, que hizo desternillarse de risa al auditorio—. 'Gracias', dijo el caballero cortésmente, tomando un poco y estornudando siete veces, con tanta violencia que se le cayó la cabeza. '¡Ah! ¡Ah!', rio el espectro, y después de echar una ojeada por el ojo de la cerradura a las princesas que hilaban a toda velocidad, el espectro asió a su víctima y la puso en una caja de lata, donde había otros once caballeros decapitados, apretados como sardinas en canasta, los cuales se levantaron y se pusieron a...\"\n\n\"—Bailar un baile de marineros —dijo Fred, interrumpiéndola, al detenerse Jo para tomar aliento—, y mientras bailaban, el castillo ruinoso se cambió en un buque de guerra con velas desplegadas. '¡Arriba el foque!; ¡amarrad las velas!: ¡A sotavento con el timón!; ¡armad los cañones!', gritó el capitán, al aparecer un barco pirata portugués que enarbolaba en su palo mayor un pabellón negro como la tinta. '¡A ellos y a vencer, hijos míos!', dice el capitán, y se entabla una furiosa pelea. Naturalmente, los ingleses vencieron, como siempre; y después de hacer prisionero al capitán de los piratas, hundió la goleta, cuyos puentes de sotavento estaban cubiertos de sangre, porque la consigna había sido 'vender caras las vidas'. 'Guardián, toma una cuerda del contrafoque y arroja este pícaro al mar si no quiere confesar enseguida sus pecados', dijo el capitán inglés. El portugués cerró la boca con valor y anduvo el tablón mientras los marineros aplaudían como locos; pero el tunante se sumergió debajo del buque, lo echó a pique, y la nave se hundió con velas desplegadas hasta el fondo del mar, donde...\"\n\n—¡Pobre de mí! ¿Qué voy a decir? —exclamó Sallie cuando Fred puso fin a su parte, tan abundante en frases náuticas y hazañas marítimas.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "dev",
+            "cluster_id": 2,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "dev",
+            "cluster_id": 2,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "dev",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.5258045058238855,
+                "row_normalized_weight": 0.5258045058238855
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.47419549417611456,
+                "row_normalized_weight": 0.47419549417611456
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "dev",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.054732712656375956,
+                "row_normalized_weight": 0.2067765852386425
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.18141140541416306,
+                "row_normalized_weight": 0.6853603469352947
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.004335372209976509,
+                "row_normalized_weight": 0.016378750802021856
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.024215434404542463,
+                "row_normalized_weight": 0.09148431702404085
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0093",
+      "rank": 2,
+      "score": 0.08889905101992639,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "Capítulo veintiuno: (parte 3/4) | v2: bloques EPUB 8080-8205",
+      "text": "Al decir estas palabras, Dantés volvió los ojos\n\nhacia el sitio en que la barca se había hecho\n\npedazos, y se estremeció. En la punta de una\n\nroca se había quedado agarrado el gorro frigio\n\nde uno de los marineros, y flotando cerca de allí\n\nlos restos de la carena, tablas insignificantes\n\nque el mar arrojaba contra el cimiento granítico\n\nde la isla.\n\nDantés se determinó al instante a volver a\n\necharse al mar, nadó hacia el gorro, se lo puso,\n\ny cogiendo una de las tablas, preparóse a salir\n\nal paso a la tartana.\n\n-¡Ya me he salvado! -murmuró.\n\nY esta esperanza le infundió nuevas fuerzas.\n\nEl barco se dejó ver muy pronto, iba contra\n\nviento, entre el castillo de If y la torre de Planier. Dantés llegó a sospechar y temer que en\n\nvez de seguir costeando entrase de lleno en alta\n\nmar, como de seguro lo hubiese hecho si navegara con rumbo a Córcega o Cerdeña, mas luego dedujo el nadador, de sus maniobras, que\n\niba a pasar entre las islas de Jaros y Calaseraigne, como suelen todos los barcos que van a Italia.\n\nEntretanto, nadador y buque se aproximaban\n\nuno a otro insensiblemente. En una de sus bordadas, el barco llegó a estar un cuarto de legua\n\nde Dantés, que sacó entonces el cuerpo fuera\n\ndel agua, agitando su gorro en señal de apuro,\n\npero sin duda no lo vio ningún marinero, puesto que el buque viró de bordo. Dantés pensó\n\ndar gritos, pero calculando la distancia, comprendió que su voz no llegaría hasta el buque,\n\nperdida y ahogada por las brisas marinas y el\n\nrumor de las olas.\n\nEntonces comprendió lo útil que le había sido\n\ncoger una de las muchas tablas que arrojó el\n\nmar pertenecientes al barco que naufragó y se\n\nfelicitó a sí mismo por su precaución de extenderse sobre una de ellas. Débil como estaba ya,\n\nacaso no hubiese podido sostenerse a flor de\n\nagua hasta que la tartana pasase, y de seguro\n\nque si ésta pasaba sin verle, cosa muy posible,\n\nno podría volver a la isla.\n\nAunque estuviese casi cierto del camino que\n\nseguía, los ojos de Edmundo acompañaban a la\n\ntartana con cierta ansiedad, hasta que la vio\n\namainar y volverse hacia él. Entonces siguió\n\navanzando hacia su encuentro, pero antes de\n\nllegar empezó el barco a virar de bordo. En\n\naquel momento, Dantés, por un esfuerzo supremo, se puso casi de pie sobre el agua, tremolando su gorro y lanzando uno de esos gritos\n\nlastimeros que solamente lanzan los marineros\n\ncuando están en peligro, gritos que parecen el\n\nlamento de algún genio del mar. Esta vez le\n\nvieron y le oyeron. Interrumpió la tartana su\n\nmaniobra, torciendo el rumbo hacia él, y hasta\n\ndistinguió Edmundo al propio tiempo que se\n\npreparaban a echar una lancha al agua.\n\nUn instante después, la lancha con dos hombres se dirigió a su encuentro, cortando con sus\n\ndos remos el agua. Abandonó entonces Dantés\n\nla tabla, que ya no creía necesitar, y nadó con\n\ntoda su fuerza por ahorrar al barco la mitad del\n\ncamino.\n\nSin embargo el nadador contaba con fuerzas\n\nya casi nulas, y conoció entonces cuán útil le\n\nera aquella tabla que flotaba ahora a cien Pasos\n\nde allí. Empezaron a agarrotarse sus brazos,\n\nperdieron la flexibilidad sus piernas, sus movimientos eran forzados y vanos, y dificultosa\n\nsu respiración. A un segundo alarido que lanzó,\n\nlos remeros redoblaron sus esfuerzos y uno de\n\nellos le gritó:\n\n-¡Anímo!\n\nEsta palabra llegó a su oído en el momento en\n\nque una oleada pasaba par encima de su cabeza, cubriéndole de espuma.\n\nCuando volvió a salir a la superficie, Dantés\n\nazotaba el agua con esos ademanes desesperados del hombre que se ahoga. Después exhaló\n\notro grito, y se sintió atraído hacia el fondo del\n\nmar coma si aún llevara a los pies la bala mortal. A través del agua, que pasaba par encima\n\nde su cabeza, veía un cielo lívido con manchas\n\nnegruzcas. Otro esfuerzo violento volvió a llevarle a la superficie.\n\nParecióle aquella vez que le agarraban por los\n\ncabellos, y luego perdió la vista y el oído. Se\n\nhabía desmayado. Al abrir de nuevo los ojos,\n\nhallóse Dantés en el puente de la tartana, que\n\nseguía su camino, y su primera mirada fue para\n\nver cuál seguía; iba alejándose del castillo de If.\n\nTan debilitado estaba Dantés, que la exclamación de júbilo que hizo pareció un suspiro de\n\ndolor.\n\nComo dejamos dicho, estaba acostado en el\n\npuente; un marinero le frotaba los miembros\n\ncon una manta; otro, en quien reconoció al que\n\nle había gritado « ¡Ánimo! », le acercaba a los\n\nlabios una cantimplora, y otro, en fin, marinero\n\nviejo, que era a la par piloto y patrón, le miraba\n\ncon ese sentimiento de piedad egoísta que inspira generalmente a los hombres un desastre\n\ndel que se han librado la víspera, y que puede\n\nsobrevenirles al día siguiente.\n\nAlgunas gotas de ron que contenía la cantimplora reanimaron el desfallecido corazón del\n\njoven, al paso que las friegas que seguía dándole el marinero, de rodillas, contribuían a que\n\nsus miembros recobrasen la elasticidad.\n\n-¿Quién sois? -le preguntó en mal francés el\n\npatrón.\n\n-Soy -respondió Edmundo en mal italiano-,\n\nun marinero maltés. Veníamos de Siracusa con\n\ncargamento de vino, cuando la tormenta de\n\nesta noche nos sorprendió en el cabo Morgión,\n\nestrellándonos en esas rocas que veis allá abajo.\n\n-¿De dónde venís?\n\n-De aquellas rocas, donde tuve la fortuna de\n\nagarrarme, mientras nuestro pobre capitán se\n\nhacía pedazos, los otros tres compañeros se\n\nahogaron y creo que soy el único que me salvé.\n\nVislumbré vuestro barco, y temeroso de tener\n\nque esperar mucho tiempo en esta isla desierta,\n\nme atreví a saliros al encuentro en una tabla,\n\nresto del naufragio. Gracias, gracias -prosiguió\n\nDantés-, me habéis salvado la vida. Si uno de\n\nestos camaradas no me coge par los cabellos,\n\nera ya hombre muerto.\n\n-Yo fui -dijo un marinero de rostro franca y\n\nabierto, sombreado por grandes patillas negras-. Yo fui el que os saqué, y a tiempo, que ya\n\nos ibais al fondo.\n\n-Sí, amigo mío, sí; os doy las gracias por segunda vez -dijo Edmundo tendiéndole la mano.\n\n-A fe mía que anduve perplejo y dudoso -dijo\n\nel marino-, porque con vuestra barba de seis\n\npulgadas de largo y vuestros cabellos de un\n\npie, más bien parecíais un bandido que no un\n\nhombre honrado.\n\nEsto hizo recordar a Dantés que, en efecto,\n\ndesde su entrada en el castillo de If, ni se había\n\ncortado el pelo ni afeitado tampoco.\n\n-Esto -dijo-, es un voto que hice en un momento de grave peligro, a nuestra Señora del\n\nPie de la Grotta, de estar diez años sin afeitarme ni cortarme el pelo. Hoy justamente cumple\n\nel voto, y por cierto que a poco más me ahogo\n\nen el aniversario.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 0,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.5869393021477608,
+                "row_normalized_weight": 0.5869393021477608
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.41306069785223914,
+                "row_normalized_weight": 0.41306069785223914
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.09833847354670473,
+                "row_normalized_weight": 0.4656739203524243
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.0005929590308013351,
+                "row_normalized_weight": 0.002807909727727154
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.01671398360580582,
+                "row_normalized_weight": 0.0791477230600409
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.09552911871931202,
+                "row_normalized_weight": 0.4523704468598076
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0092",
+      "rank": 3,
+      "score": 0.08546068101555784,
+      "title": "El conde de Montecristo",
+      "author": "Alejandro Dumas",
+      "book_id": "el_conde_de_montecristo-alejandro_dumas_padre",
+      "chapter_position": "Capítulo dieciséis: (parte 2/3) | v2: bloques EPUB 5746-5877",
+      "text": "Dantés seguía con la vista a aquel hombre\n\nque olvidaba un momento su propio destino\n\npara ocuparse de tal del mundo.\n\n-Sí, sí -prosiguió-, lo mismo que en Inglaterra.\n\nDespués de Carlos I, Cromwell; después de\n\nCromwell, Carlos II, y quizá después de Jacobo\n\nII, algún pariente, algún príncipe de Orange,\n\nalgún Statuder que se corone rey, y con él nuevas concesiones al pueblo, y ¡constitución y\n\nlibertad! Vos lo veréis, joven -dijo volviéndose\n\nhacia Dantés, y mirándole con ojos brillantes y\n\nprofundos, como debían de tenerlos los profetas. Vos lo veréis, puesto que todavía tenéis\n\nedad para verlo.\n\n-¡Ay!, si salgo de aquí.\n\n-Justamente -respondió el abate Faria-. Estamos presos aunque hay momentos en que lo\n\nolvido y que me creo libre, atravesando mi vista por entre los muros que me encierran.\n\n-Pero ¿por qué estáis preso?\n\n-Por haber soñado en 1807 lo que Napoleón\n\nquiso realizar en 1811; porque como él, quise\n\nformar con todos esos principados que hacen\n\nde Italia un nido de reyezuelos tiránicos y débiles, un imperio compacto y fortísimo; porque\n\ncreí hallar mi César Borgia en un bobo coronado que aparentó comprenderme para engañarme mejor. Mi proyecto era el de Alejandro\n\nVI y el de Clemente VII; siempre fracasará,\n\npuesto que ellos lo emprendieron inútilmente,\n\ny Napoleón no pudo acabar de realizarlo. No\n\nhay duda: ¡Italia está maldita!\n\nEl anciano inclinó la cabeza... Dantés no comprendía cómo un hombre puede arriesgar su\n\nexistencia por semejantes intereses; bien que a\n\ndecir verdad, si conocía a Napoleón por haberle\n\nvisto y haberle hablado, en cambio, ignoraba\n\ncompletamente quiénes fuesen Clemente VII y\n\nAlejandro VI. Con lo cual fue contagiándose de\n\nla creencia de su carcelero, creencia general en\n\nel castillo de If, y dijo al anciano:\n\n-¿No sois vos el eclesiástico a quien se cree...\n\nenfermo?\n\n-A quien se cree loco, queréis decir, ¿no es\n\nverdad?\n\n-No me atrevía -dijo sonriendo Dantés.\n\n-Sí, sí -prosiguió el abate con amarga sonrisayo soy el que pasa por loco, soy el que divierte\n\nhace tanto tiempo a los huéspedes de este castillo, y el que divertiría a los niños, si los hubiera\n\nen esta mansión del duelo sin esperanza.\n\nQuedóse Dantés un momento inmóvil y mudo.\n\n-¿Conque renunciáis a huir? -dijo al cabo.\n\n-Lo reconozco imposible. Es volverse contra\n\nDios intentar lo que Dios no quiere.\n\n-¿Por qué os desanimáis? También es pedir\n\nmucho a la Providencia querer a la primera\n\ntentativa, de manera que ¿no podéis volver a la\n\nexcavación por otro lado?\n\n-Pero ¿así habláis de volver? ¿No sabéis lo\n\nque ya he hecho? ¿Ignoráis que he necesitado\n\ncuatro años pare construir las herramientas que\n\nposeo? ¿No sabéis que hace diez años que pico\n\ny cavo una tierra tan dura como el granito?\n\n¿Sabéis que he necesitado desencajar piedras\n\nque en otro tiempo hubiera yo creído imposible\n\nmover; que he pasado días enteros en esa empresa titánica, creyéndome dichoso por la noche con haber minado una pulgada en cuadro\n\nde ese vetusto cimiento, que hoy está ya tan\n\nduro como la misma piedra? ¿Ignoráis acaso\n\nque pare ocultar los escombros que sacaba, he\n\nnecesitado horadar la bóveda de una escalera, y\n\nque en ella los he ido depositando hasta el punto de que hoy no puede ya contener un puñado\n\nde polvo más? ¿No sabéis, por último, que ya\n\ncreía tocar al fin de mi trabajo, que no me quedaban más fuerzas que las precisas pare esto,\n\ncuando Dios no solamente lo aleja sino que lo\n\nalarga indefinidamente? Así, os repito lo que os\n\ndije: nada haré desde ahora pare alcanzar mi\n\nlibertad, puesto que Dios quiere que por siempre la haya perdido.\n\nEdmundo bajó la cabeza pare no reveler a\n\naquel hombre que la alegría de tener un compañero le impedía compartir como debiera el\n\ndolor que experimentaba el preso, de no haber\n\npodido salvarse. El abate se dejó caer sobre la\n\ncama de Edmundo, que permaneció de pie.\n\nJamás había pensado en la fuga el joven. Tienen\n\nalgunas cosas tal aire de imposibles, que no se\n\nnos ocurre la idea de intentarlas, y hasta las\n\nevitamos instintivamente. Efectuar una mina de\n\ncincuenta pies, empleando tres años pare salir\n\npor todo triunfo a un precipicio que cae al mar;\n\narrojarse desde cincuenta, sesenta, setenta o\n\nacaso cien pies de altura, pare hacerse pedazos\n\nen una roca, si antes la bala del centinela no ha\n\nhecho su oficio; verse obligado, si se escape de\n\ntantos peligros, nada menos que a nadar una\n\nlegua, era lo bastante pare que cualquiera se\n\nresignara, y ya hemos visto que a Dantés le\n\nfaltó poco pare llevar esta resignación hasta el\n\nsuicidio.\n\nPero ahora que el joven había visto a un anciano agarrarse a su vide con tanta energía,\n\ndándole ejemplo de resoluciones desesperadas,\n\nse puso a reflexionar y hacer cuentas con su\n\nvalor. Otro hombre había intentado lo que él no\n\nse imaginó siquiera; otro, menos joven, menos\n\nfuerte, menos atrevido que él, a fuerza de astucia y de paciencia, se había procurado cuantas\n\nherramientas necesitaba pare esta operación\n\nincreíble, que sólo pudo fracasar por una línea\n\nmal trazada; todo esto lo había hecho otro\n\nhombre, conque nada era imposible a Dantés;\n\nFaria había minado cincuenta pies; él minaría\n\nciento; Faria, con cincuenta años de edad, había\n\nconsagrado tres a su obra; él, que sólo tenía la\n\nmitad de los años de Faria, consagraría seis;\n\nFaria, hombre de iglesia, abate y sabio, no había\n\ntemido aventurarse a ir nadando desde el castillo de If a la isla de Daume, de Ratonneau, o de\n\nLamaire; ¿cómo él, Edmundo el marino, el\n\nhábil nadador que tantas veces había bajado al\n\nfondo del mar a coger una rama de coral, vacilaría para pasar una legua a nado? ¿Una hora\n\nsolamente, cuando él había estado horas enteras en el mar sin hacer pie ni descanso alguno?\n\nNo, no, Dantés no tenía necesidad más que de\n\nser estimulado por un ejemplo. Todo lo que\n\npudiese hacer otro hombre lo haría él. Se quedó\n\npensativo diciendo al cabo al anciano:\n\n-Ya encontré lo que buscabais.\n\nFaria se conmovió.\n\n-¿Vos? -exclamó levantando la cabeza, como\n\nsi diera a entender a Edmundo que a decir verdad, su desaliento no sería de gran duración-.\n\nVeamos, ¿qué encontrasteis?\n\n-El túnel que hicisteis para llegar hasta aquí\n\ntiene la misma dirección que la galería exterior,\n\n¿no es verdad?\n\n-Sí.\n\n-¿Debe de estar a una distancia de cincuenta\n\npasos?\n\n-A lo sumo.\n\n-Pues bien, hacia la mitad del túnel abrimos\n\notro que forme como los brazos de una cruz.\n\nEsta vez tomáis mejor vuestras medidas; salimos a la galería exterior, matamos al centinela\n\ny nos escapamos. Sólo dos cosas se necesitan\n\npara llevar adelante este plan: ánimo, vos le\n\ntenéis; fuerzas, no me faltan a mí. No hablo de\n\npaciencia, vos me habéis probado ya la vuestra,\n\ny yo os probaré la mía.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 0,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.27594976627071993,
+                "row_normalized_weight": 0.27594976627071993
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.72405023372928,
+                "row_normalized_weight": 0.72405023372928
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.10673110081728607,
+                "row_normalized_weight": 0.40398643331351314
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.006497373029812376,
+                "row_normalized_weight": 0.024593117995801633
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.008997157420394388,
+                "row_normalized_weight": 0.034055017782002116
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.14196913374447365,
+                "row_normalized_weight": 0.5373654309086832
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0075",
+      "rank": 4,
+      "score": 0.0740229822735453,
+      "title": "Drácula",
+      "author": "Bram Stoker",
+      "book_id": "dracula-stoker_bram",
+      "chapter_position": "seccion_6 (parte 6/6) | v2: bloques EPUB 334-345",
+      "text": "La gran caja estaba en el mismo lugar, recostada contra la pared, pero la tapa había sido puesta, con los clavos listos en su lugar para ser metidos aunque todavía no se había hecho esto. Yo sabía que tenía que llegar al cuerpo para buscar la llave, de tal manera que levanté la tapa y la recliné contra la pared; y entonces vi algo que llenó mi alma de terror. Ahí yacía el conde, pero mirándose tan joven como si hubiese sido rejuvenecido pues su pelo blanco y sus bigotes habían cambiado a un gris oscuro; las mejillas estaban más llenas, y la blanca piel parecía un rojo rubí debajo de ellas; la boca estaba más roja que nunca; sobre sus labios había gotas de sangre fresca que caían en hilillos desde las esquinas de su boca y corrían sobre su barbilla y su cuello. Hasta sus ojos, profundos y centellantes, parecían estar hundidos en medio de la carne hinchada, pues los párpados y las bolsas debajo de ellos estaban abotagados. Parecía como si la horrorosa criatura simplemente estuviese saciada con sangre.\n\nYacía como una horripilante sanguijuela, exhausta por el hartazgo. Temblé al inclinarme para tocarlo, y cada sentido en mí se rebeló al contacto; pero tenía que hurgar en sus bolsillos, o estaba perdido. La noche siguiente podía ver mi propio cuerpo servir de banquete de una manera similar para aquellas horrorosas tres. Caí sobre el cuerpo, pero no pude encontrar señales de la llave. Entonces me detuve y miré al conde.\n\nHabía una sonrisa burlona en su rostro hinchado que pareció volverme loco. Aquél era el ser al que yo estaba ayudando a trasladarse a Londres, donde, quizá, en los siglos venideros podría saciar su sed de sangre entre sus prolíficos millones, y crear un nuevo y siempre más amplio círculo de semidemonios para que se cebaran entre los indefensos. El mero hecho de pensar aquello me volvía loco. Sentí un terrible deseo de salvar al mundo de semejante monstruo. No tenía a mano ninguna arma letal, pero tomé la pala que los hombres habían estado usando para llenar las cajas y, levantándola a lo alto, golpeé con el filo la odiosa cara. Pero al hacerlo así, la cabeza se volvió y los ojos recayeron sobre mí con todo su brillo de horrendo basilisco. Su mirada pareció paralizarme y la pala se volteó en mi mano esquivando la cara, haciendo apenas una profunda incisión sobre la frente. La pala se cayó de mis manos sobre la caja, y al tirar yo de ella, el reborde de la hoja se trabó en la orilla de la tapa, que cayó otra vez sobre el cajón escondiendo la horrorosa imagen de mi vista. El último vistazo que tuve fue del rostro hinchado, manchado de sangre y fijo, con una mueca de malicia que hubiese sido muy digna en el más profundo de los infiernos.\n\nPensé y pensé cuál sería mi próximo movimiento, pero parecía que mi cerebro estaba en llamas, y esperé con una desesperación que sentía crecer por momentos.\n\nMientras esperaba escuché a lo lejos un canto gitano entonado por voces alegres que se acercaban, y a través del canto el sonido de las pesadas ruedas y los restallantes látigos; los gitanos y los eslovacos de quienes el conde había hablado, llegaban. Echando una última mirada a la caja que contenía el vil cuerpo, salí corriendo de aquel lugar y llegué hasta el cuarto del conde, determinado a salir de improviso en el instante en que la puerta se abriera. Con oídos atentos, escuché, y oí abajo el chirrido de la llave en la gran cerradura y el sonido de la pesada puerta que se abría. Debe haber habido otros medios de entrada, o alguien tenía una llave para una de las puertas cerradas. Entonces llegó hasta mí el sonido de muchos pies que caminaban, muriéndose en algún pasaje que enviaba un eco retumbante. Quise dirigirme nuevamente corriendo hacia la bóveda, donde tal vez podría encontrar la nueva entrada; pero en ese momento un violento golpe de viento pareció penetrar en el cuarto, y la puerta que conducía a la escalera de caracol se cerró de un golpe tan fuerte que levantó el polvo de los dinteles. Cuando corrí a abrir la puerta, encontré que estaba herméticamente cerrada. De nuevo era prisionero, y la red de mi destino parecía irse cerrando cada vez más.\n\nMientras escribo esto, en el pasadizo debajo de mí se escucha el sonido de muchos pies pisando y el ruido de pesos bruscamente depositados, indudablemente las cajas con su cargamento de tierra. También se oye el sonido de un martillo; es la caja del conde, que están cerrando. Ahora puedo escuchar nuevamente los pesados pies avanzando a lo largo del corredor, con muchos otros pies inútiles siguiéndolos detrás.\n\nSe cierra la puerta, las cadenas chocan entre sí al ser colocadas; se oye el chirrido de la llave en la cerradura; puedo incluso oír cuando la llave se retira; entonces se abre otra puerta y se cierra; oigo los crujidos de la cerradura y de los cerrojos.\n\n¡Oíd! En el patio y a lo largo del rocoso sendero van las pesadas ruedas, el chasquido de los látigos y los coros de los gitanos a medida que desaparecen en la distancia. Estoy solo en el castillo con esas horribles mujeres.\n\n¡Puf! Mina es una mujer, y no tiene nada en común con ellas. Estas son diablesas del averno.\n\nNo permaneceré aquí solo con ellas; trataré de escalar la pared del castillo más lejos de lo que lo he intentado hasta ahora. Me llevaré algún oro conmigo, pues podría necesitarlo más tarde. Tal vez encuentre alguna manera de salir de este horrendo lugar.\n\nY entonces, ¡rápido a casa! ¡Rápido al más veloz y más cercano de los trenes! ¡Lejos de este maldito lugar, de esta maldita tierra donde el demonio y sus hijos todavía caminan con pies terrenales!.\n\nPor lo menos la bondad de Dios es mejor que la de estos monstruos, y el precipicio es empinado y alto. A sus pies, un hombre puede dormir como un hombre. ¡Adiós, todo! ¡Adiós, Mina!",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "train",
+            "cluster_id": 1,
+            "assignment_note": "fit_train",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "train",
+            "cluster_id": 0,
+            "assignment_note": "fit_train",
+            "approximate": false
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "train",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.9977572611175362,
+                "row_normalized_weight": 0.9977572611175363
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.002242738882463785,
+                "row_normalized_weight": 0.0022427388824637854
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "train",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.1304719193642744,
+                "row_normalized_weight": 0.8545640151753691
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.0,
+                "row_normalized_weight": 0.0
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.0058734060703922565,
+                "row_normalized_weight": 0.03846959176139891
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.016331264086247875,
+                "row_normalized_weight": 0.10696639306323202
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0166",
+      "rank": 5,
+      "score": 0.06856148561238708,
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "book_id": "frankenstein-mary_shelley",
+      "chapter_position": "CAPÍTULO 14 (parte 2/2) | v2: bloques EPUB 438-445",
+      "text": "—Mi querido primo —me decía—, cuando pienso en la miserable muerte de Justine Moritz, me resulta imposible ver este mundo y todo lo que hay en él del mismo modo que antes. Antes consideraba las historias sobre el vicio y la injusticia que leía en los libros o que escuchaba a otros como cuentos de viejas o de demonios imaginarios; al menos, me parecían muy lejanos y más relacionados con la razón que con la imaginación; pero ahora la calamidad ha llegado a nuestra casa y todos los hombres me parecen monstruos sedientos de sangre de los demás. Pero estoy siendo ciertamente injusta. Todo el mundo creía que esa pobre muchacha era culpable; y si ella pudiera haber cometido el crimen por el que fue condenada, con toda seguridad habría sido la más depravada de todas las criaturas humanas. Solo por unas joyas… haber asesinado al hijo de su benefactor y amigo, un niño a quien ella misma había cuidado desde que nació y al que parecía querer como si hubiera sido el suyo propio… No puedo admitir jamás la ejecución de ningún ser humano, pero con toda seguridad habría pensado que un ser así no era digno de pertenecer a la sociedad. Sin embargo, era inocente. Lo sé, siento que era inocente. Tú eres de la misma opinión y eso me lo confirma. ¡Por Dios, Victor…! Si la mentira se parece tanto a la verdad, ¿quién puede estar seguro de alcanzar alguna felicidad? Siento como si estuviera caminando por el borde de un precipicio hacia el cual avanzan miles de seres que intentan arrojarme al abismo. William y Justine fueron asesinados, y el asesino escapa, fingiendo ser humano; anda libre por el mundo y quizá sea respetado. Pero aunque me condenaran a morir en el cadalso por esos mismos crímenes, no me cambiaría jamás por semejante monstruo.\n\nEscuché sus palabras con una angustia indescriptible. Yo era, no físicamente, pero sí efectivamente, el verdadero asesino. Elizabeth leyó la angustia en mi rostro y, cogiéndome cariñosamente la mano, dijo:\n\n—Mi queridísimo primo, tienes que tranquilizarte; esos acontecimientos me han afectado… ¡Dios sabe cuán profundamente! Pero no estoy tan destrozada como tú… Hay en tu rostro una expresión de dolor, y a veces de venganza, que me hace temblar; cálmate, mi querido Victor; daría mi vida por que estuvieras tranquilo. Verás como volveremos a ser felices: viviendo apaciblemente en nuestro país natal y apartados del mundo, ¿qué podría perturbar nuestra tranquilidad?\n\nLas lágrimas resbalaban por sus mejillas mientras me lo decía, desmintiendo la misma felicidad que me prometía, pero al mismo tiempo sonreía de tal modo que podía apartar los demonios que se escondían en mi corazón. Mi padre, que vio en la tristeza se reflejaba en mi cara solo una exageración de la pena que debía sentir naturalmente, pensó que un entretenimiento adecuado a mis gustos sería el mejor medio para que recuperara la serenidad acostumbrada. Fue por este motivo por el que nos habíamos trasladado al campo; y, animado por la misma razón, ahora propuso que podíamos hacer un viaje al valle de Chamonix. Yo ya había estado allí, pero Elizabeth y Ernest nunca lo habían visitado; y ambos habían expresado muy a menudo su deseo de ver aquel sitio, que todo el mundo les había descrito como un lugar maravilloso y sublime. Así pues, a mediados del mes de agosto, casi dos meses después de la muerte de Justine, partimos de Ginebra dispuestos a realizar ese viaje.\n\nEl tiempo era maravilloso; y si mi pena hubiera sido de esas que se pueden ahuyentar mediante cualquier entretenimiento pasajero, aquel viaje habría obtenido ciertamente el resultado que mi padre se había propuesto. En todo caso, me interesó un tanto el paisaje: a veces me apaciguaba, pero no podía mitigar del todo mi dolor. Durante el primer día, viajamos en un carruaje. Por la mañana habíamos visto en la distancia las montañas hacia las que nos dirigíamos poco a poco. Nos dimos cuenta de que el valle por el que transitábamos, y que estaba formado por el Arve, cuyo curso seguíamos, se cerraba sobre nosotros gradualmente; y cuando el sol se puso, vimos las inmensas montañas y precipicios descolgándose sobre nosotros por todas partes y oímos el sonido del río rugiendo entre las rocas y las cascadas precipitándose alrededor.\n\nAl día siguiente proseguimos nuestro viaje en mulas; y a medida que ascendíamos más y más, el valle adquiría un aspecto más bello y frondoso. Los castillos en ruinas colgando de los precipicios en montañas pobladas de pinos, el Arve impetuoso, y las pequeñas granjas asomándose aquí y allá entre los árboles formaban una escena de singular belleza. Pero aún lo fue más, y se acercó a lo sublime, cuando vimos los poderosos Alpes, cuyas blancas y brillantes pirámides y cúpulas se elevaban como torres sobre todo lo existente en la Tierra: la morada de otra raza de seres. Cruzamos el puente de Pelissier, donde la quebrada que forma el río se abría ante nosotros, y comenzamos a ascender la montaña que se elevaba sobre él. Poco después, entramos en el valle de Chamonix. Este valle es desde luego maravilloso y sublime, pero no tan hermoso y pintoresco como el de Servox, que era el que acabábamos de dejar atrás. Está rodeado de montañas altas y nevadas, pero ya no vimos más castillos en ruinas ni tierras fértiles. Los inmensos glaciares se acercaban casi al camino; oímos el atronador retumbar de avalanchas que se desprendían y la huella de neblina que dejaban a su paso. El Mont Blanc, el supremo y magnífico Mont Blanc, se elevaba sobre las aiguilles que lo rodean, y su imponente cúpula dominaba el valle.\n\nDurante aquel viaje, en ocasiones avancé junto a Elizabeth y me esforcé en señalarle las distintas maravillas del paisaje. Y a menudo forzaba a mi mula a quedarse atrás, para poder entregarme así a las penas de mis pensamientos. En otras ocasiones espoleaba al animal para que adelantara a mis compañeros de viaje, para poder olvidarme de ellos, del mundo y, sobre todo, de mí mismo. Cuando me encontraba a cierta distancia, me bajaba y me tiraba en la hierba, apesadumbrado por el horror y la desesperación. A las ocho de la tarde llegamos a Chamonix. Mi padre y Elizabeth estaban muy cansados. Ernest, que nos acompañaba, estaba encantado y muy animado. La única circunstancia que le molestaba era el viento del sur y la lluvia que ese viento prometía para el día siguiente.\n\nNos retiramos pronto a nuestros aposentos, pero no a dormir: al menos, yo no. Permanecí durante muchas horas asomado a la ventana, observando los pálidos resplandores que jugaban sobre el Mont Blanc… y escuchando el rumor del Arve, que corría bajo mi ventana.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "train",
+            "cluster_id": 1,
+            "assignment_note": "fit_train",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "train",
+            "cluster_id": 0,
+            "assignment_note": "fit_train",
+            "approximate": false
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "train",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.5156006877183442,
+                "row_normalized_weight": 0.5156006877183443
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.48439931228165567,
+                "row_normalized_weight": 0.4843993122816557
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "train",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.17556014846081439,
+                "row_normalized_weight": 0.8925382599968696
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.0182036639462942,
+                "row_normalized_weight": 0.09254643885095407
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.0029338041874227452,
+                "row_normalized_weight": 0.0149153011521763
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.0,
+                "row_normalized_weight": 0.0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0289",
+      "rank": 6,
+      "score": 0.06736088465303612,
+      "title": "Sonata de estío",
+      "author": "Ramón María del Valle Inclán",
+      "book_id": "sonata_de_estio-ramon_maria_del_valle-inclan",
+      "chapter_position": "seccion_1 (parte 5/22) | v2: bloques EPUB 197-243",
+      "text": "Los dos ríen envueltos en un salsero que les moja la cara. Ya sobre cubierta, el coloso negro la deja sola y se aparta secreteando con el contramaestre. Yo gano la cámara por donde necesariamente han de pasar. Nunca el corazón me ha latido con más violencia. Recuerdo perfectamente que estaba desierta y un poco oscura. Las luces del amanecer cabrilleaban en los cristales. Pasa un momento. Oigo voces y gorjeos: Un rayo de sol más juguetón, más vivo, más alegre, ilumina la cámara, y en el fondo de los espejos se refleja la imagen de la Niña Chole.\n\nFue aquél uno de esos largos días de mar encalmados y bochornosos que navegando a vela no tienen fin. Sólo de tiempo en tiempo alguna ráfaga cálida pasaba entre las jarcias y hacía flamear el velamen. Yo andaba avizorado y erra-bundo, con la esperanza de que la Niña Chole se dejase ver sobre cubierta algún momento. Vana esperanza. La Niña Chole permaneció retirada en su camarote, y acaso por esto las horas me parecieron, como nunca, llenas de tedio. Desengañado de aquella sonrisa que yo había visto y amado en otros labios, fui a sentarme en la popa. Sobre el dormido cristal de esmeralda, la fragata dejaba una estela de bullentes rizos. Sin saber cómo resurgió en mi memoria cierta canción americana que Nieves Agar, la amiga querida de mi madre, me enseñaba hace muchos años, allá en tiempos cuando yo era rubio como un tesoro y solía dormirme en el regazo de las señoras que iban de tertulia al Palacio de Bradomín. Esta afición a dormir en un regazo femenino la conservo todavía. ¡Pobre Nieves Agar, cuántas veces me has mecido en tus rodillas al compás de aquel danzón que cuenta la historia de una criolla más bella que Atala, dormida en hamaca de seda, a la sombra de los cocoteros! ¡Tal vez la historia de otra Niña Chole! Ensoñador y melancólico permanecí toda la tarde sentado a la sombra del foque, que caía lacio sobre mi cabeza. Solamente al declinar el sol se levantó una ventolina, y la fragata, con todo su velamen desplegado, pudo doblar la Isla de Sacrificios y dar fondo en aguas de Veracruz. Cautiva el alma de religiosa emoción, contemplé la abrasada playa donde desembarcaron antes que pueblo alguno de la vieja Europa, los aventureros españoles, hijos de Alarico el bárbaro y de Tarik el moro. Vi la ciudad que fundaron, y a la que dieron abolengo de valentía, espejarse en el mar quieto y de plomo como si mirase fascinada la ruta que trajeron los hombres blancos: A un lado, sobre desierto islote de granito., baña sus pies en las olas el Castillo de Ulúa, sombra romántica que evoca un pasado feudal que allí no hubo, y a lo lejos la Cordillera del Orizaba, blanca como la cabeza de un abuelo, proyéctase con indecisión fantástica sobre un cielo clásico, de límpido y profundo azul. Recordé lecturas casi olvidadas que, niño aún, me habían hecho soñar con aquella tierra hija del sol: Narraciones medio históricas, medio novelescas, en que siempre se dibujaban hombres de tez cobriza, tristes y silenciosos como cumple a los héroes vencidos, y selvas vírgenes pobladas de pájaros de brillante plumaje, y mujeres como la Niña Chole, ardientes y morenas, símbolo de la pasión que dijo un cuitado poeta de estos tiempos. Como no es posible renunciar a la patria, yo, español y caballero, sentía el corazón henchido de entusiasmo, y poblada de visiones gloriosas la mente, y la memoria llena de recuerdos históricos. La imaginación exaltada me fingía al aventurero extremeño poniendo fuego a sus naves, y a sus hombres esparcidos por la arena, atisbándole de través, los mostachos enhiestos al antiguo uso marcial, y sombríos los rostros varoniles, curtidos y con pátina, como las figuras de los cuadros muy viejos. Yo iba a desembarcar en aquella playa sa-grada, siguiendo los impulsos de una vida errante, y al perderme, quizá para siempre, en la vastedad del viejo Imperio Azteca, sentía levantarse en mi alma de aventurero, de hidalgo y de cristiano, el rumor augusto de la Historia. Apenas anclamos, sale en tropel de la ribera una gentil flotilla compuesta de esquifes y canoas. Desde muy lejos se oye el son monótono del remo. Algunas cabezas asoman sobre la borda de la fragata, y el avizorado pasaje hormiguea, se agita y se desata en el entrepuente. Háblase a gritos el español, el inglés, el chino. Todos se afanan y hacen señas a los barqueros indios para que se aproximen: Ajustan, disputan, regatean, y al cabo, como rosario que se desgrana, van cayendo en el fondo de las canoas que rodean la escalera y esperan ya con los remos armados. La flotilla se dispersa. Todavía a larga distancia vese una diminuta figura moverse agitando los brazos y se oyen sus voces, que destaca y agranda la quietud solemne de aquellas regiones abrasadas. Ni una sola cabeza se ha vuelto hacia la fragata para mandarle un adiós de despedida. Allá van, sin otro deseo que tocar cuanto antes la orilla. Son los conquistadores del oro. La noche se avecina. En esta hora del crepúsculo, el deseo ardiente que la Niña Chole me produce se aquilata y purifica, hasta convertirse en ansia vaga de amor ideal y poético. Todo oscurece lentamente: Gime la brisa, riela la luna, el cielo azul turquí se torna negro, de un negro solemne donde las estrellas adquieren una limpidez profunda. Es la noche americana de los poetas.\n\nAcababa de bajar a mi camarote, y hallábame tendido en la litera fumando una pipa, y quizá soñando con la Niña Chole, cuando se abre la puerta y veo aparecer a Julio César, rapazuelo mulato que me había regalado en Jamaica cierto aventurero portugués que, andando el tiempo, llegó a general en la República Dominicana. Julio César se detiene en la puerta, bajo el pabellón que forman las cortinas -¡Mi amito! A bordo viene un moreno que mata los tiburones en el agua con el trinchete. ¡Suba, mi amito, no se dilate...! Y desaparece velozmente, como esos etíopes carceleros de princesas en los castillos encantados. Yo, espoleado por la curiosidad, salgo tras él.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 1,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 0,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.86224209251331,
+                "row_normalized_weight": 0.86224209251331
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.13775790748669006,
+                "row_normalized_weight": 0.13775790748669006
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.13453117364332198,
+                "row_normalized_weight": 0.8801390788866945
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.0,
+                "row_normalized_weight": 0.0
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.008265263339689431,
+                "row_normalized_weight": 0.05407357317670532
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.010055739304278461,
+                "row_normalized_weight": 0.0657873479366
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0203",
+      "rank": 7,
+      "score": 0.05410886265393743,
+      "title": "Los pazos de Ulloa",
+      "author": "Emilia Pardo Bazán",
+      "book_id": "los_pazos_de_ulloa-pardo_bazan_emilia",
+      "chapter_position": "XIX (parte 3/3) | v2: bloques EPUB 981-1010",
+      "text": "Dio cuerda á su velón, y apoyando los codos sobre la mesa intentó leer en las obras de Balmes, que le había prestado el cura de Naya, y en cuya lectura encontraba grato solaz su espíritu, prefiriendo el trato con tan simpática y persuasiva inteligencia á las honduras escolásticas de Prisco y San Severino. Mas á la sazón no podía entender una sola línea del filósofo, y sólo oía los tristes ruidos exteriores, el quejido constante de la presa, el gemir del viento en los árboles. Su acalorada fantasía le fingió entre aquellos rumores quejumbrosos otro más lamentable aún, porque era personal: un grito humano. ¡Qué disparatada idea! No hizo caso y siguió leyendo. Pero creyó escuchar de nuevo el ay tristísimo. ¿Serían los perros? Asomóse á la ventana: la luna bogaba en un cielo nebuloso, y allá á lo lejos se oía el aullar de un perro, ese aullar lúgubre que los aldeanos llaman ventar la muerte y juzgan anuncio seguro del próximo fallecimiento de una persona. Julián cerró la ventana estremeciéndose. No despuntaba por valentón, y sus temores instintivos se aumentaban en la casa solariega, que le producía nuevamente la dolorosa impresión de los primeros días. Su temperamento linfático no poseía el secreto de ciertas saludables reacciones, con las cuales se desecha todo vano miedo, todo fantasma de la imaginación. Era capaz, y demostrado lo tenía, de arrostrar cualquier riesgo grave, si creía que se lo ordenaba su deber; pero no de hacerlo con ánimo sereno, con el hermoso desdén del peligro, con el buen humor heroico que sólo cabe en personas de rica y roja sangre y firmes músculos. El valor propio de Julián era valor temblón, por decirlo así; el breve arranque nervioso de las mujeres.\n\nVolvía á su conferencia con Balmes cuando... ¡Jesús nos valga! ¡Ahora sí, ahora sí que no cabía duda! Un chillido sobreagudo de terror había subido por el oscuro caracol y entrado por la puerta entornada. ¡Qué chillido! El velón le bailaba en las manos á Julián... Bajaba, sin embargo, muy aprisa, sin sentir sus propios movimientos, como en las espantosas caídas que damos soñando. Y volaba por los salones recorriendo la larga crujía para llegar hacia la parte del archivo, donde había sonado el grito horrible... El velón, oscilando más y más en su diestra trémula, proyectaba en las paredes caleadas extravagantes manchones de sombra... Iba á dar la vuelta al pasillo que dividía el archivo del cuarto de don Pedro, cuando vio... ¡Dios santo! Sí, era la escena misma, tal cual se la había figurado él... Nucha de pie, pero arrimada á la pared, con el rostro desencajado de espanto, los ojos no ya vagos sino llenos de extravío mortal; enfrente su marido, blandiendo un arma enorme... Julián se arrojó entre los dos... Nucha volvió á chillar...\n\n—¡Ay!, ¡ay! ¡Qué hace usted! ¡Que se escapa... que se escapa!\n\nComprendió entonces el alucinado capellán lo que ocurría, con no poca vergüenza y confusión suya... Por la pared trepaba aceleradamente, deseando huir de la luz, una araña de desmesurado grandor, un monstruoso vientre columpiado en ocho velludos zancos. Su carrera era tan rápida, que inútilmente trataba el señorito de alcanzarla con la bota; de repente Nucha se adelantó, y con voz entre grave y medrosa repitió ingenuamente lo que había dicho mil veces en su niñez:\n\n—¡San Jorge... para la araña!\n\nEl feo insecto se detuvo á la entrada de la zona de sombra: la bota cayó sobre él. Julián, por reacción natural del miedo disipado, que se trueca en inexplicable gozo, iba á reírse del suceso; pero notó que Nucha, cerrando los ojos y apoyándose en la pared, se cubría la cara con el pañuelo.\n\n—No es nada, no es nada...—murmuraba.\n\n—Un poco de llanto nervioso... Ya pasará... Estoy aún algo débil...\n\n—¡Valiente cosa para tanto alboroto!—exclamó el marido encogiéndose de hombros—. ¡Os crían con más mimo! En mi vida he visto tal. Don Julián, ¿usted creyó que la casa se venía abajo? ¡Ea, á recogerse! Buenas noches.\n\nTardó bastante el capellán en dormirse. Recapacitaba en sus terrores y concedía su ridiculez; prometíase vencer aquella pusilanimidad suya; pero duraba aún el desasosiego: la impulsión estaba comunicada y almacenada en sinuosidades cerebrales muy hondas. Apenas le otorgó sus favores el sueño, vino con él una legión de pesadillas á cual más negra y opresora. Empezó á soñar con los Pazos, con el gran caserón; mas, por extraña anomalía propia del estado, cuyo fundamento son siempre nociones de lo real, pero barajadas, desquiciadas y revueltas merced al anárquico influjo de la imaginación, no veía la huronera tal cual la había visto siempre, con su vasta mole cuadrilonga, sus espaciosos salones, su ancho portalón inofensivo, su aspecto amazacotado, conventual, de construcción del siglo XVIII; sino que, sin dejar de ser la misma, había mudado de forma; el huerto con bojes y estanque era ahora ancho y profundo foso; las macizas murallas se poblaban de saeteras, se coronaban de almenas; el portalón se volvía puente levadizo, con cadenas rechinantes; en suma: era un castillote feudal hecho y derecho, sin que le faltase ni el romántico aditamento del pendón de los Moscosos flotando en la torre del homenaje; indudablemente, Julián había visto alguna pintura ó leído alguna medrosa descripción de esos espantajos del pasado que nuestro siglo restaura con tanto cariño. Lo único que en el castillo recordaba los Pazos actuales era el majestuoso escudo de armas; pero aún en este mismo existía diferencia notable, pues Julián distinguía claramente que se habían animado los emblemas de piedra, y el pino era un árbol verde en cuya copa gemía el viento, y los dos lobos rapantes movían las cabezas exhalando aullidos lúgubres. Miraba Julián fascinado hacia lo alto de la torre, cuando vio en ella alarmante figurón: un caballero con visera calada, todo cubierto de hierro; y aunque ni un dedo de la mano se le descubría, con el don adivinatorio que se adquiere soñando, Julián percibía al través de la celada la cara de don Pedro. Furioso, amenazador, enarbolaba don Pedro un arma extraña, una bota de acero, que se disponía á dejar caer sobre la cabeza del capellán. Éste no hacía movimiento alguno para desviarse, y la bota tampoco acababa de caer; era una angustia intolerable, una agonía sin término; de repente sintió que se le posaba en el hombro una lechuza feísima, con greñas blancas. Quiso gritar: en sueños el grito se queda siempre helado en la garganta. La lechuza reía silenciosamente. Para huir de ella, saltaba el foso; mas éste ya no era foso, sino la represa del molino; el castillo feudal también mudaba de hechura sin saberse cómo; ahora se parecía á la clásica torre que tienen en las manos las imágenes de Santa Bárbara; una construcción de cartón pintado, hecha de sillares muy cuadraditos, y á cuya ventana asomaba un rostro de mujer pálido, descompuesto... Aquella mujer sacó un pie, luego otro... fué descolgándose por la ventana abajo... ¡Qué asombro! ¡Era la sota de bastos, la mismísima sota de bastos, muy sucia, muy pringosa! Al pie del muro la esperaba el caballo de espadas, una rara alimaña azul, con la cola rayada de negro. Mas á poco Julián reconoció su error: ¡qué caballo de espadas! No era sino San Jorge en persona, el valeroso caballero andante de las celestiales milicias, con su dragón debajo, un dragón que parecía araña, en cuya tenazuda boca hundía la lanza con denuedo... Brillante y aguda, la lanza descendía, se hincaba, se hincaba... Lo sorprendente es que el lanzazo lo sentía Julián en su propio costado... Lloraba muy bajito, queriendo hablar y pedir misericordia; nadie acudía en su auxilio, y la lanza le tenía ya atravesado de parte á parte... Despertó repentinamente, resintiéndose de una punzada dolorosa en la mano derecha, sobre la cual había gravitado el peso del cuerpo todo, al acostarse del lado izquierdo, posición favorable á las pesadillas.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "dev",
+            "cluster_id": 3,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "dev",
+            "cluster_id": 3,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "dev",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.6203327252813565,
+                "row_normalized_weight": 0.6203327252813565
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.3796672747186435,
+                "row_normalized_weight": 0.3796672747186435
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "dev",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.01924872748549284,
+                "row_normalized_weight": 0.0438227853225871
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.04616896041351376,
+                "row_normalized_weight": 0.10511097122099615
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.3595783014491385,
+                "row_normalized_weight": 0.8186371136971109
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.014244176328217768,
+                "row_normalized_weight": 0.03242912975930584
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0280",
+      "rank": 8,
+      "score": 0.052525226370299334,
+      "title": "Retrato del artista adolescente",
+      "author": "James Joyce",
+      "book_id": "retrato_del_artista_adolescente-james_joyce",
+      "chapter_position": "Capítulo I (parte 6/17) | v2: bloques EPUB 162-212",
+      "text": "No era la cara de Wells, era la del prefecto. No estaba fingiendo. No, no: estaba realmente enfermo. No estaba fingiendo. Y sintió la mano del prefecto en su frente; y sintió su frente cálida y húmeda contra la mano fría y húmeda del prefecto. Así se sentía una rata, viscosa y húmeda y fría. Cada rata tenía dos ojos para mirar. Pelajes lisos y viscosos, patitas diminutas encogidas para saltar, ojos negros y viscosos para mirar. Podían entender cómo saltar. Pero las mentes de las ratas no podían entender la trigonometría. Cuando estaban muertas, yacían de costado. Sus pelajes se secaban entonces. Eran solo cosas muertas.\n\nEl prefecto estaba allí de nuevo y era su voz la que decía que debía levantarse, que el Padre Ministro había dicho que debía levantarse, vestirse e ir a la enfermería. Y mientras se vestía lo más rápido que podía, el prefecto dijo:\n\n—¡Tenemos que mandarte con el Hermano Michael porque tenemos retortijones!\n\nFue muy decente al decir eso. Todo era para hacerlo reír. Pero no podía reír porque sus mejillas y labios estaban temblorosos: y entonces el prefecto tuvo que reírse solo.\n\nEl prefecto gritó:\n\n—¡Paso ligero! ¡Paso de ganso! ¡Paso de paja!\n\nBajaron juntos la escalera, recorrieron el pasillo y pasaron por el baño. Al pasar por la puerta, recordó con un vago temor el agua de turba tibia y colorida, el aire cálido y húmedo, el ruido de las zambullidas, el olor de las toallas, como a medicina.\n\nEl Hermano Michael estaba de pie en la puerta de la enfermería y de la puerta del oscuro gabinete a su derecha salía un olor a medicina. Provenía de las botellas en los estantes. El prefecto habló con el Hermano Michael y el Hermano Michael respondió y llamó al prefecto señor. Tenía el pelo rojizo mezclado con gris y una mirada extraña. Era extraño que siempre fuera un hermano. También era extraño que no se le pudiera llamar señor porque era un hermano y tenía un tipo de mirada diferente. ¿No era lo suficientemente santo o por qué no podía alcanzar a los demás?\n\nHabía dos camas en la habitación y en una cama había un compañero: y cuando entraron, gritó:\n\n—¡Hola! ¡Es el joven Dedalus! ¿Qué pasa?\n\n—El cielo está arriba —dijo el Hermano Michael.\n\nEra un compañero de tercero de gramática y, mientras Stephen se desvestía, le pidió al Hermano Michael que le trajera una tostada con mantequilla.\n\n—¡Ah, vamos! —dijo.\n\n—¡A ti te voy a dar! —dijo el Hermano Michael—. Recibirás tus papeles de despido por la mañana cuando venga el médico.\n\n—¿De veras? —dijo el compañero—. Todavía no estoy bien.\n\nEl Hermano Michael repitió:\n\n—Recibirás tus papeles de despido. Te lo digo.\n\nSe inclinó para atizar el fuego. Tenía una espalda larga como la espalda larga de un caballo de tranvía. Sacudió el atizador gravemente y asintió con la cabeza al compañero de tercero de gramática.\n\nLuego el Hermano Michael se fue y después de un rato el compañero de tercero de gramática se volvió hacia la pared y se quedó dormido.\n\nAquella era la enfermería. Estaba enfermo entonces. ¿Habían escrito a casa para decírselo a su madre y a su padre? Pero sería más rápido que uno de los sacerdotes fuera él mismo a decírselo. O él escribiría una carta para que el sacerdote la llevara.\n\nQuerida Madre,\n\nEstoy enfermo. Quiero ir a casa. Por favor, ven a llevarme a casa.\n\nEstoy en la enfermería.\n\nTu hijo que te quiere,\n\nStephen\n\n¡Qué lejos estaban! Había una fría luz de sol fuera de la ventana. Se preguntó si moriría. Se podía morir igual en un día soleado. Podría morir antes de que llegara su madre. Entonces tendría una misa de difuntos en la capilla, como le habían contado los compañeros que fue cuando murió Little. Todos los compañeros estarían en la misa, vestidos de negro, todos con caras tristes. Wells también estaría allí, pero ningún compañero lo miraría. El rector estaría allí con una capa pluvial de negro y oro y habría altas velas amarillas en el altar y alrededor del catafalco. Y sacarían el ataúd de la capilla lentamente y lo enterrarían en el pequeño cementerio de la comunidad, junto a la avenida principal de los tilos. Y Wells se arrepentiría entonces de lo que había hecho. Y la campana doblaría lentamente.\n\nPodía oír el doblar de la campana. Se repitió a sí mismo la canción que Brígida le había enseñado.\n\n¡Ding dong! ¡La campana del castillo!\n\n¡Adiós, madre mía!\n\nEntiérrame en el viejo camposanto\n\nJunto a mi hermano mayor.\n\nMi ataúd será negro,\n\nSeis ángeles a mi espalda,\n\nDos para cantar y dos para rezar\n\nY dos para llevarse mi alma.\n\n¡Qué hermoso y triste era aquello! ¡Qué hermosas eran las palabras donde decían Entiérrame en el viejo camposanto! Un temblor recorrió su cuerpo. ¡Qué triste y qué hermoso! Quería llorar en silencio, pero no por él mismo: por las palabras, tan hermosas y tristes, como música. ¡La campana! ¡La campana! ¡Adiós! ¡Oh, adiós!\n\nLa fría luz del sol era más débil y el Hermano Michael estaba junto a su cama con un cuenco de caldo de carne. Se alegró, pues tenía la boca caliente y seca. Podía oírlos jugar en los patios. Y el día transcurría en el colegio como si él estuviera allí.\n\nLuego el Hermano Michael se marchaba y el compañero de tercero de gramática le dijo que no dejara de volver para contarle todas las noticias del periódico. Le dijo a Stephen que se llamaba Athy y que su padre tenía muchos caballos de carreras que eran saltadores estupendos y que su padre le daría un buen soplo al Hermano Michael cuando quisiera, porque el Hermano Michael era muy decente y siempre le contaba las noticias del periódico que recibían todos los días en el castillo. Había todo tipo de noticias en el periódico: accidentes, naufragios, deportes y política.\n\n—Ahora todo en los periódicos es sobre política —dijo—. ¿Tu gente habla de eso también?\n\n—Sí —dijo Stephen.\n\n—La mía también —dijo él.\n\nLuego pensó por un momento y dijo:\n\n—Tienes un nombre raro, Dedalus, y yo también tengo un nombre raro, Athy. Mi nombre es el nombre de un pueblo. Tu nombre parece latín.\n\nLuego preguntó:\n\n—¿Eres bueno para las adivinanzas?\n\nStephen respondió:\n\n—No muy bueno.\n\nEntonces dijo:\n\n—¿Puedes responderme a esta? ¿Por qué el condado de Kildare es como la pernera de los calzones de un tipo?\n\nStephen pensó cuál podría ser la respuesta y luego dijo:\n\n—Me rindo.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "test",
+            "cluster_id": 2,
+            "assignment_note": "native_predict",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "test",
+            "cluster_id": 2,
+            "assignment_note": "approx_nearest_train_centroid_euclidean",
+            "approximate": true
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "test",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.5284570897512959,
+                "row_normalized_weight": 0.5284570897512959
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.47154291024870404,
+                "row_normalized_weight": 0.47154291024870404
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "test",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.039657840582295795,
+                "row_normalized_weight": 0.1657555105591631
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.18987420430454566,
+                "row_normalized_weight": 0.7936058851011916
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.0003895805800384547,
+                "row_normalized_weight": 0.0016283067106038255
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.009333410148607054,
+                "row_normalized_weight": 0.03901029762904143
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0225",
+      "rank": 9,
+      "score": 0.04123370959995113,
+      "title": "Madame Bovary",
+      "author": "Gustave Flaubert",
+      "book_id": "madame_bovary-gustave_flaubert",
+      "chapter_position": "IX (parte 1/4) | v2: bloques EPUB 288-310",
+      "text": "A menudo, cuando Charles había salido, iba a coger del armario, entre los pliegues de la ropa donde la había dejado, la petaca de seda verde.\n\nLa miraba, la abría, e incluso olfateaba el olor de su forro, mezclado de verbena y tabaco. ¿A quién pertenecía?... Al Vizconde. Quizá fuera un regalo de su amante. Se había bordado aquello en algún bastidor de palo de rosa, mueble mono que se ocultaba a todas las miradas, que había ocupado muchas horas y sobre el cual se habían inclinado los rizos blandos de la bordadora pensativa. Un soplo de amor había pasado entre las mallas del cañamazo; cada puntada había fijado allí una esperanza o un recuerdo, y todos aquellos hilos de seda entrelazados no eran sino la continuidad de la misma pasión silenciosa. Y luego, una mañana, el Vizconde se la había llevado consigo. ¿De qué se habría hablado, cuando quedaba sobre las chimeneas de ancha repisa, entre los jarrones de flores y los relojes Pompadour? Ella estaba en Tostes. Él, él estaba en París, ahora; ¡allá lejos! ¿Cómo sería ese París? ¡Qué nombre tan desmesurado! Se lo repetía a media voz, por darse gusto; le sonaba en los oídos como un bordón de catedral, le llameaba ante los ojos hasta en la etiqueta de sus tarros de pomada.\n\nDe noche, cuando los tratantes de pescado, en sus carretas, pasaban bajo sus ventanas cantando la Marjolaine, se despertaba, y, escuchando el ruido de las ruedas herradas, que, a la salida del pueblo, se amortiguaba pronto sobre la tierra:\n\n—¡Mañana estarán allí! —se decía.\n\nY los seguía con el pensamiento, subiendo y bajando cuestas, atravesando pueblos, corriendo por la carretera a la luz de las estrellas. Al cabo de una distancia indeterminada, se encontraba siempre un lugar confuso donde expiraba su sueño.\n\nSe compró un plano de París, y, con la punta del dedo, sobre el mapa, hacía recados por la capital. Remontaba los bulevares, deteniéndose en cada esquina, entre las líneas de las calles, ante los cuadraditos blancos que figuran las casas. Cansados por fin los ojos, cerraba los párpados, y veía retorcerse en las tinieblas, al viento, los mecheros de gas, con los estribos de las calesas que se desplegaban con gran estrépito ante el peristilo de los teatros.\n\nSe suscribió a la Corbeille, periódico de mujeres, y al Sylphe des salons. Devoraba, sin saltarse nada, todas las reseñas de estrenos, de carreras y de veladas, se interesaba por el debut de una cantante, por la apertura de una tienda. Sabía las modas nuevas, la dirección de los buenos sastres, los días de Bois o de la Ópera. Estudió, en Eugène Sue, descripciones de moblaje; leyó a Balzac y a George Sand, buscando en ellos satisfacciones imaginarias para sus propios anhelos. Hasta en la mesa llevaba su libro, y pasaba las hojas mientras Charles comía hablándole. El recuerdo del Vizconde volvía siempre en sus lecturas. Entre él y los personajes inventados establecía semejanzas. Pero el círculo del que él era el centro fue ensanchándose poco a poco a su alrededor, y aquella aureola que tenía, apartándose de su rostro, se extendió más lejos, para iluminar otros sueños.\n\nParís, más vago que el Océano, resplandecía, pues, ante los ojos de Emma en una atmósfera bermeja. La vida numerosa que se agitaba en aquel tumulto estaba, sin embargo, dividida en partes, clasificada en cuadros distintos. Emma solo distinguía dos o tres que le ocultaban todos los demás, y representaban por sí solos la humanidad entera. El mundo de los embajadores caminaba sobre parqués relucientes, en salones revestidos de espejos, en torno a mesas ovaladas cubiertas de un tapete de terciopelo con flecos de oro. Había allí vestidos de cola, grandes misterios, angustias disimuladas bajo sonrisas. Venía luego la sociedad de las duquesas; allí se estaba pálido; se levantaba uno a las cuatro; las mujeres, ¡pobres ángeles!, llevaban punto de Inglaterra al borde de la enagua, y los hombres, capacidades desconocidas bajo apariencias fútiles, reventaban sus caballos por partidas de placer, iban a pasar a Baden la temporada de verano, y, hacia los cuarenta años, por fin, se casaban con herederas. En los reservados de los restaurantes donde se cenaba después de medianoche reía, a la luz de las velas, la abigarrada multitud de literatos y actrices. Ellos eran, esos, pródigos como reyes, llenos de ambiciones ideales y de delirios fantásticos. Era una existencia por encima de las demás, entre el cielo y la tierra, en medio de las tormentas, algo sublime. En cuanto al resto del mundo, estaba perdido, sin lugar preciso, y como si no existiese. Cuanto más próximas estaban las cosas, por lo demás, más se apartaba de ellas su pensamiento. Todo lo que la rodeaba inmediatamente, campo aburrido, pequeños burgueses imbéciles, mediocridad de la existencia, le parecía una excepción en el mundo, un azar particular en el que se hallaba atrapada, mientras que más allá se extendía hasta perderse de vista el inmenso país de las felicidades y las pasiones. Confundía, en su deseo, las sensualidades del lujo con los goces del corazón, la elegancia de las costumbres con las delicadezas del sentimiento. ¿No necesitaba acaso el amor, como las plantas de la India, terrenos preparados, una temperatura particular? Los suspiros a la luz de la luna, los largos abrazos, las lágrimas que corren sobre las manos que se abandonan, todas las fiebres de la carne y las languideces de la ternura no se separaban, pues, del balcón de los grandes castillos llenos de ocio, de un tocador con estores de seda y una alfombra bien mullida, de jardineras repletas, de una cama alzada sobre una tarima, ni del centelleo de las piedras preciosas y de las presillas de la librea.\n\nEl mozo de la posta, que cada mañana venía a almohazar la yegua, atravesaba el pasillo con sus gruesos zuecos; su blusón tenía agujeros, sus pies iban desnudos dentro de unas zapatillas. ¡Ese era el lacayo en calzón corto con quien había que contentarse! Cuando su trabajo terminaba, ya no volvía en todo el día; pues Charles, al llegar, llevaba él mismo su caballo a la cuadra, le quitaba la silla y le ponía el cabestro, mientras la criada traía un haz de paja y lo echaba, como podía, en el pesebre.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "train",
+            "cluster_id": 0,
+            "assignment_note": "fit_train",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "train",
+            "cluster_id": 2,
+            "assignment_note": "fit_train",
+            "approximate": false
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "train",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.9978884440373877,
+                "row_normalized_weight": 0.9978884440373879
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.0021115559626121434,
+                "row_normalized_weight": 0.002111555962612144
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "train",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.10699366246184396,
+                "row_normalized_weight": 0.6580762607851618
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.033929564906559594,
+                "row_normalized_weight": 0.20868751185836706
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.0,
+                "row_normalized_weight": 0.0
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.02166227956689913,
+                "row_normalized_weight": 0.13323622735647134
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "Q01",
+      "document_id": "F0228",
+      "rank": 10,
+      "score": 0.036260471992511124,
+      "title": "Madame Bovary",
+      "author": "Gustave Flaubert",
+      "book_id": "madame_bovary-gustave_flaubert",
+      "chapter_position": "IX (parte 3/3) | v2: bloques EPUB 1153-1183",
+      "text": "¡Estaba encantadora, a caballo! Erguida, con su talle esbelto, la rodilla doblada sobre la crin de su montura, y algo sonrosada por el aire libre, en el arrebol del atardecer.\n\nAl entrar en Yonville, hizo caracolear su caballo sobre los adoquines. La miraban desde las ventanas.\n\nSu marido, en la cena, la encontró con buen aspecto; pero ella pareció no oírlo cuando él le preguntó por su paseo; y se quedaba con el codo en el borde del plato, entre las dos velas que ardían.\n\n—¡Emma! —dijo él.\n\n—¿Qué?\n\n—Pues bien, esta tarde he estado en casa del señor Alexandre; tiene una potranca ya mayor, todavía muy hermosa, solo un poco coronada, que se podría conseguir, estoy seguro, por un centenar de escudos...\n\nAñadió:\n\n—Pensando incluso que eso te agradaría, la he apalabrado..., la he comprado... ¿He hecho bien? Dime, pues.\n\nElla movió la cabeza en señal de asentimiento; luego, un cuarto de hora después:\n\n—¿Sales esta noche? —preguntó ella.\n\n—Sí. ¿Por qué?\n\n—Oh, nada, nada, amigo mío.\n\nY, en cuanto se hubo librado de Charles, subió a encerrarse en su cuarto.\n\nAl principio fue como un aturdimiento; veía los árboles, los caminos, las cunetas, a Rodolphe, y sentía todavía el abrazo de sus brazos, mientras el follaje se estremecía y los juncos silbaban.\n\nPero, al verse en el espejo, se sorprendió de su rostro. Nunca había tenido los ojos tan grandes, tan negros, ni de una profundidad semejante. Algo sutil, difundido por toda su persona, la transfiguraba.\n\nSe repetía: «¡Tengo un amante! ¡Un amante!», deleitándose con esta idea como con la de una nueva pubertad que le hubiera sobrevenido. Iba, pues, a poseer por fin aquellas dichas del amor, aquella fiebre de felicidad de la que había desesperado. Entraba en algo maravilloso donde todo sería pasión, éxtasis, delirio; una inmensidad azulada la rodeaba, las cumbres del sentimiento centelleaban bajo su pensamiento, y la existencia ordinaria no aparecía sino a lo lejos, muy abajo, en la sombra, entre los intervalos de aquellas alturas.\n\nEntonces recordó a las heroínas de los libros que había leído, y la legión lírica de aquellas mujeres adúlteras se puso a cantar en su memoria con voces de hermanas que la encantaban. Ella misma se convertía en una parte verdadera de aquellas imaginaciones y realizaba el largo ensueño de su juventud, considerándose dentro de aquel tipo de enamorada que tanto había envidiado. Además, Emma sentía una satisfacción de venganza. ¡Bastante había sufrido ya! Pero triunfaba ahora, y el amor, tan largo tiempo contenido, brotaba entero con burbujeos gozosos. Lo saboreaba sin remordimiento, sin inquietud, sin turbación.\n\nEl día siguiente transcurrió en una dulzura nueva. Se hicieron juramentos. Ella le contó sus tristezas. Rodolphe la interrumpía con sus besos; y ella le pedía, contemplándolo con los párpados entornados, que la llamara de nuevo por su nombre y que repitiera que la amaba. Era en el bosque, como la víspera, bajo una choza de zuequeros. Las paredes eran de paja y el techo bajaba tanto que había que permanecer encorvado. Estaban sentados el uno junto al otro, sobre un lecho de hojas secas.\n\nA partir de aquel día, se escribieron con regularidad todas las noches. Emma llevaba su carta al fondo del jardín, cerca del río, a una grieta de la terraza. Rodolphe iba a buscarla allí y ponía otra en su lugar, a la que ella siempre reprochaba ser demasiado corta.\n\nUna mañana, en que Charles había salido antes del alba, la asaltó el capricho de ver a Rodolphe al instante. Se podía llegar deprisa a la Huchette, quedarse una hora y estar de vuelta en Yonville cuando todavía todo el mundo estuviera dormido. Esta idea la hizo jadear de anhelo, y pronto se encontró en medio de la pradera, por donde caminaba a paso rápido, sin mirar hacia atrás.\n\nEl día empezaba a despuntar. Emma, desde lejos, reconoció la casa de su amante, cuyas dos veletas en cola de milano se recortaban en negro sobre el crepúsculo pálido.\n\nDespués del patio de la granja, había un cuerpo de edificio que debía de ser el castillo. Entró en él, como si los muros, a su llegada, se hubieran apartado por sí solos. Una gran escalera recta subía hacia un corredor. Emma hizo girar el picaporte de una puerta, y de pronto, al fondo de la habitación, vio a un hombre que dormía. Era Rodolphe. Lanzó un grito.\n\n—¡Ya estás aquí! ¡Ya estás aquí! —repetía él—. ¿Cómo has hecho para venir?... ¡Ah, tu vestido está mojado!\n\n—¡Te amo! —respondió ella, echándole los brazos al cuello.\n\nComo esta primera osadía le hubiera salido bien, ahora, cada vez que Charles salía temprano, Emma se vestía deprisa y bajaba de puntillas la escalinata que conducía a la orilla del agua.\n\nPero, cuando el tablón de las vacas estaba levantado, había que seguir las tapias que bordeaban el río; la orilla era resbaladiza; se agarraba con la mano, para no caer, a los ramos de alhelíes marchitos. Luego cruzaba campos de labranza, donde se hundía, tropezaba y enredaba sus finas botinas. Su pañuelo, anudado sobre la cabeza, se agitaba al viento entre los herbazales; tenía miedo de los bueyes, echaba a correr; llegaba sin aliento, con las mejillas sonrosadas, exhalando de toda su persona un fresco perfume de savia, de verdor y de aire libre. Rodolphe, a esa hora, dormía todavía. Era como una mañana de primavera que entraba en su habitación.\n\nLas cortinas amarillas, a lo largo de las ventanas, dejaban pasar suavemente una densa luz rubia. Emma andaba a tientas, parpadeando, mientras las gotas de rocío suspendidas de sus bandós formaban como una aureola de topacios en torno a su rostro. Rodolphe, riendo, la atraía hacia sí y la estrechaba contra su corazón.\n\nLuego examinaba la habitación, abría los cajones de los muebles, se peinaba con su peine y se miraba en el espejo de afeitar. A menudo, incluso, se ponía entre los dientes la boquilla de una gruesa pipa que había sobre la mesilla de noche, entre limones y terrones de azúcar, cerca de una jarra de agua.\n\nNecesitaban un buen cuarto de hora para las despedidas. Entonces Emma lloraba; hubiera querido no abandonar nunca a Rodolphe. Algo más fuerte que ella la empujaba hacia él, tanto que un día, al verla llegar de improviso, él frunció el rostro como alguien contrariado.\n\n—¿Qué te pasa? —dijo ella—. ¿Sufres? ¡Habla!\n\nPor fin declaró, con aire serio, que sus visitas se estaban volviendo imprudentes y que ella se comprometía.",
+      "source": "Elejandria",
+      "url": "n/a",
+      "fase_ii": {
+        "clustering": [
+          {
+            "algorithm": "KMeans",
+            "experiment_id": "C005",
+            "split": "train",
+            "cluster_id": 0,
+            "assignment_note": "fit_train",
+            "approximate": false
+          },
+          {
+            "algorithm": "Agglomerative",
+            "experiment_id": "C042",
+            "split": "train",
+            "cluster_id": 2,
+            "assignment_note": "fit_train",
+            "approximate": false
+          }
+        ],
+        "topics": [
+          {
+            "algorithm": "LDA",
+            "experiment_id": "T013",
+            "split": "train",
+            "weight_kind": "probability_LDA",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.9977651406371721,
+                "row_normalized_weight": 0.9977651406371721
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.002234859362827853,
+                "row_normalized_weight": 0.002234859362827853
+              }
+            ]
+          },
+          {
+            "algorithm": "NMF",
+            "experiment_id": "T002",
+            "split": "train",
+            "weight_kind": "nonnegative_factor_NMF",
+            "weights": [
+              {
+                "topic_id": 0,
+                "topic_weight": 0.06882009238675743,
+                "row_normalized_weight": 0.2492508703966696
+              },
+              {
+                "topic_id": 1,
+                "topic_weight": 0.18467875004718978,
+                "row_normalized_weight": 0.6688648270674006
+              },
+              {
+                "topic_id": 2,
+                "topic_weight": 0.0,
+                "row_normalized_weight": 0.0
+              },
+              {
+                "topic_id": 3,
+                "topic_weight": 0.02260888901442805,
+                "row_normalized_weight": 0.08188430253592992
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "sha256_corpus": "b741c1a513e9a15b7ca7b4f81d0df34bff2265276bb9011acd496c609fbc1fed",
+  "sha256_normalizador": "88415ea44047f29c5a024bd7e613116c529847e066421750bd31bcede6822d56",
+  "modelo": "core_news_sm",
+  "modelo_version": "3.8.0",
+  "spacy": "3.8.16"
+}
