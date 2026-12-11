@@ -1,22 +1,3 @@
-"""Fase III · Tarea B: Modelado temático semántico con BERTopic y comparación contra Fase II.
-
-Implementa:
-1. Reutilización verificada de los embeddings de Tarea A (intfloat/multilingual-e5-small),
-   preservando el orden e identificadores exactos del corpus congelado (300 pasajes).
-2. Dos configuraciones de BERTopic variando únicamente min_cluster_size:
-   - BT01: min_cluster_size=10, min_samples=5
-   - BT02: min_cluster_size=20, min_samples=5
-   manteniendo UMAP fijo (n_neighbors=15, n_components=5, min_dist=0.0, metric='cosine', seed=42)
-   y HDBSCAN euclídeo (min_samples=5), con representación c-TF-IDF de unigramas en español.
-3. Evaluación homogénea (LDA T013, NMF T002, BT01 y BT02) sobre una tokenización y vocabulario
-   de referencia común del corpus completo (300 pasajes), aplicando estrictamente la regla de
-   elegibilidad (>= 10 palabras distintas válidas en el vocabulario de referencia común).
-4. Cálculo de coherencia C_v (Röder et al., 2015 / Gensim), NPMI (ventana deslizante),
-   diversidad temática (palabras únicas / (10 * temas elegibles)) y tasa de outliers (tópico -1).
-5. Exportación de todos los TSV requeridos, perfiles temáticos, pasajes representativos y
-   artefactos para visualizaciones.
-"""
-
 from __future__ import annotations
 
 import argparse

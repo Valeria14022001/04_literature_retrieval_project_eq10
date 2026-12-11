@@ -1,15 +1,3 @@
-"""Fase III · Interfaz de línea de comandos integrada (Recuperación léxica/semántica + BERTopic).
-
-Cumple con la Sección 10 de 04_literary_Stage_III_Final.pdf:
-1. Permite alternar entre la mejor recuperación léxica de Fase I (texto_1_frecuencia)
-   y la recuperación semántica de Fase III (intfloat/multilingual-e5-small), o compararlas.
-2. Muestra el Top-10 con IDs, puntuaciones, obra, autor y tema asignado.
-3. Permite inspeccionar cualquier pasaje del corpus mostrando su tema asignado de BERTopic,
-   el nombre temático manual, las palabras representativas (o su condición de outlier -1) y
-   sus asignaciones dominantes de Fase II (LDA T013 y NMF T002).
-4. Muestra las tablas comparativas oficiales de recuperación y modelado temático.
-"""
-
 from __future__ import annotations
 
 import argparse

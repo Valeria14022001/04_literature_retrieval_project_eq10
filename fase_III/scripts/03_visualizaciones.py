@@ -1,15 +1,3 @@
-"""Fase III · Generación de visualizaciones académicas reproducibles.
-
-Produce figuras en alta resolución (300 DPI) en fase_III/resultados/visualizaciones/:
-1. comparacion_recuperacion.png — Comparativa global y por nivel de dificultad (Fase I vs Fase III).
-2. delta_ndcg_por_consulta.png — Diferencia por consulta (Δ nDCG@10 y Δ P@10) entre Embeddings y Stage I best.
-3. mapa_distancia_intertematica.png — Mapa de distancia intertemática (MDS/2D sobre centroides c-TF-IDF y embeddings)
-   para la configuración BERTopic justificada (se omite explícitamente si hay < 2 temas).
-4. barras_palabras_tema.png — Gráfico de barras de puntuaciones c-TF-IDF por tema (Top-10 palabras).
-5. mapa_documentos_umap.png — Proyección UMAP 2D de los 300 pasajes literarios con asignación temática y outliers (-1).
-6. comparacion_temas_metricas.png — Comparación visual de C_v, NPMI, diversidad y tasa de outliers (LDA, NMF, BT01, BT02).
-"""
-
 from __future__ import annotations
 
 import argparse

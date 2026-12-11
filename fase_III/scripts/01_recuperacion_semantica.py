@@ -1,19 +1,3 @@
-"""Fase III · Tarea A: Recuperación semántica de pasajes literarios con embeddings.
-
-Implementa:
-1. Validación estricta del corpus congelado (datos/literature_raw_corpus.tsv) y del
-   benchmark congelado de Fase I (benchmark/queries.tsv y benchmark/qrels.tsv).
-2. Segmentación (chunking) por tokens con ventanas solapadas y agregación ponderada
-   normalizada (L2) para pasajes que exceden el límite de tokens del modelo.
-3. Codificación con intfloat/multilingual-e5-small aplicando prefijos oficiales
-   ('passage: ' y 'query: ') y caché reproducible de embeddings.
-4. Recuperación Top-10 por similitud coseno con desempate determinista por ID.
-5. Evaluación exacta con las métricas de Fase I (P@10, R@10, F1@10, RR/MRR, nDCG@10)
-   y comparación global, por consulta y por nivel de dificultad contra la mejor
-   configuración léxica de Fase I (texto_1_frecuencia) y referencia secundaria
-   (texto_1_tfidf).
-"""
-
 from __future__ import annotations
 
 import argparse
